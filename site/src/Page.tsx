@@ -64,6 +64,7 @@ const Header = () => (
       <nav className="top__nav" aria-label="Sections">
         <a href="#proof">Proof</a>
         <a href="#how">How it works</a>
+        <a href="#research">Research</a>
         <a href="#contact">Work with Sergio</a>
       </nav>
       <span className="top__status">{status}</span>
@@ -156,6 +157,7 @@ const Hero = ({promoAvailable}: PageProps) => (
       <p className="hero__paths">
         <a href="#ignition">Watch V12 Overdrive</a>
         <a href="#request">Request a custom pack</a>
+        <a href="#research">Explore the research</a>
         <a href="#contact">Work with Sergio <Arrow /></a>
       </p>
       <PromoFrame available={promoAvailable} />
@@ -772,6 +774,44 @@ const Try = () => (
   </section>
 );
 
+const Research = () => (
+  <section className="section ignition" id="research" aria-labelledby="research-title">
+    <div className="wrap">
+      <SectionHead index="R&D" label="ENM / sound research" />
+      <h2 className="statement statement--sm" id="research-title">
+        <span>Sound is programmable.</span>
+        <span className="statement__dim">What else can it reveal?</span>
+      </h2>
+      <p className="section__lede">
+        The public DaemonV12 engine is v0.7. Separate ENM research explores how original instruments, recursive sampling and acoustic measurements can extend the creative workflow.
+      </p>
+      <div className="research-grid">
+        <article className="research-card">
+          <p className="case__kind">Private studio / R&D</p>
+          <h3>THE DAEMON CRATE</h3>
+          <p>Original recordings, editable scores and traceable sound sources. The private archive is not part of the public engine, and its masters, stems and vocal source material are not distributed here.</p>
+        </article>
+        <article className="research-card">
+          <p className="case__kind">Physical modeling / R&D</p>
+          <h3>PALEO LAB</h3>
+          <p>Ten imagined prehistoric instruments, three acoustic environments and two owner-approved recordings preserved at v1.0.0. Mammoth-bone resonances, hollow trunks, hide drums and a lip-blown tusk horn are modeled in code.</p>
+        </article>
+        <article className="research-card">
+          <p className="case__kind">Recursive sampling / R&D</p>
+          <h3>FRECUENCIA CERO</h3>
+          <p>Original spoken performances become playable instruments, percussion and layered music. The work explores a fictional pirate-radio world while keeping the underlying voice bank private.</p>
+        </article>
+        <article className="research-card">
+          <p className="case__kind">Operation SIGINT / Gate 00</p>
+          <h3>RESONANCE</h3>
+          <p>An independent private acoustic research prototype. Local microphone capture and spectral fingerprints compare a signal with a saved reference. Synthetic tests first; real-machine validation is still ahead. Not a calibrated instrument or fault diagnosis system.</p>
+        </article>
+      </div>
+      <p className="contact__body">Have a film, game, brand or audio experiment that needs a distinctive sound? <a href="#contact">Discuss a scoped commission or research collaboration.</a></p>
+    </div>
+  </section>
+);
+
 const Contact = () => (
   <section className="section contact" id="contact" aria-labelledby="contact-title">
     <div className="wrap contact__grid">
@@ -779,8 +819,7 @@ const Contact = () => (
         <SectionHead index="10" label="Paid creative work" />
         <h2 className="fund__title" id="contact-title">Build something with Sergio.</h2>
         <p className="contact__body">
-          Creative coding, audio tooling and interactive prototypes. Send Sergio the idea, constraints and intended use to discuss a paid
-          project. Scope and pricing are agreed together.
+          Custom soundtracks, sonic logos, game audio, creative coding and interactive audio prototypes. Send Sergio the intended use, duration, references and constraints to discuss a paid project. Scope, usage terms, revisions and pricing are agreed together.
         </p>
         <div className="ignition__actions">
           <ConfigButton link={contact} label="Contact Sergio" pending="Contact coming soon" track="contact" />
@@ -868,6 +907,7 @@ export const Page = ({promoAvailable}: PageProps) => (
       <How />
       <Example />
       <Try />
+      <Research />
       <Fund />
       <Contact />
     </main>
