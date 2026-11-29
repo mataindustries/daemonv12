@@ -2002,3 +2002,21 @@ a:hover .arrow {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* SIGINT research: editorial cards, not a new engine release. */
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--g4);
+  border: var(--hair);
+  margin: clamp(28px, 5vw, 64px) 0;
+}
+.research-card {
+  min-width: 0;
+  padding: clamp(20px, 3.8vw, 44px);
+  background: var(--g1);
+}
+.research-card h3 { color: var(--ink); font-weight: 750; font-size: clamp(21px, 2.8vw, 36px); line-height: 1.15; margin: 16px 0 12px; }
+.research-card p:not(.case__kind) { color: var(--g7); max-width: 58ch; }
+@media (max-width: 640px) { .research-grid { grid-template-columns: 1fr; } }
