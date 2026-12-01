@@ -1,0 +1,167 @@
+{
+ "title": "CUMBIA DEL AIRE",
+ "for": "Climate Shift (ENM Studio), commercial soundtrack",
+ "picture_source": {
+  "repository": "mataindustries/enm-studio",
+  "branch": "claude/gracious-heisenberg-33wsla",
+  "commit": "33e7c390d5b29025adbd10d18daa1aace5ae7853",
+  "files_sha256": {
+   "projects/enm-sandbox/climate-shift/gate-02/event-map.json": "fb872eca1e38ac7f4c01015dfa9295dff1b17035226f7a4df4fd6e12d65716e2",
+   "projects/enm-sandbox/climate-shift/gate-02/scene.json": "b8f96185e03dfe530cfc40f0acc3d37235ee7b0a11812fd4c252a54b4d41fbd1",
+   "projects/enm-sandbox/climate-shift/blender-prism/gate02.bridge.json": "0abf75c81518d6fd1ec8e630b3dcd66cddc5b0742408a77f18e02436cc3d730e",
+   "projects/enm-sandbox/climate-shift/blender-prism/climate-shift-gate02-prism.blend": "e033564357309de6dba0d9cb264efc1d52e741b984d486a211cd9f4296d9a470",
+   "projects/enm-sandbox/climate-shift/blender-prism/benchmark/candidate.json": "4214df28aaa681f7a2f29cfa95aff807f774e174487c7acd1ed80e624c05b0e6",
+   "projects/enm-sandbox/climate-shift/blender-prism/PRISM.md": "5a8b1f57ab9dc2ea5c75eadd6a1263003867ce2da88a810a41c77fe2c476329b"
+  },
+  "timing": {
+   "fps": 30,
+   "frames": 750,
+   "seconds": 25.0,
+   "verified_by": [
+    "gate-02/event-map.json: fps 30, duration_frames 750",
+    "blender-prism/gate02.bridge.json: output.fps 30, frames [0, 749] (build_blend.py writes these into the scene)",
+    ".blend SHA-256 equals benchmark/candidate.json blend_sha256_authoring_build",
+    "PRISM.md: shot timing and event map carried across unchanged and parity-checked"
+   ]
+  }
+ },
+ "music_repository": {
+  "repository": "mataindustries/daemonv12",
+  "base_commit": "3efcaa6aba36c51ee3a09a1d0b0e219f5d0f0faa"
+ },
+ "instruments": [
+  {
+   "part": "organ lead, organ chords",
+   "instrument": "Órgano Costeño (original model of a 1970s transistor combo organ)",
+   "source": "production/cumbia-del-aire/cumbia/instruments/organ.py",
+   "method": "divider-organ additive wavetables, shared analog vibrato LFO, key click, swell pedal into a tube amp"
+  },
+  {
+   "part": "bass",
+   "instrument": "Bajo Costeño (original finger-style electric bass)",
+   "source": "production/cumbia-del-aire/cumbia/instruments/strings.py",
+   "method": "extended Karplus-Strong waveguide, four strings, flat-wound losses, bridge pickup, tube bass amp"
+  },
+  {
+   "part": "rhythm guitar, requinto guitar",
+   "instrument": "Guitarra Costa (original clean single-coil electric guitar)",
+   "source": "production/cumbia-del-aire/cumbia/instruments/strings.py",
+   "method": "same waveguide, six strings, pick excitation, muted chucks, clean amp; spring reverb and tape echo in the mix"
+  },
+  {
+   "part": "güiro",
+   "instrument": "original güiro model",
+   "source": "production/cumbia-del-aire/cumbia/instruments/perc.py",
+   "method": "ridge-by-ridge stick excitation into gourd resonances"
+  },
+  {
+   "part": "timbales (open, rimshot, cáscara, muffled)",
+   "instrument": "original timbales model",
+   "source": "production/cumbia-del-aire/cumbia/instruments/perc.py",
+   "method": "membrane and metal-shell modal synthesis with stick contact"
+  },
+  {
+   "part": "cowbell",
+   "instrument": "original cencerro model",
+   "source": "production/cumbia-del-aire/cumbia/instruments/perc.py",
+   "method": "modal bell, mouth and body strokes, tuned to E5"
+  },
+  {
+   "part": "kick",
+   "instrument": "original felt pedal kick",
+   "source": "production/cumbia-del-aire/cumbia/instruments/perc.py",
+   "method": "pitch-swept sine with felt beater"
+  },
+  {
+   "part": "congas (conga D4, tumba A3)",
+   "instrument": "DaemonV12 Timbre Lab organic-percussion/skin 0.1.0+timbre-lab",
+   "source": "timbre-lab/skin.ts through the unchanged Signature Rack, called by production/cumbia-del-aire/rack-bridge.ts",
+   "method": "physical hand-on-skin model (open, slap, bass, tap, mute), rendered at 44.1 kHz in Float64 and resampled to 48 kHz (polyphase, Kaiser)",
+   "status": "Timbre Lab instruments are documented as not approved and not frozen; used here by registration, no lab or rack file changed"
+  }
+ ],
+ "no_third_party_audio": "No recordings, samples, loops, SoundFonts or third-party audio are used. Every sound is synthesised by the code listed here.",
+ "composition": {
+  "originality": "Melody, bass lines, harmony choices, arrangement and percussion parts were written for this commission. No existing composition, recording, recognisable melody or lyric was consulted or reproduced; there are no lyrics.",
+  "style_reference": "the instrumentation and rhythmic language of 1970s Mexican electric tropical cumbia, as the brief requested",
+  "not_reused": "the README of SOLECITO (this repository's earlier cumbia cue for NextCustomer) was read for context and the BOLLO sound-lab branches were only located by search; no material, instrument or code from either is reused",
+  "cumbia_para_los_marcianos": "not found in either repository (all branches, history and file contents searched) or in the connected Google Drive; not consulted",
+  "clearance_note": "No automated melody-similarity check against a commercial database was possible here; a musicologist or clearance check is advisable before broadcast"
+ },
+ "daemonv12_ecosystem_files_sha256": {
+  "timbre-lab/skin.ts": "553adcd8806f29e6da74bfa840f996523375a3d6d6c3a2235b3e6cd49bdcc5e3",
+  "timbre-lab/registry.ts": "32247c1a9fe24f41fb173940b8387a4c5349638fd20b633f03cdd3751aff9854",
+  "timbre-lab/register.ts": "885bc06a3bc312965a6d4d24f0c5a2446b96b7b94770d4b91fb61a2c1b157fa9",
+  "timbre-lab/index.ts": "ef33226be7b37a64ec393c2b4964672f8c981e67f949e9d3a091c6666a7d67a5",
+  "timbre-lab/util.ts": "94710a6b368443b0351da26ac039e52f71bc373eb25e10ca52819c6d79bd239c",
+  "studio-001/rack/score.ts": "be6d52b5a19d60af3fd5b706f54e3d1be549ded7d6b811b890083a53937e1db8",
+  "studio-001/rack/render.ts": "952a3c54dc08b1e0e9da5b0a6408db5e3b54fc20176b7eb350e241f9471e8d91",
+  "studio-001/rack/curves.ts": "2ad95943ef9036bc8a03ddb6fcb8ddd39dd2c884ead74406bbb270abd37a10e0",
+  "studio-001/rack/registry.ts": "c8f773b0c23b59878e2f86769614d088c6128caaa8454e1decfe50facd934c19",
+  "studio-001/rack/types.ts": "a1b5fb48a6419f17fdcaddded0ee748cb8a929a3be30aa86c54516309e733955",
+  "studio-001/rack/index.ts": "bd10c8a2ef42716b9cac8ee2f4136b1d8c84cb762e5fbf78823e6bd4e69f63aa",
+  "studio-001/rack/frozen.ts": "6167ecc9eb3ca4ffdc79b91274353010db41e14c8fe2cb8e14aa889c0bb6cbef"
+ },
+ "private_instruments": "Paleo Lab and the Daemon Crate are described on the DaemonV12 site as private R&D and are not present in this repository; they were not used. On main, the instrument ecosystem is the Signature Rack, the Timbre Lab and the Composer Kit; the Timbre Lab hand skin is used. Unmerged branches hold further experiments (feat/fable-electro-lab: a motif-development layer and the DAEMON//CRUSH processor; the sound-lab branches: the BOLLO coin and GRIND instruments). None is a cumbia-band instrument and none was used.",
+ "code_sha256": {
+  "production/cumbia-del-aire/build.py": "2f8e64e4a43d42c77c3b87f178410899d9f179f85f5995853ccac9269705e176",
+  "production/cumbia-del-aire/qa.py": "6ef41d3ebbb4033231e1e86e72e6e8622fa69eb88c84ceb604caae8d31b7d69e",
+  "production/cumbia-del-aire/rack-bridge.ts": "41759c5d0ef13694f150059336c07a901ac143c790292e46eab099280e5821bf",
+  "production/cumbia-del-aire/report.py": "b80effbf631c355a063f0ecbc448483a43c2ffe0a8250ef7c2dd2fd54232962b",
+  "production/cumbia-del-aire/cumbia/__init__.py": "c2f29295137a2654c52deee5fbf74128fd055210197c1430c8bda94cbb56c626",
+  "production/cumbia-del-aire/cumbia/dsp.py": "3c19751920e9e6b01a1d88e68c0c8b3c42e3fdcc87a52459c32f52c42578276e",
+  "production/cumbia-del-aire/cumbia/midi.py": "959b38d95dc4957738d1fe75a5d951508aa7ab762b54e79c2f0767dcafa0c416",
+  "production/cumbia-del-aire/cumbia/mix.py": "92ded1102c94f853c2338fd082473a097044d4a1569e51ec862fd091935d4f1c",
+  "production/cumbia-del-aire/cumbia/perform.py": "ba16fda88c0d8c84bf30b73d9d1f9fcdb7a3ee122d391fd3f53259e699450b9f",
+  "production/cumbia-del-aire/cumbia/render.py": "6acdd20c3dbae4cf3b047bcb7f4713fcbe13ce3e9195113da63abda2613e5281",
+  "production/cumbia-del-aire/cumbia/score.py": "c73c8fbfcf8221099f16aca3ffdfd6571fa8c3440daefabd6455ed8e694d8feb",
+  "production/cumbia-del-aire/cumbia/instruments/__init__.py": "a22ba31cb1b4e02d17884f147d29caf16236c4c251ce3aee20412bee2880c833",
+  "production/cumbia-del-aire/cumbia/instruments/congas.py": "55a14604e024c67e756a1ff251f4ff02e5400693a554e1b5875c6953250bdabe",
+  "production/cumbia-del-aire/cumbia/instruments/organ.py": "d3ffaf07c618307f5b2f2dded18155702ab7862264d26900bdeafa26866d2b4f",
+  "production/cumbia-del-aire/cumbia/instruments/perc.py": "3f362f1967d1224f20eb83987119f3c7acedfc8dffbb48a8f62edda4e4c7672f",
+  "production/cumbia-del-aire/cumbia/instruments/strings.py": "9b518a8666fcbe1527fb5c71acd78240a400f8886a47295b6a68d1dc53a6fc8c"
+ },
+ "tools": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "numba": "0.68.1",
+  "node": "v22.23.5",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+ },
+ "outputs_sha256": {
+  "delivery/commercial/CUMBIA-DEL-AIRE_25s_audition_320k.mp3": "97ceac37861fa567aee06ecaecdd5bdfb91da415b2c900436d7b7d42b993be19",
+  "delivery/commercial/CUMBIA-DEL-AIRE_25s_master_48k24.wav": "d5ff84647201ff6c3b659a07c162a4a3c1bb9146177d8d99ec1521f45be3fc80",
+  "delivery/commercial/stems/01-organ-lead.wav": "0c11d67d916dc5a34962ed5fb7d695c27728bc61f3f2f67b829752cbb201718b",
+  "delivery/commercial/stems/02-organ-chords.wav": "4915682a3cebe690d5e69d29209d6e534d240434e6c97243db74caa394968377",
+  "delivery/commercial/stems/03-bass.wav": "47107727c016ad8a66e001b609990059f47ebbd5782f5b49dc99f915f7b02e46",
+  "delivery/commercial/stems/04-guitar-rhythm.wav": "6c4be5e33328b6ff142850c4c9606511094eb967f7fee725acdec779ec45dc15",
+  "delivery/commercial/stems/05-guitar-requinto.wav": "89232f7bb83242a2a71da7d59a725dfc096aa00a2e2957f71b7cd35a7cf56b0a",
+  "delivery/commercial/stems/06-guiro.wav": "29274db8c3bc381ded719cecb58328e02865c8f200ed8b3a19c6b3ec85dfcf9e",
+  "delivery/commercial/stems/07-congas.wav": "c8f1383d6541abbc64f16cd12e346742b3f7725ea5107f0f88831403b78052a8",
+  "delivery/commercial/stems/08-timbales.wav": "504ebd6629f8dbcd47e1fb76f310fa6f1f1ca85c045794bae33aab81c01b9e89",
+  "delivery/commercial/stems/09-cowbell.wav": "8706132c753dfa9d25bfacd7274a2cb86bb832b4376010b1a4f22743b948146c",
+  "delivery/commercial/stems/10-kick.wav": "9718edc5fa3abea03fbbc49a861a0bfdbe5b06bf4f883cbfc42bf1839dc0ad95",
+  "delivery/extended/CUMBIA-DEL-AIRE_extended_audition_320k.mp3": "035c631a873226d11eb29390167fb69f06c67f9375d167bee8e79b59162cdbe9",
+  "delivery/extended/CUMBIA-DEL-AIRE_extended_master_48k24.wav": "fcfa77c1e0f4fcf3fbbb989ab63b09dd5db57a9ecfb7f54df139120d89bd3ac7",
+  "delivery/extended/stems/01-organ-lead.flac": "a9c55373634b3acb45bab9e6a195490f4a0ef01b9779e0bda5faf14e57221331",
+  "delivery/extended/stems/02-organ-chords.flac": "dce130351d08125d77a75eeae1eaa01453f3272e24c98504ac513c02d9cbe900",
+  "delivery/extended/stems/03-bass.flac": "a86b2b2a0f507705ccb8c0703c6cbba2d31f114d2de035d36c2073ac66080761",
+  "delivery/extended/stems/04-guitar-rhythm.flac": "b54abc854bcfc42b9a21f031c7c31009f9188c1f113cee27fb53cf8976fcfcaf",
+  "delivery/extended/stems/05-guitar-requinto.flac": "ceec00c42ab082ab873e03a15cb36c43a48bd4a8e88b94105994edba6656d22a",
+  "delivery/extended/stems/06-guiro.flac": "26cb10323b49342552adfe7b05ea362d1736582b8cfa4a385cdafdcb0b3077a1",
+  "delivery/extended/stems/07-congas.flac": "e1ac1cd52e9b7f0540a0a9d623fcbb71998d26e5b24690d56969ff457261c9e0",
+  "delivery/extended/stems/08-timbales.flac": "26f0ad9d4ed2c0440b1b95388401c6237101117fe796a6a783b1409f57ccdb83",
+  "delivery/extended/stems/09-cowbell.flac": "3d6dbe0cbbfc74b3b7d9a259052bcdb4fc41847cace310218cd52f848ff59e48",
+  "delivery/extended/stems/10-kick.flac": "53dfeea1ab7e16115c74526d2e42684a2bf436ed2740e1eaa5e5942de1f072cd",
+  "score/commercial-congas.rack-score.json": "a56d4fb1dfeff2aecebb68895113a59dd363e54705cee56db11ec6a597d86b3f",
+  "score/commercial.performance.mid": "e8d65d57a34c4356d863128bd13241497709a7e6ad92b3478ee0dd883539e02b",
+  "score/commercial.score.json": "ebaa7b9f300a92e7a240a3e2a4d27639708978fc960bf86c48d4f0c4a6f5806a",
+  "score/commercial.score.mid": "615ac3ef74be73fe4a27f3c0d9c9a61f405fa6cf5fb06fbd2b13f2586fee8307",
+  "score/extended-congas.rack-score.json": "e80455db6df8b5ddde8618a2530b5f2a63066ffd79fd5f95a326c3608c8021ec",
+  "score/extended.performance.mid": "0e677104e601c49ff4af9b383d58ad1d1910371187537b5a161a0a1353f6e7d5",
+  "score/extended.score.json": "ec4bff2a261c84f09f0588bed306c65a8f78af39d88df367b49e0ff4160bcede",
+  "score/extended.score.mid": "4e64ef5a23588bfbb7db462f01b8b32e52b93b309f6e4d576ca9db8963633d4e",
+  "score/lead-sheet.abc": "57c49f27d445b9400894edf8aa7085347f93fa4935b597b179f3eea35147c29f"
+ }
+}
