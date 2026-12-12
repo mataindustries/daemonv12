@@ -1,0 +1,70 @@
+{
+ "schema": "daemonv12.meinl-hand-drum-001.ensemble/1",
+ "title": "MEINL HAND DRUM 001 - Latin groove for three hands",
+ "description": "104 BPM, 16 bars, son clave 3-2 implied. One recorded drum played as three: tumba (tuned -3 semitones, left), conga (as recorded, center) and quinto (+3 semitones, right). The conga keeps a tumbao (heel-toe mutes, slap on 2, open tones on 4 and 4-and); the tumba answers on 4-and and 1; the quinto improvises with slaps, flams and rolls; a clave break in bars 13-14, a roll into the last downbeat and a palm damp.",
+ "bpm": 104,
+ "seed": 23,
+ "master": { "gainDb": 5.5, "effects": [ { "type": "compressor", "thresholdDb": -14, "ratio": 2, "attackMs": 3, "releaseMs": 150, "makeupGainDb": 3.5 }, { "type": "reverb", "roomSize": 0.35, "decaySeconds": 0.9, "wet": 0.1 } ] },
+ "drums": [
+  {
+   "id": "conga",
+   "description": "Conga (as recorded): tumbao.",
+   "pan": 0.05, "level": -9,
+   "humanize": { "timingMs": 5, "velocity": 0.035 },
+   "parts": [
+    { "at": 0, "repeat": 3, "every": 16, "notes": [
+      [0, 0, "mute", 0.42], [0.5, 0, "mute", 0.34], [1, 0, "slap", 0.82], [1.5, 0, "mute", 0.36],
+      [2, 0, "mute", 0.44], [2.5, 0, "mute", 0.35], [3, 0, "edge", 0.76], [3.5, 0, "edge", 0.72],
+      [4, 0, "mute", 0.42], [4.5, 0, "mute", 0.34], [5, 0, "slap", 0.86], [5.5, 0, "mute", 0.36],
+      [6, 0, "mute", 0.44], [6.5, 0, "mute", 0.35], [7, 0, "edge", 0.78], [7.5, 0, "edge", 0.74],
+      [8, 0, "mute", 0.42], [8.5, 0, "mute", 0.34], [9, 0, "slap", 0.82], [9.5, 0, "mute", 0.36],
+      [10, 0, "mute", 0.44], [10.5, 0, "mute", 0.35], [11, 0, "edge", 0.76], [11.5, 0, "edge", 0.72],
+      [12, 0, "mute", 0.45], [12.5, 0, "mute-press", 0.55], [13, 0, "slap", 0.9], [13.5, 0, "slap", 0.62],
+      [14, 0, "edge-ring", 0.8], [14.5, 0, "mute", 0.4], [15, 0, "edge", 0.82], [15.5, 0, "edge-ring", 0.86]
+    ] },
+    { "at": 48, "notes": [
+      [0, 0, "slap", 0.95], [1.5, 0, "slap", 0.9], [3, 0, "edge-ring", 0.92],
+      [5, 0, "slap", 0.95], [6, 0, "edge", 0.9], [7, 0, "mute", 0.5], [7.5, 0, "mute-press", 0.6],
+      [8, 4, "roll", 0.3, { "to": 1.0, "rate": 0.125, "rateTo": 0.09, "stroke": "roll" }],
+      [12, 0, "center", 1.0, { "flam": 22 }], [14, 0, "damp", 0, { "release": 0.3 }]
+    ] }
+   ]
+  },
+  {
+   "id": "tumba",
+   "description": "Tumba (-3 semitones): answers on 4-and and 1.",
+   "tune": -3, "pan": -0.4, "level": -9,
+   "humanize": { "timingMs": 6, "velocity": 0.03 },
+   "parts": [
+    { "at": 8, "repeat": 5, "every": 8, "notes": [
+      [3.5, 0, "center", 0.74], [4, 0, "center", 0.62], [6, 0, "body", 0.45], [7.5, 0, "edge", 0.78]
+    ] },
+    { "at": 48, "notes": [
+      [0, 0, "center", 0.92], [1.5, 0, "center", 0.86], [3, 0, "center", 0.9],
+      [5, 0, "center", 0.92], [6, 0, "center", 0.86],
+      [8, 0, "center", 0.6], [10, 0, "center", 0.75], [11, 0, "center", 0.85], [11.5, 0, "center", 0.9],
+      [12, 0, "center", 1.0], [14, 0, "damp", 0, { "release": 0.3 }]
+    ] }
+   ]
+  },
+  {
+   "id": "quinto",
+   "description": "Quinto (+3 semitones): improvised answers.",
+   "tune": 3, "pan": 0.45, "level": -11,
+   "humanize": { "timingMs": 7, "velocity": 0.04 },
+   "notes": [
+    [17.5, 0, "slap", 0.7], [18, 0, "slap", 0.82, { "flam": 25 }], [19.75, 0, "edge", 0.6],
+    [21, 0, "slap", 0.85], [22.5, 0, "mute-press", 0.7], [23, 0, "edge-ring", 0.75],
+    [24.5, 0, "slap", 0.7], [25, 0, "slap", 0.75], [25.5, 0, "slap", 0.9], [27, 0, "edge", 0.7],
+    [28, 2.5, "roll", 0.3, { "to": 0.9 }], [30.5, 0, "slap", 1.0], [31, 0, "edge-ring", 0.9],
+    [33.5, 0, "slap", 0.8], [34, 0, "edge", 0.65], [35.5, 0, "slap", 0.85], [37, 0, "slap", 0.7, { "flam": 30 }],
+    [38.5, 0, "edge-ring", 0.8], [39, 0, "edge-ring", 0.85],
+    [40.5, 0, "slap", 0.9], [41, 0, "slap", 0.75], [41.5, 0, "slap", 0.8], [42, 0, "slap", 0.95], [43.5, 0, "edge", 0.7],
+    [44, 2, "roll", 0.4, { "to": 0.9, "rate": 0.125, "rateTo": 0.1 }], [46, 0, "slap", 1.0, { "flam": 20 }], [46.5, 0, "slap", 0.9], [47, 0, "edge-ring", 1.0],
+    [48, 0, "slap", 0.95], [49.5, 0, "slap", 0.9], [51, 0, "slap", 0.95], [53, 0, "slap", 0.95], [54, 0, "slap", 0.9],
+    [59, 0, "slap", 0.9, { "flam": 25 }], [59.5, 0, "slap", 0.95],
+    [60, 0, "edge-ring", 1.0], [62, 0, "damp", 0, { "release": 0.3 }]
+   ]
+  }
+ ]
+}

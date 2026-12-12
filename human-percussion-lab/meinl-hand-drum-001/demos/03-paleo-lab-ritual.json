@@ -1,0 +1,57 @@
+{
+ "schema": "daemonv12.meinl-hand-drum-001.ensemble/1",
+ "title": "MEINL HAND DRUM 001 - PALEO LAB ritual",
+ "description": "66 BPM, 12 bars and a cave tail. One recorded drum becomes three ritual voices in a cave: a hide drum tuned 3 semitones down (open strokes, pressed mutes that talk upward, a recorded roll swelling into the climax), a hollow trunk (body strokes tuned down, a dotted-quarter ostinato three against four) and bone rattles (dry knocks and light finger rolls tuned up). Long Schroeder reverb as the cave; nothing synthetic.",
+ "bpm": 66,
+ "seed": 41,
+ "master": { "gainDb": 6.5, "effects": [ { "type": "highpass", "frequencyHz": 35 }, { "type": "compressor", "thresholdDb": -16, "ratio": 1.6, "attackMs": 8, "releaseMs": 250, "makeupGainDb": 2 } ] },
+ "drums": [
+  {
+   "id": "hide",
+   "description": "Hide drum (-3 semitones).",
+   "tune": -3, "pan": -0.1, "level": -8, "damping": "natural",
+   "humanize": { "timingMs": 9, "velocity": 0.03 },
+   "effects": [ { "type": "reverb", "roomSize": 0.95, "decaySeconds": 4.5, "wet": 0.32 } ],
+   "notes": [
+    [0, 0, "center", 0.55], [2, 0, "center", 0.38], [3, 0, "center", 0.48],
+    [4, 0, "center", 0.62], [6, 0, "center", 0.42], [7, 0, "center", 0.52],
+    [8, 0, "center", 0.68], [9.5, 0, "mute-press", 0.55], [10, 0, "center", 0.5], [11, 0, "center", 0.58], [11.5, 0, "mute", 0.45],
+    [12, 0, "center", 0.72], [13.5, 0, "mute-press", 0.6], [14, 0, "center", 0.55], [15, 0, "edge", 0.62], [15.5, 0, "edge", 0.66],
+    [16, 0, "center", 0.8, { "flam": 40 }], [18, 0, "center", 0.6], [18.75, 0, "mute-press", 0.7], [19, 0, "center", 0.66],
+    [20, 0, "center", 0.82, { "flam": 40 }], [21.5, 0, "edge-ring", 0.7], [22, 0, "center", 0.64], [23, 0, "mute-press", 0.78], [23.5, 0, "mute-press", 0.85],
+    [24, 0, "center", 0.86], [25.5, 0, "center", 0.7], [26, 0, "center", 0.74], [27, 0, "edge", 0.8],
+    [32, 0, "swell", 1.0],
+    [33.5, 0, "center", 0.84], [34, 0, "center", 0.9], [35, 0, "mute-press", 0.88], [35.5, 0, "slap", 0.86],
+    [36, 0, "center", 1.0, { "flam": 35 }], [37.5, 0, "center", 0.84], [38, 0, "center", 0.9], [39, 0, "edge-ring", 0.92], [39.5, 0, "mute-press", 0.9],
+    [40, 0, "center", 0.92], [42, 0, "center", 0.7], [43, 0, "center", 0.6],
+    [44, 0, "center", 1.0, { "flam": 45, "ring": true }], [47, 0, "damp", 0, { "release": 0.8 }]
+   ]
+  },
+  {
+   "id": "trunk",
+   "description": "Hollow trunk: body strokes tuned down, dotted-quarter ostinato.",
+   "tune": -2, "pan": 0.4, "level": -6,
+   "humanize": { "timingMs": 6, "velocity": 0.04 },
+   "effects": [ { "type": "lowpass", "frequencyHz": 3500 }, { "type": "reverb", "roomSize": 0.9, "decaySeconds": 3.5, "wet": 0.3 } ],
+   "parts": [
+    { "at": 4, "repeat": 6, "every": 6, "notes": [
+      [0, 0, "body-ring", 0.62], [1.5, 0, "body-open", 0.5], [3, 0, "body-ring", 0.66], [4.5, 0, "body", 0.55]
+    ] },
+    { "at": 40, "notes": [ [0, 0, "body-ring", 0.7], [1.5, 0, "body-open", 0.55], [3, 0, "body-ring", 0.6], [4.5, 0, "body-ring", 0.5] ] }
+   ]
+  },
+  {
+   "id": "bone",
+   "description": "Bone rattles: dry knocks and light finger rolls tuned up.",
+   "tune": 3, "pan": -0.5, "level": -10,
+   "humanize": { "timingMs": 5, "velocity": 0.05 },
+   "effects": [ { "type": "highpass", "frequencyHz": 400 }, { "type": "reverb", "roomSize": 0.85, "decaySeconds": 2.8, "wet": 0.35 } ],
+   "parts": [
+    { "at": 8, "repeat": 4, "every": 4, "notes": [ [0.75, 0, "body", 0.5], [1.75, 0, "body", 0.45], [2.75, 0, "body", 0.55], [3.5, 0, "body", 0.4], [3.75, 0, "body", 0.5] ] },
+    { "at": 24, "notes": [ [0, 4, "roll", 0.2, { "to": 0.6, "rate": 0.1875, "rateTo": 0.0625 }], [4, 4, "roll", 0.6, { "to": 0.75, "rate": 0.0625 }], [8, 0, "slap", 0.85] ] },
+    { "at": 32, "repeat": 2, "every": 4, "notes": [ [0.5, 0, "body", 0.7], [1.25, 0, "body", 0.55], [1.75, 0, "body", 0.65], [2.5, 0, "body", 0.7], [3.25, 0, "body", 0.55], [3.75, 0, "body", 0.75] ] },
+    { "at": 40, "notes": [ [0, 3, "roll", 0.6, { "to": 0.15, "rate": 0.0625, "rateTo": 0.25 }], [3, 0, "mute", 0.12] ] }
+   ]
+  }
+ ]
+}
