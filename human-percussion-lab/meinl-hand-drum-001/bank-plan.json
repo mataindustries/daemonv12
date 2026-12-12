@@ -1,0 +1,7938 @@
+{
+ "schema": "daemonv12.human-percussion-lab.bank-plan/1",
+ "instrument": "meinl-hand-drum-001",
+ "referenceF0Hz": 123.23,
+ "tuning": {
+  "rolls": {
+   "recordedF0Hz": 115.3,
+   "ratio": 1.068777,
+   "semitones": 1.15
+  }
+ },
+ "extract": {
+  "sampleRate": 44100,
+  "preRollFrames": 88,
+  "fadeInFrames": 66,
+  "guardFrames": 220,
+  "tailPadMs": 50,
+  "completeFadeMs": 100,
+  "completeFadeShare": 0.3,
+  "cutFadeShare": 0.4,
+  "cutFadeMinMs": 30,
+  "cutFadeMaxMs": 200,
+  "maxSeconds": 4
+ },
+ "rules": {
+  "minLowGainDb": 10,
+  "f0RangeHz": [
+   108,
+   150
+  ],
+  "minPeakDbfs": -40,
+  "pressedMuteHz": 130.5,
+  "brightHighRatioDb": -10,
+  "brightCentroidHz": 1000,
+  "darkHighRatioDb": -14,
+  "dryDecay20Ms": 80,
+  "maxOpenCutDb": -20,
+  "minOpenRingMs": 150,
+  "maxShortCutDb": -12,
+  "minShortGapMs": 60,
+  "isolatedGapDb": 12,
+  "maxContactMaskingDb": 0
+ },
+ "layers": {
+  "maxLayers": 4,
+  "maxSpanDb": 9,
+  "minPerLayer": 2,
+  "roundRobinCap": 5
+ },
+ "articulations": [
+  {
+   "name": "center",
+   "source": "center",
+   "description": "open stroke in the middle of the head: the 123 Hz fundamental dominates, dark attack, rings 0.6-1.5 s",
+   "open": true,
+   "strokes": 21,
+   "usable": 15,
+   "layerRule": "smallest layer count from 2 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -42.435,
+      -34.869
+     ],
+     "candidates": 5,
+     "samples": [
+      "center-1a",
+      "center-1b",
+      "center-1c",
+      "center-1d",
+      "center-1e"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -31.331,
+      -25.231
+     ],
+     "candidates": 5,
+     "samples": [
+      "center-2a",
+      "center-2b",
+      "center-2c",
+      "center-2d",
+      "center-2e"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -20.756,
+      -12.72
+     ],
+     "candidates": 5,
+     "samples": [
+      "center-3a",
+      "center-3b",
+      "center-3c",
+      "center-3d",
+      "center-3e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "edge",
+   "source": "edge",
+   "description": "open stroke near the edge, fundamental-dominant ring, a little brighter than center",
+   "open": true,
+   "strokes": 14,
+   "usable": 10,
+   "layerRule": "smallest layer count from 1 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -32.382,
+      -29.504
+     ],
+     "candidates": 2,
+     "samples": [
+      "edge-1a",
+      "edge-1b"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -25.462,
+      -23.377
+     ],
+     "candidates": 3,
+     "samples": [
+      "edge-2a",
+      "edge-2b",
+      "edge-2c"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -19.287,
+      -15.129
+     ],
+     "candidates": 5,
+     "samples": [
+      "edge-3a",
+      "edge-3b",
+      "edge-3c",
+      "edge-3d",
+      "edge-3e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "edge-ring",
+   "source": "edge",
+   "description": "edge stroke whose ring is dominated by the 452-482 Hz overtone instead of the fundamental (tone > fundamental)",
+   "open": true,
+   "strokes": 6,
+   "usable": 6,
+   "layerRule": "no count keeps spans <= 9 dB; tightest of 1/2/3",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -34.074,
+      -23.315
+     ],
+     "candidates": 2,
+     "samples": [
+      "edge-ring-1a",
+      "edge-ring-1b"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -21.204,
+      -14.281
+     ],
+     "candidates": 4,
+     "samples": [
+      "edge-ring-2a",
+      "edge-ring-2b",
+      "edge-ring-2c",
+      "edge-ring-2d"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mute",
+   "source": "muted",
+   "description": "stroke with the hand left on the head: short thud, decays in 100-300 ms, pitch 125-129 Hz",
+   "open": false,
+   "strokes": 32,
+   "usable": 23,
+   "layerRule": "smallest layer count from 3 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -27.662,
+      -26.158
+     ],
+     "candidates": 2,
+     "samples": [
+      "mute-1a",
+      "mute-1b"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -24.362,
+      -22.516
+     ],
+     "candidates": 11,
+     "samples": [
+      "mute-2a",
+      "mute-2b",
+      "mute-2c",
+      "mute-2d",
+      "mute-2e"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -21.779,
+      -19.454
+     ],
+     "candidates": 10,
+     "samples": [
+      "mute-3a",
+      "mute-3b",
+      "mute-3c",
+      "mute-3d",
+      "mute-3e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mute-press",
+   "source": "muted",
+   "description": "muted stroke pressed harder: the head tension and pitch rise to 133-140 Hz",
+   "open": false,
+   "strokes": 9,
+   "usable": 6,
+   "layerRule": "smallest layer count from 1 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -24.968,
+      -20.483
+     ],
+     "candidates": 6,
+     "samples": [
+      "mute-press-1a",
+      "mute-press-1b",
+      "mute-press-1c",
+      "mute-press-1d",
+      "mute-press-1e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "slap",
+   "source": "slap",
+   "description": "slap: bright crack over the head ring; recorded in fast patterns, so most rings are shortened by the next slap",
+   "open": true,
+   "strokes": 77,
+   "usable": 33,
+   "layerRule": "smallest layer count from 4 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -32.509,
+      -29.758
+     ],
+     "candidates": 3,
+     "samples": [
+      "slap-1a",
+      "slap-1b",
+      "slap-1c"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -26.917,
+      -22.962
+     ],
+     "candidates": 13,
+     "samples": [
+      "slap-2a",
+      "slap-2b",
+      "slap-2c",
+      "slap-2d",
+      "slap-2e"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -21.07,
+      -17.05
+     ],
+     "candidates": 15,
+     "samples": [
+      "slap-3a",
+      "slap-3b",
+      "slap-3c",
+      "slap-3d",
+      "slap-3e"
+     ]
+    },
+    {
+     "layer": 4,
+     "loudnessDb": [
+      -13.027,
+      -10.263
+     ],
+     "candidates": 2,
+     "samples": [
+      "slap-4a",
+      "slap-4b"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "body",
+   "source": "body",
+   "description": "bright knock from the BODY recording (energy above 2 kHz, attack centroid over 1 kHz), dry: falls 20 dB within 80 ms",
+   "open": false,
+   "strokes": 26,
+   "usable": 23,
+   "layerRule": "smallest layer count from 3 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -46.765,
+      -38.141
+     ],
+     "candidates": 5,
+     "samples": [
+      "body-1a",
+      "body-1b",
+      "body-1c",
+      "body-1d",
+      "body-1e"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -35.441,
+      -33.345
+     ],
+     "candidates": 7,
+     "samples": [
+      "body-2a",
+      "body-2b",
+      "body-2c",
+      "body-2d",
+      "body-2e"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -31.475,
+      -28.324
+     ],
+     "candidates": 11,
+     "samples": [
+      "body-3a",
+      "body-3b",
+      "body-3c",
+      "body-3d",
+      "body-3e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "body-open",
+   "source": "body",
+   "description": "bright knock from the BODY recording that leaves the head ringing at its 123 Hz fundamental (20 dB decay takes over 80 ms)",
+   "open": true,
+   "strokes": 37,
+   "usable": 17,
+   "layerRule": "smallest layer count from 2 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -39.465,
+      -33.768
+     ],
+     "candidates": 6,
+     "samples": [
+      "body-open-1a",
+      "body-open-1b",
+      "body-open-1c",
+      "body-open-1d",
+      "body-open-1e"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -29.923,
+      -26.379
+     ],
+     "candidates": 11,
+     "samples": [
+      "body-open-2a",
+      "body-open-2b",
+      "body-open-2c",
+      "body-open-2d",
+      "body-open-2e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "body-ring",
+   "source": "body",
+   "description": "dark stroke from the BODY recording (attack centroid under 1 kHz) whose ring is dominated by the 467 Hz mode, not the fundamental",
+   "open": true,
+   "strokes": 22,
+   "usable": 5,
+   "layerRule": "smallest layer count from 1 with spans <= 9 dB",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -38.451,
+      -29.715
+     ],
+     "candidates": 2,
+     "samples": [
+      "body-ring-1a",
+      "body-ring-1b"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -28.616,
+      -25.988
+     ],
+     "candidates": 3,
+     "samples": [
+      "body-ring-2a",
+      "body-ring-2b",
+      "body-ring-2c"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "roll",
+   "source": "rolls",
+   "description": "single finger stroke from the recorded roll: light, fundamental-dominant; recorded with the head tuned to 115 Hz",
+   "open": false,
+   "strokes": 94,
+   "usable": 46,
+   "layerRule": "no count keeps spans <= 9 dB; tightest of 4",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -42.826,
+      -38.022
+     ],
+     "candidates": 10,
+     "samples": [
+      "roll-1a",
+      "roll-1b",
+      "roll-1c",
+      "roll-1d",
+      "roll-1e"
+     ]
+    },
+    {
+     "layer": 2,
+     "loudnessDb": [
+      -34.013,
+      -31.433
+     ],
+     "candidates": 11,
+     "samples": [
+      "roll-2a",
+      "roll-2b",
+      "roll-2c",
+      "roll-2d",
+      "roll-2e"
+     ]
+    },
+    {
+     "layer": 3,
+     "loudnessDb": [
+      -28.586,
+      -27.016
+     ],
+     "candidates": 20,
+     "samples": [
+      "roll-3a",
+      "roll-3b",
+      "roll-3c",
+      "roll-3d",
+      "roll-3e"
+     ]
+    },
+    {
+     "layer": 4,
+     "loudnessDb": [
+      -24.144,
+      -19.937
+     ],
+     "candidates": 5,
+     "samples": [
+      "roll-4a",
+      "roll-4b",
+      "roll-4c",
+      "roll-4d",
+      "roll-4e"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "roll-swell",
+   "source": "rolls",
+   "open": true,
+   "strokes": 1,
+   "usable": 1,
+   "layerRule": "one recorded phrase",
+   "description": "the recorded roll from 13.06 s: accelerando to ten strokes a second, crescendo into the accent at 16.66 s and its ring; measured values are the landing accent's",
+   "layers": [
+    {
+     "layer": 1,
+     "loudnessDb": [
+      -13.727,
+      -13.727
+     ],
+     "candidates": 1,
+     "samples": [
+      "roll-swell"
+     ]
+    }
+   ]
+  }
+ ],
+ "samples": [
+  {
+   "name": "center-1a",
+   "articulation": "center",
+   "layer": 1,
+   "rr": 0,
+   "source": "center",
+   "onset": 180286,
+   "start": 180198,
+   "end": 214905,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -42.435,
+    "peakDbfs": -26.642,
+    "attackMs": 5.488,
+    "crestDb": 13.535,
+    "transientCentroidHz": 301.257,
+    "highRatioDb": -19.803,
+    "fundamentalHz": 123.393,
+    "toneDominanceDb": -17.61,
+    "decay20Ms": 380,
+    "t60Ms": 1915.232,
+    "naturalEndMs": 735,
+    "maskingDb": -29.794,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-1b",
+   "articulation": "center",
+   "layer": 1,
+   "rr": 1,
+   "source": "center",
+   "onset": 332744,
+   "start": 332656,
+   "end": 369568,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -41.828,
+    "peakDbfs": -26.258,
+    "attackMs": 5.488,
+    "crestDb": 13.277,
+    "transientCentroidHz": 268.683,
+    "highRatioDb": -23.036,
+    "fundamentalHz": 123.284,
+    "toneDominanceDb": -18.801,
+    "decay20Ms": 420,
+    "t60Ms": 1976.053,
+    "naturalEndMs": 785,
+    "maskingDb": -28.807,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-1c",
+   "articulation": "center",
+   "layer": 1,
+   "rr": 2,
+   "source": "center",
+   "onset": 475863,
+   "start": 475775,
+   "end": 504969,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.562,
+    "peakDbfs": -21.636,
+    "attackMs": 5.488,
+    "crestDb": 14.218,
+    "transientCentroidHz": 256.28,
+    "highRatioDb": -22.148,
+    "fundamentalHz": 123.238,
+    "toneDominanceDb": -19.389,
+    "decay20Ms": 105,
+    "t60Ms": 1219.13,
+    "naturalEndMs": 610,
+    "maskingDb": -32.137,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-1d",
+   "articulation": "center",
+   "layer": 1,
+   "rr": 3,
+   "source": "center",
+   "onset": 256332,
+   "start": 256244,
+   "end": 294479,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.512,
+    "peakDbfs": -22.525,
+    "attackMs": 5.488,
+    "crestDb": 13.716,
+    "transientCentroidHz": 311.329,
+    "highRatioDb": -18.471,
+    "fundamentalHz": 123.338,
+    "toneDominanceDb": -21.521,
+    "decay20Ms": 375,
+    "t60Ms": 1938.249,
+    "naturalEndMs": 815,
+    "maskingDb": -28.344,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-1e",
+   "articulation": "center",
+   "layer": 1,
+   "rr": 4,
+   "source": "center",
+   "onset": 403043,
+   "start": 402955,
+   "end": 445159,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -34.869,
+    "peakDbfs": -20.764,
+    "attackMs": 11.474,
+    "crestDb": 11.504,
+    "transientCentroidHz": 198.429,
+    "highRatioDb": -21.086,
+    "fundamentalHz": 123.267,
+    "toneDominanceDb": -29.276,
+    "decay20Ms": 335,
+    "t60Ms": 1772.023,
+    "naturalEndMs": 905,
+    "maskingDb": -32.737,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-2a",
+   "articulation": "center",
+   "layer": 2,
+   "rr": 0,
+   "source": "center",
+   "onset": 709902,
+   "start": 709814,
+   "end": 755766,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -31.331,
+    "peakDbfs": -14.819,
+    "attackMs": 6.485,
+    "crestDb": 13.945,
+    "transientCentroidHz": 273.557,
+    "highRatioDb": -19.392,
+    "fundamentalHz": 123.259,
+    "toneDominanceDb": -24.143,
+    "decay20Ms": 270,
+    "t60Ms": 1924.176,
+    "naturalEndMs": 990,
+    "maskingDb": -36.872,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-2b",
+   "articulation": "center",
+   "layer": 2,
+   "rr": 1,
+   "source": "center",
+   "onset": 564869,
+   "start": 564781,
+   "end": 620876,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.787,
+    "peakDbfs": -17.279,
+    "attackMs": 6.485,
+    "crestDb": 9.223,
+    "transientCentroidHz": 190.578,
+    "highRatioDb": -22.538,
+    "fundamentalHz": 123.254,
+    "toneDominanceDb": -37.362,
+    "decay20Ms": 465,
+    "t60Ms": 1916.958,
+    "naturalEndMs": 1220,
+    "maskingDb": -39.347,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-2c",
+   "articulation": "center",
+   "layer": 2,
+   "rr": 2,
+   "source": "center",
+   "onset": 777933,
+   "start": 777845,
+   "end": 818726,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.965,
+    "peakDbfs": -8.366,
+    "attackMs": 6.485,
+    "crestDb": 16.093,
+    "transientCentroidHz": 364.5,
+    "highRatioDb": -16.845,
+    "fundamentalHz": 123.238,
+    "toneDominanceDb": -18.209,
+    "decay20Ms": 35,
+    "t60Ms": 1087.763,
+    "naturalEndMs": 875,
+    "maskingDb": -37.625,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-2d",
+   "articulation": "center",
+   "layer": 2,
+   "rr": 3,
+   "source": "center",
+   "onset": 636912,
+   "start": 636824,
+   "end": 691817,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.499,
+    "peakDbfs": -10.97,
+    "attackMs": 6.485,
+    "crestDb": 13.136,
+    "transientCentroidHz": 269.078,
+    "highRatioDb": -20.081,
+    "fundamentalHz": 123.251,
+    "toneDominanceDb": -34.692,
+    "decay20Ms": 385,
+    "t60Ms": 1866.24,
+    "naturalEndMs": 1195,
+    "maskingDb": -32.288,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-2e",
+   "articulation": "center",
+   "layer": 2,
+   "rr": 4,
+   "source": "center",
+   "onset": 845371,
+   "start": 845283,
+   "end": 901378,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -25.231,
+    "peakDbfs": -9.858,
+    "attackMs": 6.485,
+    "crestDb": 12.912,
+    "transientCentroidHz": 261.811,
+    "highRatioDb": -19.662,
+    "fundamentalHz": 123.244,
+    "toneDominanceDb": -33.146,
+    "decay20Ms": 355,
+    "t60Ms": 1867.042,
+    "naturalEndMs": 1220,
+    "maskingDb": -39.057,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-3a",
+   "articulation": "center",
+   "layer": 3,
+   "rr": 0,
+   "source": "center",
+   "onset": 1197545,
+   "start": 1197457,
+   "end": 1257962,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -20.756,
+    "peakDbfs": -2.512,
+    "attackMs": 5.986,
+    "crestDb": 16.393,
+    "transientCentroidHz": 492.226,
+    "highRatioDb": -12.925,
+    "fundamentalHz": 123.212,
+    "toneDominanceDb": -7.471,
+    "decay20Ms": 290,
+    "t60Ms": 1593.862,
+    "naturalEndMs": 1320,
+    "maskingDb": -32.542,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-3b",
+   "articulation": "center",
+   "layer": 3,
+   "rr": 1,
+   "source": "center",
+   "onset": 1134250,
+   "start": 1134162,
+   "end": 1197093,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -19.779,
+    "peakDbfs": -0.029,
+    "attackMs": 1.995,
+    "crestDb": 17.777,
+    "transientCentroidHz": 410.62,
+    "highRatioDb": -14.558,
+    "fundamentalHz": 123.216,
+    "toneDominanceDb": -18.165,
+    "decay20Ms": 235,
+    "t60Ms": 2171.785,
+    "naturalEndMs": 1375,
+    "maskingDb": -38.246,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-3c",
+   "articulation": "center",
+   "layer": 3,
+   "rr": 2,
+   "source": "center",
+   "onset": 1070389,
+   "start": 1070301,
+   "end": 1134030,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -18.432,
+    "peakDbfs": -2.539,
+    "attackMs": 5.488,
+    "crestDb": 14.45,
+    "transientCentroidHz": 479.469,
+    "highRatioDb": -14.982,
+    "fundamentalHz": 123.227,
+    "toneDominanceDb": -12.886,
+    "decay20Ms": 450,
+    "t60Ms": 2123.265,
+    "naturalEndMs": 1448.095,
+    "maskingDb": -36.282,
+    "cutAtDb": -47.537
+   }
+  },
+  {
+   "name": "center-3d",
+   "articulation": "center",
+   "layer": 3,
+   "rr": 3,
+   "source": "center",
+   "onset": 1002242,
+   "start": 1002154,
+   "end": 1070169,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -16.33,
+    "peakDbfs": -2.893,
+    "attackMs": 5.986,
+    "crestDb": 11.905,
+    "transientCentroidHz": 448.977,
+    "highRatioDb": -17.543,
+    "fundamentalHz": 123.214,
+    "toneDominanceDb": -8.991,
+    "decay20Ms": 470,
+    "t60Ms": 1775.095,
+    "naturalEndMs": 1535,
+    "maskingDb": -38.505,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "center-3e",
+   "articulation": "center",
+   "layer": 3,
+   "rr": 4,
+   "source": "center",
+   "onset": 933840,
+   "start": 933752,
+   "end": 1002022,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -12.72,
+    "peakDbfs": -2.496,
+    "attackMs": 5.986,
+    "crestDb": 8.717,
+    "transientCentroidHz": 282.041,
+    "highRatioDb": -22.812,
+    "fundamentalHz": 123.327,
+    "toneDominanceDb": -22.597,
+    "decay20Ms": 775,
+    "t60Ms": 1901.277,
+    "naturalEndMs": 1551.066,
+    "maskingDb": -37.748,
+    "cutAtDb": -44.038
+   }
+  },
+  {
+   "name": "edge-1a",
+   "articulation": "edge",
+   "layer": 1,
+   "rr": 0,
+   "source": "edge",
+   "onset": 145233,
+   "start": 145145,
+   "end": 189113,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -32.382,
+    "peakDbfs": -19.327,
+    "attackMs": 16.961,
+    "crestDb": 10.902,
+    "transientCentroidHz": 411.381,
+    "highRatioDb": -19.202,
+    "fundamentalHz": 123.408,
+    "toneDominanceDb": -9.005,
+    "decay20Ms": 380,
+    "t60Ms": 1720.828,
+    "naturalEndMs": 945,
+    "maskingDb": -36.596,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-1b",
+   "articulation": "edge",
+   "layer": 1,
+   "rr": 1,
+   "source": "edge",
+   "onset": 839835,
+   "start": 839747,
+   "end": 883053,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.504,
+    "peakDbfs": -14.57,
+    "attackMs": 10.975,
+    "crestDb": 13.26,
+    "transientCentroidHz": 836.128,
+    "highRatioDb": -10.851,
+    "fundamentalHz": 123.406,
+    "toneDominanceDb": -10.083,
+    "decay20Ms": 275,
+    "t60Ms": 1491.668,
+    "naturalEndMs": 930,
+    "maskingDb": -38.739,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-2a",
+   "articulation": "edge",
+   "layer": 2,
+   "rr": 0,
+   "source": "edge",
+   "onset": 381508,
+   "start": 381420,
+   "end": 431341,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -25.462,
+    "peakDbfs": -12.302,
+    "attackMs": 16.463,
+    "crestDb": 10.841,
+    "transientCentroidHz": 397.176,
+    "highRatioDb": -24.85,
+    "fundamentalHz": 123.435,
+    "toneDominanceDb": -12.097,
+    "decay20Ms": 290,
+    "t60Ms": 1645.902,
+    "naturalEndMs": 1080,
+    "maskingDb": -42.191,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-2b",
+   "articulation": "edge",
+   "layer": 2,
+   "rr": 1,
+   "source": "edge",
+   "onset": 264048,
+   "start": 263960,
+   "end": 315645,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -23.84,
+    "peakDbfs": -10.371,
+    "attackMs": 8.481,
+    "crestDb": 11.239,
+    "transientCentroidHz": 381.197,
+    "highRatioDb": -25.295,
+    "fundamentalHz": 123.434,
+    "toneDominanceDb": -7.202,
+    "decay20Ms": 310,
+    "t60Ms": 1558.729,
+    "naturalEndMs": 1120,
+    "maskingDb": -44.296,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-2c",
+   "articulation": "edge",
+   "layer": 2,
+   "rr": 2,
+   "source": "edge",
+   "onset": 204405,
+   "start": 204317,
+   "end": 256002,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -23.377,
+    "peakDbfs": -9.795,
+    "attackMs": 16.463,
+    "crestDb": 11.381,
+    "transientCentroidHz": 429.776,
+    "highRatioDb": -19.978,
+    "fundamentalHz": 123.422,
+    "toneDominanceDb": -6.633,
+    "decay20Ms": 305,
+    "t60Ms": 1562.123,
+    "naturalEndMs": 1120,
+    "maskingDb": -41.544,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-3a",
+   "articulation": "edge",
+   "layer": 3,
+   "rr": 0,
+   "source": "edge",
+   "onset": 575814,
+   "start": 575726,
+   "end": 635997,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -19.287,
+    "peakDbfs": -6.14,
+    "attackMs": 16.463,
+    "crestDb": 11.328,
+    "transientCentroidHz": 494.431,
+    "highRatioDb": -19.829,
+    "fundamentalHz": 123.401,
+    "toneDominanceDb": -8.381,
+    "decay20Ms": 420,
+    "t60Ms": 1632.205,
+    "naturalEndMs": 1369.683,
+    "maskingDb": -34.68,
+    "cutAtDb": -46.929
+   }
+  },
+  {
+   "name": "edge-3b",
+   "articulation": "edge",
+   "layer": 3,
+   "rr": 1,
+   "source": "edge",
+   "onset": 698865,
+   "start": 698777,
+   "end": 772733,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -16.488,
+    "peakDbfs": -4.289,
+    "attackMs": 8.481,
+    "crestDb": 10.386,
+    "transientCentroidHz": 363.94,
+    "highRatioDb": -28.561,
+    "fundamentalHz": 123.348,
+    "toneDominanceDb": -19.128,
+    "decay20Ms": 510,
+    "t60Ms": 1943.738,
+    "naturalEndMs": 1625,
+    "maskingDb": -33.542,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-3c",
+   "articulation": "edge",
+   "layer": 3,
+   "rr": 2,
+   "source": "edge",
+   "onset": 517815,
+   "start": 517727,
+   "end": 575594,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -15.97,
+    "peakDbfs": -4.013,
+    "attackMs": 10.476,
+    "crestDb": 10.469,
+    "transientCentroidHz": 382.05,
+    "highRatioDb": -24.42,
+    "fundamentalHz": 123.404,
+    "toneDominanceDb": -11.987,
+    "decay20Ms": 560,
+    "t60Ms": 1982.648,
+    "naturalEndMs": 1315.17,
+    "maskingDb": -37.513,
+    "cutAtDb": -42.366
+   }
+  },
+  {
+   "name": "edge-3d",
+   "articulation": "edge",
+   "layer": 3,
+   "rr": 3,
+   "source": "edge",
+   "onset": 636217,
+   "start": 636129,
+   "end": 698645,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -15.97,
+    "peakDbfs": -4.998,
+    "attackMs": 16.961,
+    "crestDb": 9.683,
+    "transientCentroidHz": 351.04,
+    "highRatioDb": -20.882,
+    "fundamentalHz": 123.354,
+    "toneDominanceDb": -14.258,
+    "decay20Ms": 685,
+    "t60Ms": 1913.257,
+    "naturalEndMs": 1420.59,
+    "maskingDb": -38.372,
+    "cutAtDb": -45.996
+   }
+  },
+  {
+   "name": "edge-3e",
+   "articulation": "edge",
+   "layer": 3,
+   "rr": 4,
+   "source": "edge",
+   "onset": 894428,
+   "start": 894340,
+   "end": 955570,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -15.129,
+    "peakDbfs": -3.111,
+    "attackMs": 10.476,
+    "crestDb": 11.057,
+    "transientCentroidHz": 580.587,
+    "highRatioDb": -15.443,
+    "fundamentalHz": 123.401,
+    "toneDominanceDb": -20.435,
+    "decay20Ms": 695,
+    "t60Ms": 1837.622,
+    "naturalEndMs": 1391.429,
+    "maskingDb": -43.642,
+    "cutAtDb": -47.33
+   }
+  },
+  {
+   "name": "edge-ring-1a",
+   "articulation": "edge-ring",
+   "layer": 1,
+   "rr": 0,
+   "source": "edge",
+   "onset": 322458,
+   "start": 322370,
+   "end": 357518,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -34.074,
+    "peakDbfs": -20.757,
+    "attackMs": 15.964,
+    "crestDb": 11.469,
+    "transientCentroidHz": 565.442,
+    "highRatioDb": -19.588,
+    "fundamentalHz": 123.501,
+    "toneDominanceDb": 7.825,
+    "decay20Ms": 260,
+    "t60Ms": 1229.864,
+    "naturalEndMs": 745,
+    "maskingDb": -33.713,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-ring-1b",
+   "articulation": "edge-ring",
+   "layer": 1,
+   "rr": 1,
+   "source": "edge",
+   "onset": 459657,
+   "start": 459569,
+   "end": 503316,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -23.315,
+    "peakDbfs": -8.622,
+    "attackMs": 15.465,
+    "crestDb": 12.877,
+    "transientCentroidHz": 648.167,
+    "highRatioDb": -24.743,
+    "fundamentalHz": 123.43,
+    "toneDominanceDb": 3.639,
+    "decay20Ms": 300,
+    "t60Ms": 1157.079,
+    "naturalEndMs": 940,
+    "maskingDb": -41.047,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-ring-2a",
+   "articulation": "edge-ring",
+   "layer": 2,
+   "rr": 0,
+   "source": "edge",
+   "onset": 1102325,
+   "start": 1102237,
+   "end": 1152379,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.204,
+    "peakDbfs": -8.135,
+    "attackMs": 10.975,
+    "crestDb": 10.946,
+    "transientCentroidHz": 465.168,
+    "highRatioDb": -19.709,
+    "fundamentalHz": 123.503,
+    "toneDominanceDb": 4.774,
+    "decay20Ms": 255,
+    "t60Ms": 1205.205,
+    "naturalEndMs": 1085,
+    "maskingDb": -36.305,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-ring-2b",
+   "articulation": "edge-ring",
+   "layer": 2,
+   "rr": 1,
+   "source": "edge",
+   "onset": 777812,
+   "start": 777724,
+   "end": 830512,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -19.11,
+    "peakDbfs": -6.306,
+    "attackMs": 15.964,
+    "crestDb": 10.986,
+    "transientCentroidHz": 491.113,
+    "highRatioDb": -23.88,
+    "fundamentalHz": 123.358,
+    "toneDominanceDb": 2.091,
+    "decay20Ms": 320,
+    "t60Ms": 1205.373,
+    "naturalEndMs": 1145,
+    "maskingDb": -41.184,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-ring-2c",
+   "articulation": "edge-ring",
+   "layer": 2,
+   "rr": 2,
+   "source": "edge",
+   "onset": 1027919,
+   "start": 1027831,
+   "end": 1073122,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -18.361,
+    "peakDbfs": -5.572,
+    "attackMs": 6.984,
+    "crestDb": 11.283,
+    "transientCentroidHz": 579.085,
+    "highRatioDb": -21.844,
+    "fundamentalHz": 123.47,
+    "toneDominanceDb": 22.381,
+    "decay20Ms": 335,
+    "t60Ms": 1128.083,
+    "naturalEndMs": 975,
+    "maskingDb": -33.09,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "edge-ring-2d",
+   "articulation": "edge-ring",
+   "layer": 2,
+   "rr": 3,
+   "source": "edge",
+   "onset": 955790,
+   "start": 955702,
+   "end": 1023925,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -14.281,
+    "peakDbfs": -2.323,
+    "attackMs": 8.98,
+    "crestDb": 10.442,
+    "transientCentroidHz": 435.314,
+    "highRatioDb": -21.442,
+    "fundamentalHz": 123.444,
+    "toneDominanceDb": 2.809,
+    "decay20Ms": 450,
+    "t60Ms": 1764.678,
+    "naturalEndMs": 1495,
+    "maskingDb": -38.604,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-1a",
+   "articulation": "mute",
+   "layer": 1,
+   "rr": 0,
+   "source": "muted",
+   "onset": 67310,
+   "start": 67222,
+   "end": 75469,
+   "fadeIn": 66,
+   "fadeOut": 2448,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -27.662,
+    "peakDbfs": -7.174,
+    "attackMs": 1.497,
+    "crestDb": 18.041,
+    "transientCentroidHz": 367.004,
+    "highRatioDb": -18.603,
+    "fundamentalHz": 128.559,
+    "toneDominanceDb": -19.746,
+    "decay20Ms": 35,
+    "t60Ms": 101.579,
+    "naturalEndMs": 135,
+    "maskingDb": -41.268,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-1b",
+   "articulation": "mute",
+   "layer": 1,
+   "rr": 1,
+   "source": "muted",
+   "onset": 402792,
+   "start": 402704,
+   "end": 413156,
+   "fadeIn": 66,
+   "fadeOut": 3109,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.158,
+    "peakDbfs": -8.667,
+    "attackMs": 6.485,
+    "crestDb": 15.535,
+    "transientCentroidHz": 558.884,
+    "highRatioDb": -12.526,
+    "fundamentalHz": 125.789,
+    "toneDominanceDb": -27.873,
+    "decay20Ms": 45,
+    "t60Ms": 220.476,
+    "naturalEndMs": 185,
+    "maskingDb": -30.719,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-2a",
+   "articulation": "mute",
+   "layer": 2,
+   "rr": 0,
+   "source": "muted",
+   "onset": 266146,
+   "start": 266058,
+   "end": 276510,
+   "fadeIn": 66,
+   "fadeOut": 3109,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -24.362,
+    "peakDbfs": -4.263,
+    "attackMs": 3.492,
+    "crestDb": 17.769,
+    "transientCentroidHz": 500.735,
+    "highRatioDb": -12.375,
+    "fundamentalHz": 125.527,
+    "toneDominanceDb": -30.037,
+    "decay20Ms": 40,
+    "t60Ms": 190.079,
+    "naturalEndMs": 185,
+    "maskingDb": -47.985,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-2b",
+   "articulation": "mute",
+   "layer": 2,
+   "rr": 1,
+   "source": "muted",
+   "onset": 117833,
+   "start": 117745,
+   "end": 128638,
+   "fadeIn": 66,
+   "fadeOut": 3242,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -24.214,
+    "peakDbfs": -7.784,
+    "attackMs": 2.494,
+    "crestDb": 13.622,
+    "transientCentroidHz": 245.787,
+    "highRatioDb": -19.924,
+    "fundamentalHz": 126.254,
+    "toneDominanceDb": -34.268,
+    "decay20Ms": 65,
+    "t60Ms": 227.075,
+    "naturalEndMs": 195,
+    "maskingDb": -40.673,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-2c",
+   "articulation": "mute",
+   "layer": 2,
+   "rr": 2,
+   "source": "muted",
+   "onset": 215199,
+   "start": 215111,
+   "end": 226665,
+   "fadeIn": 66,
+   "fadeOut": 3440,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -24.009,
+    "peakDbfs": -5.93,
+    "attackMs": 3.492,
+    "crestDb": 15.568,
+    "transientCentroidHz": 371,
+    "highRatioDb": -13.511,
+    "fundamentalHz": 125.807,
+    "toneDominanceDb": -29.23,
+    "decay20Ms": 60,
+    "t60Ms": 237.399,
+    "naturalEndMs": 210,
+    "maskingDb": -41.656,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-2d",
+   "articulation": "mute",
+   "layer": 2,
+   "rr": 3,
+   "source": "muted",
+   "onset": 311486,
+   "start": 311398,
+   "end": 322732,
+   "fadeIn": 66,
+   "fadeOut": 3374,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -23.826,
+    "peakDbfs": -4.52,
+    "attackMs": 2.993,
+    "crestDb": 16.983,
+    "transientCentroidHz": 513.689,
+    "highRatioDb": -14.184,
+    "fundamentalHz": 125.596,
+    "toneDominanceDb": -30.055,
+    "decay20Ms": 30,
+    "t60Ms": 188.224,
+    "naturalEndMs": 205,
+    "maskingDb": -39.44,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-2e",
+   "articulation": "mute",
+   "layer": 2,
+   "rr": 4,
+   "source": "muted",
+   "onset": 166726,
+   "start": 166638,
+   "end": 178192,
+   "fadeIn": 66,
+   "fadeOut": 3440,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -22.516,
+    "peakDbfs": -1.005,
+    "attackMs": 0.998,
+    "crestDb": 19.043,
+    "transientCentroidHz": 292.912,
+    "highRatioDb": -18.919,
+    "fundamentalHz": 126.045,
+    "toneDominanceDb": -34.464,
+    "decay20Ms": 50,
+    "t60Ms": 245.357,
+    "naturalEndMs": 210,
+    "maskingDb": -42.935,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-3a",
+   "articulation": "mute",
+   "layer": 3,
+   "rr": 0,
+   "source": "muted",
+   "onset": 765857,
+   "start": 765769,
+   "end": 778426,
+   "fadeIn": 66,
+   "fadeOut": 3771,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.779,
+    "peakDbfs": -5.065,
+    "attackMs": 8.481,
+    "crestDb": 14.031,
+    "transientCentroidHz": 330.844,
+    "highRatioDb": -17.618,
+    "fundamentalHz": 125.476,
+    "toneDominanceDb": -41.997,
+    "decay20Ms": 80,
+    "t60Ms": 287.274,
+    "naturalEndMs": 235,
+    "maskingDb": -35.988,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-3b",
+   "articulation": "mute",
+   "layer": 3,
+   "rr": 1,
+   "source": "muted",
+   "onset": 357935,
+   "start": 357847,
+   "end": 371606,
+   "fadeIn": 66,
+   "fadeOut": 4101,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.492,
+    "peakDbfs": -4.818,
+    "attackMs": 15.964,
+    "crestDb": 13.955,
+    "transientCentroidHz": 319.576,
+    "highRatioDb": -17.889,
+    "fundamentalHz": 125.34,
+    "toneDominanceDb": -42.045,
+    "decay20Ms": 85,
+    "t60Ms": 277.088,
+    "naturalEndMs": 260,
+    "maskingDb": -39.294,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-3c",
+   "articulation": "mute",
+   "layer": 3,
+   "rr": 2,
+   "source": "muted",
+   "onset": 791391,
+   "start": 791303,
+   "end": 803960,
+   "fadeIn": 66,
+   "fadeOut": 3771,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.363,
+    "peakDbfs": -4.711,
+    "attackMs": 15.465,
+    "crestDb": 13.902,
+    "transientCentroidHz": 277.146,
+    "highRatioDb": -19.419,
+    "fundamentalHz": 125.467,
+    "toneDominanceDb": -39.058,
+    "decay20Ms": 70,
+    "t60Ms": 294.333,
+    "naturalEndMs": 235,
+    "maskingDb": -35.043,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-3d",
+   "articulation": "mute",
+   "layer": 3,
+   "rr": 3,
+   "source": "muted",
+   "onset": 606646,
+   "start": 606558,
+   "end": 620097,
+   "fadeIn": 66,
+   "fadeOut": 4035,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -20.871,
+    "peakDbfs": -4.266,
+    "attackMs": 11.973,
+    "crestDb": 14.167,
+    "transientCentroidHz": 455.386,
+    "highRatioDb": -14.756,
+    "fundamentalHz": 125.299,
+    "toneDominanceDb": -39.191,
+    "decay20Ms": 75,
+    "t60Ms": 324.693,
+    "naturalEndMs": 255,
+    "maskingDb": -49.804,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-3e",
+   "articulation": "mute",
+   "layer": 3,
+   "rr": 4,
+   "source": "muted",
+   "onset": 579325,
+   "start": 579237,
+   "end": 594981,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -19.454,
+    "peakDbfs": -3.1,
+    "attackMs": 9.478,
+    "crestDb": 13.824,
+    "transientCentroidHz": 615.258,
+    "highRatioDb": -11.349,
+    "fundamentalHz": 125.148,
+    "toneDominanceDb": -49.419,
+    "decay20Ms": 115,
+    "t60Ms": 356.855,
+    "naturalEndMs": 305,
+    "maskingDb": -45.078,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-press-1a",
+   "articulation": "mute-press",
+   "layer": 1,
+   "rr": 0,
+   "source": "muted",
+   "onset": 947348,
+   "start": 947260,
+   "end": 956168,
+   "fadeIn": 66,
+   "fadeOut": 2646,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -24.968,
+    "peakDbfs": -6.698,
+    "attackMs": 0.998,
+    "crestDb": 16.114,
+    "transientCentroidHz": 500.117,
+    "highRatioDb": -13.301,
+    "fundamentalHz": 139.72,
+    "toneDominanceDb": -19.184,
+    "decay20Ms": 45,
+    "t60Ms": 78.859,
+    "naturalEndMs": 150,
+    "maskingDb": -37.214,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-press-1b",
+   "articulation": "mute-press",
+   "layer": 1,
+   "rr": 1,
+   "source": "muted",
+   "onset": 983714,
+   "start": 983626,
+   "end": 995180,
+   "fadeIn": 66,
+   "fadeOut": 3440,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -22.472,
+    "peakDbfs": -4.493,
+    "attackMs": 1.497,
+    "crestDb": 15.363,
+    "transientCentroidHz": 279.241,
+    "highRatioDb": -19.988,
+    "fundamentalHz": 139.548,
+    "toneDominanceDb": -28.804,
+    "decay20Ms": 40,
+    "t60Ms": 91.177,
+    "naturalEndMs": 210,
+    "maskingDb": -29.477,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-press-1c",
+   "articulation": "mute-press",
+   "layer": 1,
+   "rr": 2,
+   "source": "muted",
+   "onset": 887704,
+   "start": 887616,
+   "end": 898509,
+   "fadeIn": 66,
+   "fadeOut": 3242,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -22.258,
+    "peakDbfs": -4.989,
+    "attackMs": 12.472,
+    "crestDb": 14.861,
+    "transientCentroidHz": 365.536,
+    "highRatioDb": -18.202,
+    "fundamentalHz": 132.651,
+    "toneDominanceDb": -19.256,
+    "decay20Ms": 30,
+    "t60Ms": 70.156,
+    "naturalEndMs": 195,
+    "maskingDb": -41.402,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-press-1d",
+   "articulation": "mute-press",
+   "layer": 1,
+   "rr": 3,
+   "source": "muted",
+   "onset": 852446,
+   "start": 852358,
+   "end": 863588,
+   "fadeIn": 66,
+   "fadeOut": 3343,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.346,
+    "peakDbfs": -4.912,
+    "attackMs": 12.472,
+    "crestDb": 14.048,
+    "transientCentroidHz": 353.454,
+    "highRatioDb": -18.801,
+    "fundamentalHz": 132.858,
+    "toneDominanceDb": -22.812,
+    "decay20Ms": 30,
+    "t60Ms": 85.891,
+    "naturalEndMs": 205,
+    "maskingDb": -46.099,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "mute-press-1e",
+   "articulation": "mute-press",
+   "layer": 1,
+   "rr": 4,
+   "source": "muted",
+   "onset": 911439,
+   "start": 911351,
+   "end": 922905,
+   "fadeIn": 66,
+   "fadeOut": 3440,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -20.483,
+    "peakDbfs": -4.031,
+    "attackMs": 16.463,
+    "crestDb": 13.911,
+    "transientCentroidHz": 366.439,
+    "highRatioDb": -17.69,
+    "fundamentalHz": 139.093,
+    "toneDominanceDb": -25.854,
+    "decay20Ms": 35,
+    "t60Ms": 118.74,
+    "naturalEndMs": 210,
+    "maskingDb": -30.738,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "slap-1a",
+   "articulation": "slap",
+   "layer": 1,
+   "rr": 0,
+   "source": "slap",
+   "onset": 634989,
+   "start": 634901,
+   "end": 646265,
+   "fadeIn": 66,
+   "fadeOut": 4510,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -32.509,
+    "peakDbfs": -14.151,
+    "attackMs": 4.989,
+    "crestDb": 16.827,
+    "transientCentroidHz": 917.82,
+    "highRatioDb": -10.849,
+    "fundamentalHz": 123.084,
+    "toneDominanceDb": -15.664,
+    "decay20Ms": 225,
+    "t60Ms": 1132.647,
+    "naturalEndMs": 260.68,
+    "maskingDb": -12.203,
+    "cutAtDb": -25.401
+   }
+  },
+  {
+   "name": "slap-1b",
+   "articulation": "slap",
+   "layer": 1,
+   "rr": 1,
+   "source": "slap",
+   "onset": 229429,
+   "start": 229341,
+   "end": 241477,
+   "fadeIn": 66,
+   "fadeOut": 4819,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -30.972,
+    "peakDbfs": -11.333,
+    "attackMs": 2.494,
+    "crestDb": 18.11,
+    "transientCentroidHz": 1032.425,
+    "highRatioDb": -9.191,
+    "fundamentalHz": 123.739,
+    "toneDominanceDb": -8.473,
+    "decay20Ms": 30,
+    "t60Ms": 103.388,
+    "naturalEndMs": 278.186,
+    "maskingDb": -17.904,
+    "cutAtDb": -34.633
+   }
+  },
+  {
+   "name": "slap-1c",
+   "articulation": "slap",
+   "layer": 1,
+   "rr": 2,
+   "source": "slap",
+   "onset": 779707,
+   "start": 779619,
+   "end": 796263,
+   "fadeIn": 66,
+   "fadeOut": 6622,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.758,
+    "peakDbfs": -8.525,
+    "attackMs": 13.968,
+    "crestDb": 19.284,
+    "transientCentroidHz": 733.019,
+    "highRatioDb": -12.596,
+    "fundamentalHz": 122.728,
+    "toneDominanceDb": -4.011,
+    "decay20Ms": 35,
+    "t60Ms": 179.589,
+    "naturalEndMs": 380.408,
+    "maskingDb": -19.431,
+    "cutAtDb": -44.388
+   }
+  },
+  {
+   "name": "slap-2a",
+   "articulation": "slap",
+   "layer": 2,
+   "rr": 0,
+   "source": "slap",
+   "onset": 860192,
+   "start": 860104,
+   "end": 875072,
+   "fadeIn": 66,
+   "fadeOut": 5952,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.917,
+    "peakDbfs": -5.7,
+    "attackMs": 0.998,
+    "crestDb": 19.044,
+    "transientCentroidHz": 682.157,
+    "highRatioDb": -14.074,
+    "fundamentalHz": 122.263,
+    "toneDominanceDb": -14.897,
+    "decay20Ms": 20,
+    "t60Ms": 367.205,
+    "naturalEndMs": 342.404,
+    "maskingDb": -28.877,
+    "cutAtDb": -36.708
+   }
+  },
+  {
+   "name": "slap-2b",
+   "articulation": "slap",
+   "layer": 2,
+   "rr": 1,
+   "source": "slap",
+   "onset": 846709,
+   "start": 846621,
+   "end": 859972,
+   "fadeIn": 66,
+   "fadeOut": 5305,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.171,
+    "peakDbfs": -6.356,
+    "attackMs": 2.993,
+    "crestDb": 17.732,
+    "transientCentroidHz": 979.149,
+    "highRatioDb": -9.438,
+    "fundamentalHz": 122.344,
+    "toneDominanceDb": 0.089,
+    "decay20Ms": 70,
+    "t60Ms": 306.11,
+    "naturalEndMs": 305.737,
+    "maskingDb": -29.023,
+    "cutAtDb": -36.944
+   }
+  },
+  {
+   "name": "slap-2c",
+   "articulation": "slap",
+   "layer": 2,
+   "rr": 2,
+   "source": "slap",
+   "onset": 875292,
+   "start": 875204,
+   "end": 896796,
+   "fadeIn": 66,
+   "fadeOut": 8602,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -25.002,
+    "peakDbfs": -4.774,
+    "attackMs": 2.993,
+    "crestDb": 18.241,
+    "transientCentroidHz": 776.664,
+    "highRatioDb": -10.598,
+    "fundamentalHz": 122.386,
+    "toneDominanceDb": -10.29,
+    "decay20Ms": 50,
+    "t60Ms": 281.463,
+    "naturalEndMs": 492.608,
+    "maskingDb": -30.446,
+    "cutAtDb": -42.716
+   }
+  },
+  {
+   "name": "slap-2d",
+   "articulation": "slap",
+   "layer": 2,
+   "rr": 3,
+   "source": "slap",
+   "onset": 1005593,
+   "start": 1005505,
+   "end": 1024949,
+   "fadeIn": 66,
+   "fadeOut": 7742,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -23.158,
+    "peakDbfs": -3.73,
+    "attackMs": 4.49,
+    "crestDb": 17.328,
+    "transientCentroidHz": 738.477,
+    "highRatioDb": -14,
+    "fundamentalHz": 118.532,
+    "toneDominanceDb": -4.423,
+    "decay20Ms": 50,
+    "t60Ms": 451.499,
+    "naturalEndMs": 443.9,
+    "maskingDb": -36.294,
+    "cutAtDb": -39.619
+   }
+  },
+  {
+   "name": "slap-2e",
+   "articulation": "slap",
+   "layer": 2,
+   "rr": 4,
+   "source": "slap",
+   "onset": 1025169,
+   "start": 1025081,
+   "end": 1039258,
+   "fadeIn": 66,
+   "fadeOut": 5636,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -22.962,
+    "peakDbfs": -5.921,
+    "attackMs": 10.975,
+    "crestDb": 14.737,
+    "transientCentroidHz": 587.118,
+    "highRatioDb": -16.487,
+    "fundamentalHz": 122.598,
+    "toneDominanceDb": -18.649,
+    "decay20Ms": 30,
+    "t60Ms": 83.49,
+    "naturalEndMs": 324.467,
+    "maskingDb": -33.303,
+    "cutAtDb": -43.155
+   }
+  },
+  {
+   "name": "slap-3a",
+   "articulation": "slap",
+   "layer": 3,
+   "rr": 0,
+   "source": "slap",
+   "onset": 760040,
+   "start": 759952,
+   "end": 779487,
+   "fadeIn": 66,
+   "fadeOut": 7779,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.07,
+    "peakDbfs": -4.331,
+    "attackMs": 18.957,
+    "crestDb": 14.654,
+    "transientCentroidHz": 725.251,
+    "highRatioDb": -12.18,
+    "fundamentalHz": 122.738,
+    "toneDominanceDb": -10.402,
+    "decay20Ms": 130,
+    "t60Ms": 1301.178,
+    "naturalEndMs": 445.964,
+    "maskingDb": -24.621,
+    "cutAtDb": -33.311
+   }
+  },
+  {
+   "name": "slap-3b",
+   "articulation": "slap",
+   "layer": 3,
+   "rr": 1,
+   "source": "slap",
+   "onset": 551072,
+   "start": 550984,
+   "end": 564049,
+   "fadeIn": 66,
+   "fadeOut": 5191,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -21.03,
+    "peakDbfs": -5.007,
+    "attackMs": 2.494,
+    "crestDb": 13.781,
+    "transientCentroidHz": 497.592,
+    "highRatioDb": -21.485,
+    "fundamentalHz": 123.25,
+    "toneDominanceDb": -11.171,
+    "decay20Ms": 160,
+    "t60Ms": 1223.629,
+    "naturalEndMs": 299.252,
+    "maskingDb": -30.863,
+    "cutAtDb": -32.072
+   }
+  },
+  {
+   "name": "slap-3c",
+   "articulation": "slap",
+   "layer": 3,
+   "rr": 2,
+   "source": "slap",
+   "onset": 897016,
+   "start": 896928,
+   "end": 918429,
+   "fadeIn": 66,
+   "fadeOut": 8565,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -20.827,
+    "peakDbfs": -3.398,
+    "attackMs": 2.993,
+    "crestDb": 15.548,
+    "transientCentroidHz": 662.737,
+    "highRatioDb": -15.019,
+    "fundamentalHz": 121.885,
+    "toneDominanceDb": -4.307,
+    "decay20Ms": 245,
+    "t60Ms": 1460.69,
+    "naturalEndMs": 490.544,
+    "maskingDb": -34.079,
+    "cutAtDb": -30.996
+   }
+  },
+  {
+   "name": "slap-3d",
+   "articulation": "slap",
+   "layer": 3,
+   "rr": 3,
+   "source": "slap",
+   "onset": 1085119,
+   "start": 1085031,
+   "end": 1138701,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -18.748,
+    "peakDbfs": -4.665,
+    "attackMs": 7.982,
+    "crestDb": 12.369,
+    "transientCentroidHz": 804.562,
+    "highRatioDb": -11.993,
+    "fundamentalHz": 122.449,
+    "toneDominanceDb": -20.225,
+    "decay20Ms": 415,
+    "t60Ms": 1393.906,
+    "naturalEndMs": 1165,
+    "maskingDb": -31.814,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "slap-3e",
+   "articulation": "slap",
+   "layer": 3,
+   "rr": 4,
+   "source": "slap",
+   "onset": 96652,
+   "start": 96564,
+   "end": 119893,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -17.05,
+    "peakDbfs": -2.35,
+    "attackMs": 2.494,
+    "crestDb": 12.884,
+    "transientCentroidHz": 479.432,
+    "highRatioDb": -17.183,
+    "fundamentalHz": 123.415,
+    "toneDominanceDb": 0.009,
+    "decay20Ms": 245,
+    "t60Ms": 1261.209,
+    "naturalEndMs": 531.995,
+    "maskingDb": -39.143,
+    "cutAtDb": -36.666
+   }
+  },
+  {
+   "name": "slap-4a",
+   "articulation": "slap",
+   "layer": 4,
+   "rr": 0,
+   "source": "slap",
+   "onset": 947196,
+   "start": 947108,
+   "end": 965836,
+   "fadeIn": 66,
+   "fadeOut": 7456,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -13.027,
+    "peakDbfs": -2.744,
+    "attackMs": 11.973,
+    "crestDb": 8.669,
+    "transientCentroidHz": 461.33,
+    "highRatioDb": -19.563,
+    "fundamentalHz": 122.352,
+    "toneDominanceDb": -13.454,
+    "decay20Ms": 360,
+    "t60Ms": null,
+    "naturalEndMs": 427.664,
+    "maskingDb": -26.336,
+    "cutAtDb": -20.844
+   }
+  },
+  {
+   "name": "slap-4b",
+   "articulation": "slap",
+   "layer": 4,
+   "rr": 1,
+   "source": "slap",
+   "onset": 807329,
+   "start": 807241,
+   "end": 829295,
+   "fadeIn": 66,
+   "fadeOut": 8786,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -10.263,
+    "peakDbfs": -1.315,
+    "attackMs": 33.424,
+    "crestDb": 7.278,
+    "transientCentroidHz": 440.952,
+    "highRatioDb": -22.462,
+    "fundamentalHz": 122.891,
+    "toneDominanceDb": -4.822,
+    "decay20Ms": 400,
+    "t60Ms": 1431.065,
+    "naturalEndMs": 503.084,
+    "maskingDb": -20.435,
+    "cutAtDb": -25.702
+   }
+  },
+  {
+   "name": "body-1a",
+   "articulation": "body",
+   "layer": 1,
+   "rr": 0,
+   "source": "body",
+   "onset": 226506,
+   "start": 226418,
+   "end": 231640,
+   "fadeIn": 66,
+   "fadeOut": 1540,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -46.765,
+    "peakDbfs": -27.528,
+    "attackMs": 1.995,
+    "crestDb": 19.548,
+    "transientCentroidHz": 4103.814,
+    "highRatioDb": -4.019,
+    "fundamentalHz": 124.743,
+    "toneDominanceDb": -14.457,
+    "decay20Ms": 50,
+    "t60Ms": 208.542,
+    "naturalEndMs": 85,
+    "maskingDb": -20.506,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-1b",
+   "articulation": "body",
+   "layer": 1,
+   "rr": 1,
+   "source": "body",
+   "onset": 302389,
+   "start": 302301,
+   "end": 314517,
+   "fadeIn": 66,
+   "fadeOut": 3638,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -39.554,
+    "peakDbfs": -19.249,
+    "attackMs": 1.995,
+    "crestDb": 20.912,
+    "transientCentroidHz": 4011.112,
+    "highRatioDb": -2.112,
+    "fundamentalHz": 124.458,
+    "toneDominanceDb": -30.947,
+    "decay20Ms": 55,
+    "t60Ms": 637.384,
+    "naturalEndMs": 225,
+    "maskingDb": -25.725,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-1c",
+   "articulation": "body",
+   "layer": 1,
+   "rr": 2,
+   "source": "body",
+   "onset": 265152,
+   "start": 265064,
+   "end": 275957,
+   "fadeIn": 66,
+   "fadeOut": 3242,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -39.373,
+    "peakDbfs": -19.656,
+    "attackMs": 0.998,
+    "crestDb": 19.219,
+    "transientCentroidHz": 2841.606,
+    "highRatioDb": -4.74,
+    "fundamentalHz": 123.961,
+    "toneDominanceDb": -21.645,
+    "decay20Ms": 40,
+    "t60Ms": 259.051,
+    "naturalEndMs": 195,
+    "maskingDb": -29.138,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-1d",
+   "articulation": "body",
+   "layer": 1,
+   "rr": 3,
+   "source": "body",
+   "onset": 231860,
+   "start": 231772,
+   "end": 239578,
+   "fadeIn": 66,
+   "fadeOut": 2315,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.42,
+    "peakDbfs": -18.144,
+    "attackMs": 10.975,
+    "crestDb": 21.219,
+    "transientCentroidHz": 5595.63,
+    "highRatioDb": -0.782,
+    "fundamentalHz": 123.523,
+    "toneDominanceDb": -21.536,
+    "decay20Ms": 30,
+    "t60Ms": 118.307,
+    "naturalEndMs": 125,
+    "maskingDb": -26.149,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-1e",
+   "articulation": "body",
+   "layer": 1,
+   "rr": 4,
+   "source": "body",
+   "onset": 141916,
+   "start": 141828,
+   "end": 154357,
+   "fadeIn": 66,
+   "fadeOut": 3732,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.141,
+    "peakDbfs": -19.043,
+    "attackMs": 4.49,
+    "crestDb": 19.476,
+    "transientCentroidHz": 2722.275,
+    "highRatioDb": -2.883,
+    "fundamentalHz": 124.46,
+    "toneDominanceDb": -20.195,
+    "decay20Ms": 45,
+    "t60Ms": 250.525,
+    "naturalEndMs": 235,
+    "maskingDb": -23.163,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-2a",
+   "articulation": "body",
+   "layer": 2,
+   "rr": 0,
+   "source": "body",
+   "onset": 129610,
+   "start": 129522,
+   "end": 141696,
+   "fadeIn": 66,
+   "fadeOut": 4834,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -35.441,
+    "peakDbfs": -15.975,
+    "attackMs": 3.492,
+    "crestDb": 18.901,
+    "transientCentroidHz": 2649.312,
+    "highRatioDb": -3.973,
+    "fundamentalHz": 124.825,
+    "toneDominanceDb": -23.444,
+    "decay20Ms": 40,
+    "t60Ms": 180.871,
+    "naturalEndMs": 279.048,
+    "maskingDb": -29.418,
+    "cutAtDb": -34.065
+   }
+  },
+  {
+   "name": "body-2b",
+   "articulation": "body",
+   "layer": 2,
+   "rr": 1,
+   "source": "body",
+   "onset": 178520,
+   "start": 178432,
+   "end": 186238,
+   "fadeIn": 66,
+   "fadeOut": 2315,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -35.248,
+    "peakDbfs": -8.892,
+    "attackMs": 0.998,
+    "crestDb": 26.386,
+    "transientCentroidHz": 2376.488,
+    "highRatioDb": -5.562,
+    "fundamentalHz": 141.949,
+    "toneDominanceDb": -1.544,
+    "decay20Ms": 40,
+    "t60Ms": 133.822,
+    "naturalEndMs": 125,
+    "maskingDb": -28.556,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-2c",
+   "articulation": "body",
+   "layer": 2,
+   "rr": 2,
+   "source": "body",
+   "onset": 221412,
+   "start": 221324,
+   "end": 226286,
+   "fadeIn": 66,
+   "fadeOut": 1462,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -34.936,
+    "peakDbfs": -14.064,
+    "attackMs": 3.991,
+    "crestDb": 22.932,
+    "transientCentroidHz": 4897.684,
+    "highRatioDb": -1.605,
+    "fundamentalHz": 110.3,
+    "toneDominanceDb": 0.481,
+    "decay20Ms": 35,
+    "t60Ms": 129.957,
+    "naturalEndMs": 105,
+    "maskingDb": -22.338,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-2d",
+   "articulation": "body",
+   "layer": 2,
+   "rr": 3,
+   "source": "body",
+   "onset": 202757,
+   "start": 202669,
+   "end": 215326,
+   "fadeIn": 66,
+   "fadeOut": 3771,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -34.37,
+    "peakDbfs": -12.034,
+    "attackMs": 13.469,
+    "crestDb": 22.143,
+    "transientCentroidHz": 5770.65,
+    "highRatioDb": -1.934,
+    "fundamentalHz": 124.065,
+    "toneDominanceDb": -20.372,
+    "decay20Ms": 55,
+    "t60Ms": 242.326,
+    "naturalEndMs": 235,
+    "maskingDb": -24.576,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-2e",
+   "articulation": "body",
+   "layer": 2,
+   "rr": 4,
+   "source": "body",
+   "onset": 277872,
+   "start": 277784,
+   "end": 289718,
+   "fadeIn": 66,
+   "fadeOut": 4738,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -33.345,
+    "peakDbfs": -11.778,
+    "attackMs": 7.483,
+    "crestDb": 22.454,
+    "transientCentroidHz": 5479.66,
+    "highRatioDb": -0.916,
+    "fundamentalHz": 124.076,
+    "toneDominanceDb": -31.067,
+    "decay20Ms": 40,
+    "t60Ms": 206.421,
+    "naturalEndMs": 273.605,
+    "maskingDb": -32.447,
+    "cutAtDb": -34.942
+   }
+  },
+  {
+   "name": "body-3a",
+   "articulation": "body",
+   "layer": 3,
+   "rr": 0,
+   "source": "body",
+   "onset": 289938,
+   "start": 289850,
+   "end": 300522,
+   "fadeIn": 66,
+   "fadeOut": 3175,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -31.475,
+    "peakDbfs": -10.827,
+    "attackMs": 0.998,
+    "crestDb": 21.548,
+    "transientCentroidHz": 4374.201,
+    "highRatioDb": -2.101,
+    "fundamentalHz": 123.994,
+    "toneDominanceDb": -21.355,
+    "decay20Ms": 40,
+    "t60Ms": 174.364,
+    "naturalEndMs": 190,
+    "maskingDb": -28.969,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-3b",
+   "articulation": "body",
+   "layer": 3,
+   "rr": 1,
+   "source": "body",
+   "onset": 252322,
+   "start": 252234,
+   "end": 264009,
+   "fadeIn": 66,
+   "fadeOut": 3506,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -31.062,
+    "peakDbfs": -6.947,
+    "attackMs": 2.494,
+    "crestDb": 24.935,
+    "transientCentroidHz": 2686.159,
+    "highRatioDb": -4.823,
+    "fundamentalHz": 123.856,
+    "toneDominanceDb": -23.152,
+    "decay20Ms": 40,
+    "t60Ms": 207.77,
+    "naturalEndMs": 215,
+    "maskingDb": -30.359,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-3c",
+   "articulation": "body",
+   "layer": 3,
+   "rr": 2,
+   "source": "body",
+   "onset": 167387,
+   "start": 167299,
+   "end": 178300,
+   "fadeIn": 66,
+   "fadeOut": 3274,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.827,
+    "peakDbfs": -8.82,
+    "attackMs": 1.497,
+    "crestDb": 21.975,
+    "transientCentroidHz": 3445.426,
+    "highRatioDb": -3.574,
+    "fundamentalHz": 125.184,
+    "toneDominanceDb": -18.221,
+    "decay20Ms": 30,
+    "t60Ms": 109.51,
+    "naturalEndMs": 220,
+    "maskingDb": -28.938,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-3d",
+   "articulation": "body",
+   "layer": 3,
+   "rr": 3,
+   "source": "body",
+   "onset": 190404,
+   "start": 190316,
+   "end": 202537,
+   "fadeIn": 66,
+   "fadeOut": 4853,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.635,
+    "peakDbfs": -6.758,
+    "attackMs": 0.998,
+    "crestDb": 22.454,
+    "transientCentroidHz": 3548.11,
+    "highRatioDb": -3.29,
+    "fundamentalHz": 124.08,
+    "toneDominanceDb": -16.034,
+    "decay20Ms": 40,
+    "t60Ms": 138.483,
+    "naturalEndMs": 280.113,
+    "maskingDb": -31.34,
+    "cutAtDb": -39.27
+   }
+  },
+  {
+   "name": "body-3e",
+   "articulation": "body",
+   "layer": 3,
+   "rr": 4,
+   "source": "body",
+   "onset": 215840,
+   "start": 215752,
+   "end": 221192,
+   "fadeIn": 66,
+   "fadeOut": 2141,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.324,
+    "peakDbfs": -8.868,
+    "attackMs": 3.492,
+    "crestDb": 21.066,
+    "transientCentroidHz": 4389.204,
+    "highRatioDb": -2.178,
+    "fundamentalHz": 124.08,
+    "toneDominanceDb": -15.546,
+    "decay20Ms": 30,
+    "t60Ms": 110.256,
+    "naturalEndMs": 126.349,
+    "maskingDb": -34.224,
+    "cutAtDb": -36.696
+   }
+  },
+  {
+   "name": "body-open-1a",
+   "articulation": "body-open",
+   "layer": 1,
+   "rr": 0,
+   "source": "body",
+   "onset": 1001997,
+   "start": 1001909,
+   "end": 1018004,
+   "fadeIn": 66,
+   "fadeOut": 6403,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -39.465,
+    "peakDbfs": -16.172,
+    "attackMs": 0.998,
+    "crestDb": 23.474,
+    "transientCentroidHz": 3410.277,
+    "highRatioDb": -3.597,
+    "fundamentalHz": 123.106,
+    "toneDominanceDb": 5.091,
+    "decay20Ms": 120,
+    "t60Ms": 569.763,
+    "naturalEndMs": 367.959,
+    "maskingDb": -20.238,
+    "cutAtDb": -29.567
+   }
+  },
+  {
+   "name": "body-open-1b",
+   "articulation": "body-open",
+   "layer": 1,
+   "rr": 1,
+   "source": "body",
+   "onset": 955544,
+   "start": 955456,
+   "end": 966917,
+   "fadeIn": 66,
+   "fadeOut": 4549,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -39.175,
+    "peakDbfs": -20.278,
+    "attackMs": 2.494,
+    "crestDb": 19.014,
+    "transientCentroidHz": 3452.797,
+    "highRatioDb": -3.095,
+    "fundamentalHz": 122.855,
+    "toneDominanceDb": -11.651,
+    "decay20Ms": 115,
+    "t60Ms": 868.465,
+    "naturalEndMs": 262.88,
+    "maskingDb": -22.258,
+    "cutAtDb": -25.142
+   }
+  },
+  {
+   "name": "body-open-1c",
+   "articulation": "body-open",
+   "layer": 1,
+   "rr": 2,
+   "source": "body",
+   "onset": 967137,
+   "start": 967049,
+   "end": 978122,
+   "fadeIn": 66,
+   "fadeOut": 4394,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.805,
+    "peakDbfs": -17.832,
+    "attackMs": 1.497,
+    "crestDb": 20.486,
+    "transientCentroidHz": 2073.716,
+    "highRatioDb": -6.854,
+    "fundamentalHz": 123.003,
+    "toneDominanceDb": -11.746,
+    "decay20Ms": 105,
+    "t60Ms": 694.636,
+    "naturalEndMs": 254.082,
+    "maskingDb": -20.061,
+    "cutAtDb": -26.954
+   }
+  },
+  {
+   "name": "body-open-1d",
+   "articulation": "body-open",
+   "layer": 1,
+   "rr": 3,
+   "source": "body",
+   "onset": 835202,
+   "start": 835114,
+   "end": 846366,
+   "fadeIn": 66,
+   "fadeOut": 4466,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -34.205,
+    "peakDbfs": -16.54,
+    "attackMs": 4.989,
+    "crestDb": 15.81,
+    "transientCentroidHz": 1417.793,
+    "highRatioDb": -7.859,
+    "fundamentalHz": 123.999,
+    "toneDominanceDb": -3.842,
+    "decay20Ms": 165,
+    "t60Ms": null,
+    "naturalEndMs": 258.141,
+    "maskingDb": -34.28,
+    "cutAtDb": -23.113
+   }
+  },
+  {
+   "name": "body-open-1e",
+   "articulation": "body-open",
+   "layer": 1,
+   "rr": 4,
+   "source": "body",
+   "onset": 904960,
+   "start": 904872,
+   "end": 931649,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -33.768,
+    "peakDbfs": -18.795,
+    "attackMs": 20.952,
+    "crestDb": 13.416,
+    "transientCentroidHz": 1091.803,
+    "highRatioDb": -9.868,
+    "fundamentalHz": 123.706,
+    "toneDominanceDb": -6.033,
+    "decay20Ms": 375,
+    "t60Ms": 1307.428,
+    "naturalEndMs": 610.181,
+    "maskingDb": -19.179,
+    "cutAtDb": -30.039
+   }
+  },
+  {
+   "name": "body-open-2a",
+   "articulation": "body-open",
+   "layer": 2,
+   "rr": 0,
+   "source": "body",
+   "onset": 315081,
+   "start": 314993,
+   "end": 326447,
+   "fadeIn": 66,
+   "fadeOut": 4546,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.923,
+    "peakDbfs": -10.154,
+    "attackMs": 1.995,
+    "crestDb": 19.762,
+    "transientCentroidHz": 1688.256,
+    "highRatioDb": -5.041,
+    "fundamentalHz": 124.44,
+    "toneDominanceDb": -30.402,
+    "decay20Ms": 115,
+    "t60Ms": 714.646,
+    "naturalEndMs": 262.721,
+    "maskingDb": -23.929,
+    "cutAtDb": -24.826
+   }
+  },
+  {
+   "name": "body-open-2b",
+   "articulation": "body-open",
+   "layer": 2,
+   "rr": 1,
+   "source": "body",
+   "onset": 665576,
+   "start": 665488,
+   "end": 684106,
+   "fadeIn": 66,
+   "fadeOut": 7412,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.368,
+    "peakDbfs": -9.748,
+    "attackMs": 3.991,
+    "crestDb": 20.391,
+    "transientCentroidHz": 3009.347,
+    "highRatioDb": -2.547,
+    "fundamentalHz": 123.751,
+    "toneDominanceDb": -14.669,
+    "decay20Ms": 115,
+    "t60Ms": 861.557,
+    "naturalEndMs": 425.17,
+    "maskingDb": -28.312,
+    "cutAtDb": -36.816
+   }
+  },
+  {
+   "name": "body-open-2c",
+   "articulation": "body-open",
+   "layer": 2,
+   "rr": 2,
+   "source": "body",
+   "onset": 1391522,
+   "start": 1391434,
+   "end": 1432976,
+   "fadeIn": 66,
+   "fadeOut": 4410,
+   "tail": "complete",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.593,
+    "peakDbfs": -10.713,
+    "attackMs": 2.993,
+    "crestDb": 17.925,
+    "transientCentroidHz": 2365.157,
+    "highRatioDb": -5.705,
+    "fundamentalHz": 122.64,
+    "toneDominanceDb": 6.046,
+    "decay20Ms": 100,
+    "t60Ms": 820.559,
+    "naturalEndMs": 890,
+    "maskingDb": -29.971,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "body-open-2d",
+   "articulation": "body-open",
+   "layer": 2,
+   "rr": 3,
+   "source": "body",
+   "onset": 374034,
+   "start": 373946,
+   "end": 386585,
+   "fadeIn": 66,
+   "fadeOut": 5020,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.218,
+    "peakDbfs": -10.623,
+    "attackMs": 3.492,
+    "crestDb": 16.614,
+    "transientCentroidHz": 1639.934,
+    "highRatioDb": -5.883,
+    "fundamentalHz": 123.707,
+    "toneDominanceDb": -40.944,
+    "decay20Ms": 200,
+    "t60Ms": 820.393,
+    "naturalEndMs": 289.592,
+    "maskingDb": -28.137,
+    "cutAtDb": -25.771
+   }
+  },
+  {
+   "name": "body-open-2e",
+   "articulation": "body-open",
+   "layer": 2,
+   "rr": 4,
+   "source": "body",
+   "onset": 586288,
+   "start": 586200,
+   "end": 610996,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.379,
+    "peakDbfs": -2.893,
+    "attackMs": 1.995,
+    "crestDb": 24.159,
+    "transientCentroidHz": 4151.927,
+    "highRatioDb": -1.724,
+    "fundamentalHz": 123.753,
+    "toneDominanceDb": -16.269,
+    "decay20Ms": 215,
+    "t60Ms": 1470.538,
+    "naturalEndMs": 565.261,
+    "maskingDb": -23.163,
+    "cutAtDb": -31.013
+   }
+  },
+  {
+   "name": "body-ring-1a",
+   "articulation": "body-ring",
+   "layer": 1,
+   "rr": 0,
+   "source": "body",
+   "onset": 978342,
+   "start": 978254,
+   "end": 989205,
+   "fadeIn": 66,
+   "fadeOut": 4345,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -38.451,
+    "peakDbfs": -23.241,
+    "attackMs": 4.49,
+    "crestDb": 13.484,
+    "transientCentroidHz": 942.562,
+    "highRatioDb": -14.072,
+    "fundamentalHz": 123.011,
+    "toneDominanceDb": 0.834,
+    "decay20Ms": 120,
+    "t60Ms": 500.292,
+    "naturalEndMs": 251.315,
+    "maskingDb": -23.278,
+    "cutAtDb": -25.39
+   }
+  },
+  {
+   "name": "body-ring-1b",
+   "articulation": "body-ring",
+   "layer": 1,
+   "rr": 1,
+   "source": "body",
+   "onset": 1257366,
+   "start": 1257278,
+   "end": 1269201,
+   "fadeIn": 66,
+   "fadeOut": 4734,
+   "tail": "shortened",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -29.715,
+    "peakDbfs": -15.471,
+    "attackMs": 8.481,
+    "crestDb": 12.571,
+    "transientCentroidHz": 679.129,
+    "highRatioDb": -17.13,
+    "fundamentalHz": 123.512,
+    "toneDominanceDb": 8.757,
+    "decay20Ms": 245,
+    "t60Ms": null,
+    "naturalEndMs": 273.356,
+    "maskingDb": -24.094,
+    "cutAtDb": -21.886
+   }
+  },
+  {
+   "name": "body-ring-2a",
+   "articulation": "body-ring",
+   "layer": 2,
+   "rr": 0,
+   "source": "body",
+   "onset": 931869,
+   "start": 931781,
+   "end": 943722,
+   "fadeIn": 66,
+   "fadeOut": 4741,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -28.616,
+    "peakDbfs": -12.254,
+    "attackMs": 10.975,
+    "crestDb": 14.123,
+    "transientCentroidHz": 521.464,
+    "highRatioDb": -18.744,
+    "fundamentalHz": 123.02,
+    "toneDominanceDb": 2.596,
+    "decay20Ms": 125,
+    "t60Ms": 518.859,
+    "naturalEndMs": 273.764,
+    "maskingDb": -33.965,
+    "cutAtDb": -32.13
+   }
+  },
+  {
+   "name": "body-ring-2b",
+   "articulation": "body-ring",
+   "layer": 2,
+   "rr": 1,
+   "source": "body",
+   "onset": 1303150,
+   "start": 1303062,
+   "end": 1329657,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -26.476,
+    "peakDbfs": -14.632,
+    "attackMs": 12.472,
+    "crestDb": 10.222,
+    "transientCentroidHz": 540.046,
+    "highRatioDb": -26.064,
+    "fundamentalHz": 123.284,
+    "toneDominanceDb": 26.694,
+    "decay20Ms": 195,
+    "t60Ms": 1149.412,
+    "naturalEndMs": 606.054,
+    "maskingDb": -21.752,
+    "cutAtDb": -30.554
+   }
+  },
+  {
+   "name": "body-ring-2c",
+   "articulation": "body-ring",
+   "layer": 2,
+   "rr": 2,
+   "source": "body",
+   "onset": 1360681,
+   "start": 1360593,
+   "end": 1391302,
+   "fadeIn": 66,
+   "fadeOut": 8820,
+   "tail": "long",
+   "tuningRatio": 1,
+   "measured": {
+    "loudnessDb": -25.988,
+    "peakDbfs": -10.166,
+    "attackMs": 11.474,
+    "crestDb": 13.951,
+    "transientCentroidHz": 681.82,
+    "highRatioDb": -22.616,
+    "fundamentalHz": 122.524,
+    "toneDominanceDb": 21.41,
+    "decay20Ms": 190,
+    "t60Ms": 977.648,
+    "naturalEndMs": 699.342,
+    "maskingDb": -19.295,
+    "cutAtDb": -37.364
+   }
+  },
+  {
+   "name": "roll-1a",
+   "articulation": "roll",
+   "layer": 1,
+   "rr": 0,
+   "source": "rolls",
+   "onset": 275131,
+   "start": 275043,
+   "end": 282628,
+   "fadeIn": 66,
+   "fadeOut": 2249,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -42.826,
+    "peakDbfs": -26.286,
+    "attackMs": 11.973,
+    "crestDb": 13.614,
+    "transientCentroidHz": 218.215,
+    "highRatioDb": -22.274,
+    "fundamentalHz": 116.012,
+    "toneDominanceDb": -19.9,
+    "decay20Ms": 50,
+    "t60Ms": 166.445,
+    "naturalEndMs": 120,
+    "maskingDb": -28.086,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-1b",
+   "articulation": "roll",
+   "layer": 1,
+   "rr": 1,
+   "source": "rolls",
+   "onset": 339022,
+   "start": 338934,
+   "end": 349956,
+   "fadeIn": 66,
+   "fadeOut": 3280,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -39.855,
+    "peakDbfs": -20.329,
+    "attackMs": 5.488,
+    "crestDb": 17.052,
+    "transientCentroidHz": 575.949,
+    "highRatioDb": -14.305,
+    "fundamentalHz": 115.582,
+    "toneDominanceDb": -23.459,
+    "decay20Ms": 85,
+    "t60Ms": 408.517,
+    "naturalEndMs": 215,
+    "maskingDb": -29.752,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-1c",
+   "articulation": "roll",
+   "layer": 1,
+   "rr": 2,
+   "source": "rolls",
+   "onset": 326412,
+   "start": 326324,
+   "end": 338802,
+   "fadeIn": 66,
+   "fadeOut": 3717,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -39.133,
+    "peakDbfs": -23.89,
+    "attackMs": 1.995,
+    "crestDb": 12.556,
+    "transientCentroidHz": 348.85,
+    "highRatioDb": -16.043,
+    "fundamentalHz": 115.543,
+    "toneDominanceDb": -26.433,
+    "decay20Ms": 150,
+    "t60Ms": 482.82,
+    "naturalEndMs": 265,
+    "maskingDb": -32.618,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-1d",
+   "articulation": "roll",
+   "layer": 1,
+   "rr": 3,
+   "source": "rolls",
+   "onset": 301492,
+   "start": 301404,
+   "end": 315539,
+   "fadeIn": 66,
+   "fadeOut": 4214,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -38.718,
+    "peakDbfs": -22.504,
+    "attackMs": 22.449,
+    "crestDb": 13.654,
+    "transientCentroidHz": 648.773,
+    "highRatioDb": -12.557,
+    "fundamentalHz": 115.532,
+    "toneDominanceDb": -24.686,
+    "decay20Ms": 130,
+    "t60Ms": 442.44,
+    "naturalEndMs": 290,
+    "maskingDb": -30.198,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-1e",
+   "articulation": "roll",
+   "layer": 1,
+   "rr": 4,
+   "source": "rolls",
+   "onset": 287897,
+   "start": 287809,
+   "end": 300466,
+   "fadeIn": 66,
+   "fadeOut": 3771,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -38.022,
+    "peakDbfs": -17.952,
+    "attackMs": 4.989,
+    "crestDb": 17.772,
+    "transientCentroidHz": 548.804,
+    "highRatioDb": -13.787,
+    "fundamentalHz": 115.553,
+    "toneDominanceDb": -27.01,
+    "decay20Ms": 70,
+    "t60Ms": 446.77,
+    "naturalEndMs": 235,
+    "maskingDb": -31.329,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-2a",
+   "articulation": "roll",
+   "layer": 2,
+   "rr": 0,
+   "source": "rolls",
+   "onset": 434858,
+   "start": 434770,
+   "end": 442808,
+   "fadeIn": 66,
+   "fadeOut": 3180,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -34.013,
+    "peakDbfs": -17.596,
+    "attackMs": 29.932,
+    "crestDb": 13.755,
+    "transientCentroidHz": 2460.074,
+    "highRatioDb": -3.912,
+    "fundamentalHz": 115.361,
+    "toneDominanceDb": -19.674,
+    "decay20Ms": 140,
+    "t60Ms": null,
+    "naturalEndMs": 185.261,
+    "maskingDb": -31.404,
+    "cutAtDb": -21.793
+   }
+  },
+  {
+   "name": "roll-2b",
+   "articulation": "roll",
+   "layer": 2,
+   "rr": 1,
+   "source": "rolls",
+   "onset": 478726,
+   "start": 478638,
+   "end": 484854,
+   "fadeIn": 66,
+   "fadeOut": 2451,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -33.367,
+    "peakDbfs": -16.769,
+    "attackMs": 11.474,
+    "crestDb": 14.585,
+    "transientCentroidHz": 594.312,
+    "highRatioDb": -14.164,
+    "fundamentalHz": 115.343,
+    "toneDominanceDb": -7.881,
+    "decay20Ms": 85,
+    "t60Ms": 449.744,
+    "naturalEndMs": 143.946,
+    "maskingDb": -27.523,
+    "cutAtDb": -25.01
+   }
+  },
+  {
+   "name": "roll-2c",
+   "articulation": "roll",
+   "layer": 2,
+   "rr": 2,
+   "source": "rolls",
+   "onset": 261445,
+   "start": 261357,
+   "end": 274911,
+   "fadeIn": 66,
+   "fadeOut": 4040,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -32.957,
+    "peakDbfs": -15.602,
+    "attackMs": 9.478,
+    "crestDb": 14.742,
+    "transientCentroidHz": 551.632,
+    "highRatioDb": -16.074,
+    "fundamentalHz": 115.495,
+    "toneDominanceDb": -34.029,
+    "decay20Ms": 90,
+    "t60Ms": 450.402,
+    "naturalEndMs": 295,
+    "maskingDb": -36.356,
+    "cutAtDb": null
+   }
+  },
+  {
+   "name": "roll-2d",
+   "articulation": "roll",
+   "layer": 2,
+   "rr": 3,
+   "source": "rolls",
+   "onset": 369834,
+   "start": 369746,
+   "end": 378334,
+   "fadeIn": 66,
+   "fadeOut": 3400,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -31.698,
+    "peakDbfs": -12.927,
+    "attackMs": 1.497,
+    "crestDb": 16.08,
+    "transientCentroidHz": 318.527,
+    "highRatioDb": -17.173,
+    "fundamentalHz": 115.349,
+    "toneDominanceDb": -24.63,
+    "decay20Ms": 125,
+    "t60Ms": 468.813,
+    "naturalEndMs": 197.732,
+    "maskingDb": -32.404,
+    "cutAtDb": -26.865
+   }
+  },
+  {
+   "name": "roll-2e",
+   "articulation": "roll",
+   "layer": 2,
+   "rr": 4,
+   "source": "rolls",
+   "onset": 427892,
+   "start": 427804,
+   "end": 434638,
+   "fadeIn": 66,
+   "fadeOut": 2698,
+   "tail": "complete",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -31.433,
+    "peakDbfs": -12.994,
+    "attackMs": 0.998,
+    "crestDb": 16.364,
+    "transientCentroidHz": 571.102,
+    "highRatioDb": -13.834,
+    "fundamentalHz": 113.045,
+    "toneDominanceDb": -16.029,
+    "decay20Ms": 30,
+    "t60Ms": 72.238,
+    "naturalEndMs": 157.959,
+    "maskingDb": -22.558,
+    "cutAtDb": -41.543
+   }
+  },
+  {
+   "name": "roll-3a",
+   "articulation": "roll",
+   "layer": 3,
+   "rr": 0,
+   "source": "rolls",
+   "onset": 457639,
+   "start": 457551,
+   "end": 464890,
+   "fadeIn": 66,
+   "fadeOut": 2900,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -28.586,
+    "peakDbfs": -11.083,
+    "attackMs": 3.492,
+    "crestDb": 15.19,
+    "transientCentroidHz": 505.936,
+    "highRatioDb": -13.056,
+    "fundamentalHz": 115.18,
+    "toneDominanceDb": -31.229,
+    "decay20Ms": 105,
+    "t60Ms": 451.664,
+    "naturalEndMs": 169.41,
+    "maskingDb": -31.773,
+    "cutAtDb": -28.027
+   }
+  },
+  {
+   "name": "roll-3b",
+   "articulation": "roll",
+   "layer": 3,
+   "rr": 1,
+   "source": "rolls",
+   "onset": 396017,
+   "start": 395929,
+   "end": 404425,
+   "fadeIn": 66,
+   "fadeOut": 3363,
+   "tail": "long",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -28.583,
+    "peakDbfs": -8.177,
+    "attackMs": 4.49,
+    "crestDb": 18.487,
+    "transientCentroidHz": 958.798,
+    "highRatioDb": -11.178,
+    "fundamentalHz": 115.489,
+    "toneDominanceDb": -20.534,
+    "decay20Ms": 70,
+    "t60Ms": 416.04,
+    "naturalEndMs": 195.646,
+    "maskingDb": -29.002,
+    "cutAtDb": -33.14
+   }
+  },
+  {
+   "name": "roll-3c",
+   "articulation": "roll",
+   "layer": 3,
+   "rr": 2,
+   "source": "rolls",
+   "onset": 510342,
+   "start": 510254,
+   "end": 515829,
+   "fadeIn": 66,
+   "fadeOut": 2195,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -27.906,
+    "peakDbfs": -8.456,
+    "attackMs": 0.998,
+    "crestDb": 17.883,
+    "transientCentroidHz": 494.895,
+    "highRatioDb": -13.075,
+    "fundamentalHz": 114.85,
+    "toneDominanceDb": -27.664,
+    "decay20Ms": 35,
+    "t60Ms": 202.013,
+    "naturalEndMs": 129.41,
+    "maskingDb": -26.279,
+    "cutAtDb": -29.885
+   }
+  },
+  {
+   "name": "roll-3d",
+   "articulation": "roll",
+   "layer": 3,
+   "rr": 3,
+   "source": "rolls",
+   "onset": 412358,
+   "start": 412270,
+   "end": 420830,
+   "fadeIn": 66,
+   "fadeOut": 3389,
+   "tail": "long",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -27.15,
+    "peakDbfs": -8.295,
+    "attackMs": 0.998,
+    "crestDb": 16.607,
+    "transientCentroidHz": 543.769,
+    "highRatioDb": -13.984,
+    "fundamentalHz": 115.278,
+    "toneDominanceDb": -30.543,
+    "decay20Ms": 55,
+    "t60Ms": 315.463,
+    "naturalEndMs": 197.098,
+    "maskingDb": -22.287,
+    "cutAtDb": -36.506
+   }
+  },
+  {
+   "name": "roll-3e",
+   "articulation": "roll",
+   "layer": 3,
+   "rr": 4,
+   "source": "rolls",
+   "onset": 404645,
+   "start": 404557,
+   "end": 412138,
+   "fadeIn": 66,
+   "fadeOut": 2997,
+   "tail": "shortened",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -27.016,
+    "peakDbfs": -9.244,
+    "attackMs": 7.483,
+    "crestDb": 14.94,
+    "transientCentroidHz": 280.284,
+    "highRatioDb": -18.519,
+    "fundamentalHz": 115.139,
+    "toneDominanceDb": -23.262,
+    "decay20Ms": 115,
+    "t60Ms": 451.963,
+    "naturalEndMs": 174.898,
+    "maskingDb": -29.087,
+    "cutAtDb": -26.86
+   }
+  },
+  {
+   "name": "roll-4a",
+   "articulation": "roll",
+   "layer": 4,
+   "rr": 0,
+   "source": "rolls",
+   "onset": 522553,
+   "start": 522465,
+   "end": 526069,
+   "fadeIn": 66,
+   "fadeOut": 1406,
+   "tail": "choked",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -24.144,
+    "peakDbfs": -8.821,
+    "attackMs": 0.998,
+    "crestDb": 14.639,
+    "transientCentroidHz": 448.538,
+    "highRatioDb": -13.151,
+    "fundamentalHz": 115.385,
+    "toneDominanceDb": -41.128,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 84.717,
+    "maskingDb": -17.931,
+    "cutAtDb": -15.602
+   }
+  },
+  {
+   "name": "roll-4b",
+   "articulation": "roll",
+   "layer": 4,
+   "rr": 1,
+   "source": "rolls",
+   "onset": 595832,
+   "start": 595744,
+   "end": 599811,
+   "fadeIn": 66,
+   "fadeOut": 1592,
+   "tail": "choked",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -23.039,
+    "peakDbfs": -8.292,
+    "attackMs": 0.998,
+    "crestDb": 14.017,
+    "transientCentroidHz": 404.802,
+    "highRatioDb": -17.278,
+    "fundamentalHz": 115.165,
+    "toneDominanceDb": -6.735,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 95.215,
+    "maskingDb": -22.371,
+    "cutAtDb": -19.43
+   }
+  },
+  {
+   "name": "roll-4c",
+   "articulation": "roll",
+   "layer": 4,
+   "rr": 2,
+   "source": "rolls",
+   "onset": 615981,
+   "start": 615893,
+   "end": 619656,
+   "fadeIn": 66,
+   "fadeOut": 1470,
+   "tail": "choked",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -20.458,
+    "peakDbfs": -8.24,
+    "attackMs": 16.961,
+    "crestDb": 11.15,
+    "transientCentroidHz": 313.664,
+    "highRatioDb": -20.134,
+    "fundamentalHz": 115.518,
+    "toneDominanceDb": -25.242,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 88.322,
+    "maskingDb": -20.343,
+    "cutAtDb": -15.007
+   }
+  },
+  {
+   "name": "roll-4d",
+   "articulation": "roll",
+   "layer": 4,
+   "rr": 3,
+   "source": "rolls",
+   "onset": 600031,
+   "start": 599943,
+   "end": 606000,
+   "fadeIn": 66,
+   "fadeOut": 2388,
+   "tail": "choked",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -20.159,
+    "peakDbfs": -6.661,
+    "attackMs": 15.964,
+    "crestDb": 10.948,
+    "transientCentroidHz": 237.911,
+    "highRatioDb": -23.249,
+    "fundamentalHz": 115.149,
+    "toneDominanceDb": -22.251,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 140.34,
+    "maskingDb": -19.095,
+    "cutAtDb": -15.594
+   }
+  },
+  {
+   "name": "roll-4e",
+   "articulation": "roll",
+   "layer": 4,
+   "rr": 4,
+   "source": "rolls",
+   "onset": 634653,
+   "start": 634565,
+   "end": 639506,
+   "fadeIn": 66,
+   "fadeOut": 1941,
+   "tail": "choked",
+   "tuningRatio": 1.068777,
+   "measured": {
+    "loudnessDb": -19.937,
+    "peakDbfs": -7.153,
+    "attackMs": 16.463,
+    "crestDb": 11.279,
+    "transientCentroidHz": 253.225,
+    "highRatioDb": -21.442,
+    "fundamentalHz": 115.463,
+    "toneDominanceDb": -19.98,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 115.034,
+    "maskingDb": -15.086,
+    "cutAtDb": -12.021
+   }
+  },
+  {
+   "name": "roll-swell",
+   "articulation": "roll-swell",
+   "layer": 1,
+   "rr": 0,
+   "source": "rolls",
+   "onset": 576041,
+   "start": 575953,
+   "end": 772281,
+   "fadeIn": 66,
+   "fadeOut": 11025,
+   "tail": "phrase",
+   "tuningRatio": 1.068777,
+   "landingSeconds": 3.599909,
+   "measured": {
+    "loudnessDb": -13.727,
+    "peakDbfs": -2.107,
+    "attackMs": 8.481,
+    "crestDb": 10.277,
+    "transientCentroidHz": 398.417,
+    "highRatioDb": -25.632,
+    "fundamentalHz": 117.865,
+    "toneDominanceDb": -9.071,
+    "decay20Ms": null,
+    "t60Ms": null,
+    "naturalEndMs": 856.961,
+    "maskingDb": -11.841,
+    "cutAtDb": -12.746
+   }
+  }
+ ],
+ "decisions": [
+  {
+   "source": "center",
+   "onset": 8957,
+   "seconds": 0.203,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -45.1 dBFS)",
+    "does not excite the head (low-band gain 3.2 dB)",
+    "masked by the previous ring (-9.4 dB)",
+    "no ring (met the floor after 45 ms)"
+   ],
+   "loudnessDb": -58.573
+  },
+  {
+   "source": "center",
+   "onset": 13384,
+   "seconds": 0.303,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -41.5 dBFS)",
+    "not the drum (strongest low peak 94.9 Hz)",
+    "does not excite the head (low-band gain 1.8 dB)",
+    "masked by the previous ring (-8.6 dB)"
+   ],
+   "loudnessDb": -49.751
+  },
+  {
+   "source": "center",
+   "onset": 180286,
+   "seconds": 4.088,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -42.435,
+   "score": -29.794,
+   "layer": 1,
+   "sample": "center-1a"
+  },
+  {
+   "source": "center",
+   "onset": 256332,
+   "seconds": 5.813,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.512,
+   "score": -28.344,
+   "layer": 1,
+   "sample": "center-1d"
+  },
+  {
+   "source": "center",
+   "onset": 332744,
+   "seconds": 7.545,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -41.828,
+   "score": -28.807,
+   "layer": 1,
+   "sample": "center-1b"
+  },
+  {
+   "source": "center",
+   "onset": 403043,
+   "seconds": 9.139,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -34.869,
+   "score": -32.737,
+   "layer": 1,
+   "sample": "center-1e"
+  },
+  {
+   "source": "center",
+   "onset": 475863,
+   "seconds": 10.791,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.562,
+   "score": -32.137,
+   "layer": 1,
+   "sample": "center-1c"
+  },
+  {
+   "source": "center",
+   "onset": 564869,
+   "seconds": 12.809,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.787,
+   "score": -39.347,
+   "layer": 2,
+   "sample": "center-2b"
+  },
+  {
+   "source": "center",
+   "onset": 636912,
+   "seconds": 14.442,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.499,
+   "score": -32.288,
+   "layer": 2,
+   "sample": "center-2d"
+  },
+  {
+   "source": "center",
+   "onset": 709902,
+   "seconds": 16.098,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -31.331,
+   "score": -36.872,
+   "layer": 2,
+   "sample": "center-2a"
+  },
+  {
+   "source": "center",
+   "onset": 777933,
+   "seconds": 17.64,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.965,
+   "score": -37.625,
+   "layer": 2,
+   "sample": "center-2c"
+  },
+  {
+   "source": "center",
+   "onset": 845371,
+   "seconds": 19.169,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -25.231,
+   "score": -39.057,
+   "layer": 2,
+   "sample": "center-2e"
+  },
+  {
+   "source": "center",
+   "onset": 933840,
+   "seconds": 21.176,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -12.72,
+   "score": -37.748,
+   "layer": 3,
+   "sample": "center-3e"
+  },
+  {
+   "source": "center",
+   "onset": 1002242,
+   "seconds": 22.727,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -16.33,
+   "score": -38.505,
+   "layer": 3,
+   "sample": "center-3d"
+  },
+  {
+   "source": "center",
+   "onset": 1070389,
+   "seconds": 24.272,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -18.432,
+   "score": -36.282,
+   "layer": 3,
+   "sample": "center-3c"
+  },
+  {
+   "source": "center",
+   "onset": 1134250,
+   "seconds": 25.72,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -19.779,
+   "score": -34.246,
+   "layer": 3,
+   "sample": "center-3b"
+  },
+  {
+   "source": "center",
+   "onset": 1197545,
+   "seconds": 27.155,
+   "articulation": "center",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.756,
+   "score": -32.542,
+   "layer": 3,
+   "sample": "center-3a"
+  },
+  {
+   "source": "center",
+   "onset": 1296535,
+   "seconds": 29.4,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -42.8 dBFS)",
+    "not the drum (strongest low peak 100.6 Hz)",
+    "masked by the previous ring (-11.3 dB)",
+    "ring cut by the next stroke at -1.5 dB"
+   ],
+   "loudnessDb": -51.626
+  },
+  {
+   "source": "center",
+   "onset": 1307738,
+   "seconds": 29.654,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain -9.1 dB)",
+    "masked by the previous ring (-7.4 dB)"
+   ],
+   "loudnessDb": -42.584
+  },
+  {
+   "source": "center",
+   "onset": 1323496,
+   "seconds": 30.011,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "does not excite the head (low-band gain 2.3 dB)",
+    "masked by the previous ring (-6.1 dB)",
+    "no ring (met the floor after 130 ms)"
+   ],
+   "loudnessDb": -55.961
+  },
+  {
+   "source": "center",
+   "onset": 1345377,
+   "seconds": 30.507,
+   "articulation": "center",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 1.2 dB)",
+    "masked by the previous ring (-9.8 dB)",
+    "no ring (met the floor after 140 ms)"
+   ],
+   "loudnessDb": -51.228
+  },
+  {
+   "source": "edge",
+   "onset": 1066,
+   "seconds": 0.024,
+   "articulation": "edge",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -44.1 dBFS)",
+    "not the drum (strongest low peak 99.1 Hz)",
+    "masked by the previous ring (-6.0 dB)",
+    "no ring (met the floor after 125 ms)"
+   ],
+   "loudnessDb": -56.899
+  },
+  {
+   "source": "edge",
+   "onset": 8163,
+   "seconds": 0.185,
+   "articulation": "edge",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 98.6 Hz)",
+    "does not excite the head (low-band gain 8.3 dB)"
+   ],
+   "loudnessDb": -38.491
+  },
+  {
+   "source": "edge",
+   "onset": 145233,
+   "seconds": 3.293,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -32.382,
+   "score": -32.596,
+   "layer": 1,
+   "sample": "edge-1a"
+  },
+  {
+   "source": "edge",
+   "onset": 204405,
+   "seconds": 4.635,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -23.377,
+   "score": -41.544,
+   "layer": 2,
+   "sample": "edge-2c"
+  },
+  {
+   "source": "edge",
+   "onset": 264048,
+   "seconds": 5.987,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -23.84,
+   "score": -40.296,
+   "layer": 2,
+   "sample": "edge-2b"
+  },
+  {
+   "source": "edge",
+   "onset": 322458,
+   "seconds": 7.312,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -34.074,
+   "score": -33.713,
+   "layer": 1,
+   "sample": "edge-ring-1a"
+  },
+  {
+   "source": "edge",
+   "onset": 381508,
+   "seconds": 8.651,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -25.462,
+   "score": -42.191,
+   "layer": 2,
+   "sample": "edge-2a"
+  },
+  {
+   "source": "edge",
+   "onset": 459657,
+   "seconds": 10.423,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -23.315,
+   "score": -37.047,
+   "layer": 1,
+   "sample": "edge-ring-1b"
+  },
+  {
+   "source": "edge",
+   "onset": 517815,
+   "seconds": 11.742,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -15.97,
+   "score": -37.513,
+   "layer": 3,
+   "sample": "edge-3c"
+  },
+  {
+   "source": "edge",
+   "onset": 575814,
+   "seconds": 13.057,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -19.287,
+   "score": -34.68,
+   "layer": 3,
+   "sample": "edge-3a"
+  },
+  {
+   "source": "edge",
+   "onset": 636217,
+   "seconds": 14.427,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -15.97,
+   "score": -38.372,
+   "layer": 3,
+   "sample": "edge-3d"
+  },
+  {
+   "source": "edge",
+   "onset": 698865,
+   "seconds": 15.847,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -16.488,
+   "score": -33.542,
+   "layer": 3,
+   "sample": "edge-3b"
+  },
+  {
+   "source": "edge",
+   "onset": 777812,
+   "seconds": 17.637,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -19.11,
+   "score": -41.184,
+   "layer": 2,
+   "sample": "edge-ring-2b"
+  },
+  {
+   "source": "edge",
+   "onset": 839835,
+   "seconds": 19.044,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -29.504,
+   "score": -34.739,
+   "layer": 1,
+   "sample": "edge-1b"
+  },
+  {
+   "source": "edge",
+   "onset": 894428,
+   "seconds": 20.282,
+   "articulation": "edge",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -15.129,
+   "score": -39.642,
+   "layer": 3,
+   "sample": "edge-3e"
+  },
+  {
+   "source": "edge",
+   "onset": 955790,
+   "seconds": 21.673,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -14.281,
+   "score": -38.604,
+   "layer": 2,
+   "sample": "edge-ring-2d"
+  },
+  {
+   "source": "edge",
+   "onset": 1027919,
+   "seconds": 23.309,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -18.361,
+   "score": -33.09,
+   "layer": 2,
+   "sample": "edge-ring-2c"
+  },
+  {
+   "source": "edge",
+   "onset": 1102325,
+   "seconds": 24.996,
+   "articulation": "edge-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.204,
+   "score": -36.305,
+   "layer": 2,
+   "sample": "edge-ring-2a"
+  },
+  {
+   "source": "edge",
+   "onset": 1166174,
+   "seconds": 26.444,
+   "articulation": "edge",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 1.5 dB)",
+    "masked by the previous ring (-17.3 dB)",
+    "no ring (met the floor after 140 ms)"
+   ],
+   "loudnessDb": -48.755
+  },
+  {
+   "source": "edge",
+   "onset": 1203884,
+   "seconds": 27.299,
+   "articulation": "edge",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-4.2 dB)",
+    "no ring (met the floor after 50 ms)"
+   ],
+   "loudnessDb": -51.976
+  },
+  {
+   "source": "muted",
+   "onset": 980,
+   "seconds": 0.022,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -45.0 dBFS)",
+    "masked by the previous ring (-2.3 dB)"
+   ],
+   "loudnessDb": -63.168
+  },
+  {
+   "source": "muted",
+   "onset": 67310,
+   "seconds": 1.526,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -27.662,
+   "score": -41.268,
+   "layer": 1,
+   "sample": "mute-1a"
+  },
+  {
+   "source": "muted",
+   "onset": 117833,
+   "seconds": 2.672,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -24.214,
+   "score": -40.673,
+   "layer": 2,
+   "sample": "mute-2b"
+  },
+  {
+   "source": "muted",
+   "onset": 166726,
+   "seconds": 3.781,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -22.516,
+   "score": -42.935,
+   "layer": 2,
+   "sample": "mute-2e"
+  },
+  {
+   "source": "muted",
+   "onset": 215199,
+   "seconds": 4.88,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -24.009,
+   "score": -41.656,
+   "layer": 2,
+   "sample": "mute-2c"
+  },
+  {
+   "source": "muted",
+   "onset": 243495,
+   "seconds": 5.521,
+   "articulation": "mute-press",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -43.0 dBFS)",
+    "not the drum (strongest low peak 154.2 Hz)",
+    "masked by the previous ring (-7.6 dB)"
+   ],
+   "loudnessDb": -58.485
+  },
+  {
+   "source": "muted",
+   "onset": 266146,
+   "seconds": 6.035,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -24.362,
+   "score": -47.985,
+   "layer": 2,
+   "sample": "mute-2a"
+  },
+  {
+   "source": "muted",
+   "onset": 311486,
+   "seconds": 7.063,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -23.826,
+   "score": -39.44,
+   "layer": 2,
+   "sample": "mute-2d"
+  },
+  {
+   "source": "muted",
+   "onset": 357935,
+   "seconds": 8.116,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.492,
+   "score": -39.294,
+   "layer": 3,
+   "sample": "mute-3b"
+  },
+  {
+   "source": "muted",
+   "onset": 402792,
+   "seconds": 9.134,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.158,
+   "score": -30.719,
+   "layer": 1,
+   "sample": "mute-1b"
+  },
+  {
+   "source": "muted",
+   "onset": 436126,
+   "seconds": 9.889,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 95.7 Hz)",
+    "masked by the previous ring (-15.4 dB)",
+    "decay cut by the next stroke at -2.4 dB",
+    "next stroke after 56 ms"
+   ],
+   "loudnessDb": -41.187
+  },
+  {
+   "source": "muted",
+   "onset": 438575,
+   "seconds": 9.945,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.948,
+   "score": -25.959,
+   "layer": 3
+  },
+  {
+   "source": "muted",
+   "onset": 471520,
+   "seconds": 10.692,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -23.939,
+   "score": -33.386,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 496573,
+   "seconds": 11.26,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -20.238,
+   "score": -32.402,
+   "layer": 3
+  },
+  {
+   "source": "muted",
+   "onset": 537472,
+   "seconds": 12.188,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-13.5 dB)",
+    "decay cut by the next stroke at 0.0 dB",
+    "next stroke after 34 ms"
+   ],
+   "loudnessDb": -35.427
+  },
+  {
+   "source": "muted",
+   "onset": 538958,
+   "seconds": 12.221,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-17.4 dB)"
+   ],
+   "loudnessDb": -21.653
+  },
+  {
+   "source": "muted",
+   "onset": 552812,
+   "seconds": 12.535,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -20.741,
+   "score": -33.201,
+   "layer": 3
+  },
+  {
+   "source": "muted",
+   "onset": 579325,
+   "seconds": 13.137,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -19.454,
+   "score": -45.078,
+   "layer": 3,
+   "sample": "mute-3e"
+  },
+  {
+   "source": "muted",
+   "onset": 606646,
+   "seconds": 13.756,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.871,
+   "score": -49.804,
+   "layer": 3,
+   "sample": "mute-3d"
+  },
+  {
+   "source": "muted",
+   "onset": 654269,
+   "seconds": 14.836,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.93,
+   "score": -26.593,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 667408,
+   "seconds": 15.134,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.396,
+   "score": -31.483,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 693625,
+   "seconds": 15.728,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.481,
+   "score": -30.901,
+   "layer": 3
+  },
+  {
+   "source": "muted",
+   "onset": 718447,
+   "seconds": 16.291,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -23.21,
+   "score": -31.537,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 754227,
+   "seconds": 17.103,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -24.038,
+   "score": -29.447,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 765857,
+   "seconds": 17.366,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.779,
+   "score": -35.988,
+   "layer": 3,
+   "sample": "mute-3a"
+  },
+  {
+   "source": "muted",
+   "onset": 791391,
+   "seconds": 17.945,
+   "articulation": "mute",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.363,
+   "score": -35.043,
+   "layer": 3,
+   "sample": "mute-3c"
+  },
+  {
+   "source": "muted",
+   "onset": 813001,
+   "seconds": 18.435,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-17.7 dB)",
+    "decay cut by the next stroke at -11.4 dB",
+    "next stroke after 42 ms"
+   ],
+   "loudnessDb": -35.382
+  },
+  {
+   "source": "muted",
+   "onset": 814867,
+   "seconds": 18.478,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -20.272,
+   "score": -22.043,
+   "layer": 3
+  },
+  {
+   "source": "muted",
+   "onset": 852446,
+   "seconds": 19.33,
+   "articulation": "mute-press",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.346,
+   "score": -46.099,
+   "layer": 1,
+   "sample": "mute-press-1d"
+  },
+  {
+   "source": "muted",
+   "onset": 863808,
+   "seconds": 19.587,
+   "articulation": "mute",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.532,
+   "score": -34.913,
+   "layer": 2
+  },
+  {
+   "source": "muted",
+   "onset": 887704,
+   "seconds": 20.129,
+   "articulation": "mute-press",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -22.258,
+   "score": -41.402,
+   "layer": 1,
+   "sample": "mute-press-1c"
+  },
+  {
+   "source": "muted",
+   "onset": 911439,
+   "seconds": 20.668,
+   "articulation": "mute-press",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.483,
+   "score": -30.738,
+   "layer": 1,
+   "sample": "mute-press-1e"
+  },
+  {
+   "source": "muted",
+   "onset": 947348,
+   "seconds": 21.482,
+   "articulation": "mute-press",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -24.968,
+   "score": -37.214,
+   "layer": 1,
+   "sample": "mute-press-1a"
+  },
+  {
+   "source": "muted",
+   "onset": 959646,
+   "seconds": 21.761,
+   "articulation": "mute-press",
+   "status": "excluded",
+   "reasons": [
+    "clipped (2 samples at full scale)"
+   ],
+   "loudnessDb": -20.297
+  },
+  {
+   "source": "muted",
+   "onset": 976730,
+   "seconds": 22.148,
+   "articulation": "mute-press",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -47.8 dBFS)",
+    "does not excite the head (low-band gain 6.5 dB)",
+    "masked by the previous ring (-2.1 dB)"
+   ],
+   "loudnessDb": -61.754
+  },
+  {
+   "source": "muted",
+   "onset": 983714,
+   "seconds": 22.306,
+   "articulation": "mute-press",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -22.472,
+   "score": -29.477,
+   "layer": 1,
+   "sample": "mute-press-1b"
+  },
+  {
+   "source": "muted",
+   "onset": 1007720,
+   "seconds": 22.851,
+   "articulation": "mute-press",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -24.46,
+   "score": -18.496,
+   "layer": 1
+  },
+  {
+   "source": "muted",
+   "onset": 1012121,
+   "seconds": 22.951,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 100.8 Hz)",
+    "does not excite the head (low-band gain 6.0 dB)",
+    "masked by the previous ring (-6.9 dB)"
+   ],
+   "loudnessDb": -51.835
+  },
+  {
+   "source": "muted",
+   "onset": 1034559,
+   "seconds": 23.459,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -43.3 dBFS)",
+    "masked by the previous ring (-7.7 dB)"
+   ],
+   "loudnessDb": -60.129
+  },
+  {
+   "source": "muted",
+   "onset": 1059602,
+   "seconds": 24.027,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "isolated: 18.7 dB softer than any other usable mute stroke"
+   ],
+   "loudnessDb": -46.327
+  },
+  {
+   "source": "muted",
+   "onset": 1080063,
+   "seconds": 24.491,
+   "articulation": "mute",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-9.6 dB)"
+   ],
+   "loudnessDb": -54.931
+  },
+  {
+   "source": "slap",
+   "onset": 50166,
+   "seconds": 1.138,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -17.0 dB"
+   ],
+   "loudnessDb": -21.102
+  },
+  {
+   "source": "slap",
+   "onset": 56609,
+   "seconds": 1.284,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 9.6 dB)",
+    "masked by the previous ring (-7.9 dB)",
+    "ring cut by the next stroke at -12.1 dB"
+   ],
+   "loudnessDb": -22.367
+  },
+  {
+   "source": "slap",
+   "onset": 66267,
+   "seconds": 1.503,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 7.0 dB)",
+    "masked by the previous ring (-2.4 dB)",
+    "ring cut by the next stroke at -12.7 dB"
+   ],
+   "loudnessDb": -29.541
+  },
+  {
+   "source": "slap",
+   "onset": 72574,
+   "seconds": 1.646,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -24.432,
+   "score": -15.443,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 96652,
+   "seconds": 2.192,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -17.05,
+   "score": -32.143,
+   "layer": 3,
+   "sample": "slap-3e"
+  },
+  {
+   "source": "slap",
+   "onset": 120113,
+   "seconds": 2.724,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -19.968,
+   "score": -17.574,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 132373,
+   "seconds": 3.002,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -15.0 dB"
+   ],
+   "loudnessDb": -16.972
+  },
+  {
+   "source": "slap",
+   "onset": 142991,
+   "seconds": 3.242,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "clipped (4 samples at full scale)",
+    "masked by the previous ring (-11.8 dB)"
+   ],
+   "loudnessDb": -14.928
+  },
+  {
+   "source": "slap",
+   "onset": 185428,
+   "seconds": 4.205,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -18.6 dB"
+   ],
+   "loudnessDb": -23.37
+  },
+  {
+   "source": "slap",
+   "onset": 197230,
+   "seconds": 4.472,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -15.8 dB"
+   ],
+   "loudnessDb": -22.802
+  },
+  {
+   "source": "slap",
+   "onset": 207399,
+   "seconds": 4.703,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -19.6 dB"
+   ],
+   "loudnessDb": -18.604
+  },
+  {
+   "source": "slap",
+   "onset": 223308,
+   "seconds": 5.064,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-10.4 dB)"
+   ],
+   "loudnessDb": -23.678
+  },
+  {
+   "source": "slap",
+   "onset": 229429,
+   "seconds": 5.202,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -30.972,
+   "score": -14.904,
+   "layer": 1,
+   "sample": "slap-1b"
+  },
+  {
+   "source": "slap",
+   "onset": 241697,
+   "seconds": 5.481,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -16.0 dB"
+   ],
+   "loudnessDb": -14.18
+  },
+  {
+   "source": "slap",
+   "onset": 253038,
+   "seconds": 5.738,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.1 dB)",
+    "ring cut by the next stroke at -19.8 dB"
+   ],
+   "loudnessDb": -15.278
+  },
+  {
+   "source": "slap",
+   "onset": 265067,
+   "seconds": 6.011,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.5 dB)"
+   ],
+   "loudnessDb": -18.661
+  },
+  {
+   "source": "slap",
+   "onset": 276318,
+   "seconds": 6.266,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.704,
+   "score": -8.772,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 286680,
+   "seconds": 6.501,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -20.608,
+   "score": -11.87,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 299060,
+   "seconds": 6.781,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -18.2 dB"
+   ],
+   "loudnessDb": -19.361
+  },
+  {
+   "source": "slap",
+   "onset": 309642,
+   "seconds": 7.021,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -15.1 dB"
+   ],
+   "loudnessDb": -13.716
+  },
+  {
+   "source": "slap",
+   "onset": 321962,
+   "seconds": 7.301,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "clipped (12 samples at full scale)",
+    "masked by the previous ring (-10.6 dB)"
+   ],
+   "loudnessDb": -16.098
+  },
+  {
+   "source": "slap",
+   "onset": 345869,
+   "seconds": 7.843,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.8 dB)",
+    "ring cut by the next stroke at -16.2 dB"
+   ],
+   "loudnessDb": -32.207
+  },
+  {
+   "source": "slap",
+   "onset": 356037,
+   "seconds": 8.073,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -15.5 dB"
+   ],
+   "loudnessDb": -29.485
+  },
+  {
+   "source": "slap",
+   "onset": 365339,
+   "seconds": 8.284,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -17.8 dB"
+   ],
+   "loudnessDb": -17.679
+  },
+  {
+   "source": "slap",
+   "onset": 378007,
+   "seconds": 8.572,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 7.7 dB)",
+    "masked by the previous ring (-7.5 dB)"
+   ],
+   "loudnessDb": -17.943
+  },
+  {
+   "source": "slap",
+   "onset": 393998,
+   "seconds": 8.934,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.528,
+   "score": -4.928,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 399805,
+   "seconds": 9.066,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.141,
+   "score": -8.694,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 403746,
+   "seconds": 9.155,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.6 dB)",
+    "ring cut by the next stroke at -16.9 dB"
+   ],
+   "loudnessDb": -31.707
+  },
+  {
+   "source": "slap",
+   "onset": 411738,
+   "seconds": 9.336,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -23.684,
+   "score": -9.9,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 426092,
+   "seconds": 9.662,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -19.835,
+   "score": -17.237,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 438546,
+   "seconds": 9.944,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.545,
+   "score": -11.7,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 450715,
+   "seconds": 10.22,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -17.1 dB"
+   ],
+   "loudnessDb": -17.175
+  },
+  {
+   "source": "slap",
+   "onset": 462128,
+   "seconds": 10.479,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.9 dB)"
+   ],
+   "loudnessDb": -21.922
+  },
+  {
+   "source": "slap",
+   "onset": 473970,
+   "seconds": 10.748,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.115,
+   "score": -9.251,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 485404,
+   "seconds": 11.007,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -18.7 dB"
+   ],
+   "loudnessDb": -20.724
+  },
+  {
+   "source": "slap",
+   "onset": 497419,
+   "seconds": 11.279,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -18.9 dB"
+   ],
+   "loudnessDb": -17.415
+  },
+  {
+   "source": "slap",
+   "onset": 506502,
+   "seconds": 11.485,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 8.8 dB)",
+    "masked by the previous ring (-3.7 dB)",
+    "ring cut by the next stroke at -12.7 dB"
+   ],
+   "loudnessDb": -27.006
+  },
+  {
+   "source": "slap",
+   "onset": 509686,
+   "seconds": 11.558,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -19.2 dB"
+   ],
+   "loudnessDb": -22.389
+  },
+  {
+   "source": "slap",
+   "onset": 513721,
+   "seconds": 11.649,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 8.3 dB)",
+    "masked by the previous ring (-4.7 dB)"
+   ],
+   "loudnessDb": -34.118
+  },
+  {
+   "source": "slap",
+   "onset": 529102,
+   "seconds": 11.998,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -8.0 dB"
+   ],
+   "loudnessDb": -19.829
+  },
+  {
+   "source": "slap",
+   "onset": 535100,
+   "seconds": 12.134,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 9.2 dB)",
+    "masked by the previous ring (-5.3 dB)"
+   ],
+   "loudnessDb": -20.515
+  },
+  {
+   "source": "slap",
+   "onset": 539478,
+   "seconds": 12.233,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -19.1 dB"
+   ],
+   "loudnessDb": -20.899
+  },
+  {
+   "source": "slap",
+   "onset": 543942,
+   "seconds": 12.334,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.4 dB)"
+   ],
+   "loudnessDb": -24.793
+  },
+  {
+   "source": "slap",
+   "onset": 551072,
+   "seconds": 12.496,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.03,
+   "score": -27.863,
+   "layer": 3,
+   "sample": "slap-3b"
+  },
+  {
+   "source": "slap",
+   "onset": 564269,
+   "seconds": 12.795,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -19.212,
+   "score": -21.603,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 574896,
+   "seconds": 13.036,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -19.269,
+   "score": -15.987,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 587983,
+   "seconds": 13.333,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -21.161,
+   "score": -8.745,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 598853,
+   "seconds": 13.579,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -23.977,
+   "score": -15.777,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 611792,
+   "seconds": 13.873,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 261 ms into the sample (adds 2.0 dB to the ring)"
+   ],
+   "loudnessDb": -17.432
+  },
+  {
+   "source": "slap",
+   "onset": 634989,
+   "seconds": 14.399,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -32.509,
+   "score": -4.203,
+   "layer": 1,
+   "sample": "slap-1a"
+  },
+  {
+   "source": "slap",
+   "onset": 646485,
+   "seconds": 14.66,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "clipped (4 samples at full scale)"
+   ],
+   "loudnessDb": -16.524
+  },
+  {
+   "source": "slap",
+   "onset": 669083,
+   "seconds": 15.172,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -12.1 dB"
+   ],
+   "loudnessDb": -16.221
+  },
+  {
+   "source": "slap",
+   "onset": 680218,
+   "seconds": 15.424,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 9.5 dB)",
+    "masked by the previous ring (-7.5 dB)"
+   ],
+   "loudnessDb": -17.789
+  },
+  {
+   "source": "slap",
+   "onset": 701947,
+   "seconds": 15.917,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.9 dB)"
+   ],
+   "loudnessDb": -31.541
+  },
+  {
+   "source": "slap",
+   "onset": 714388,
+   "seconds": 16.199,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.268,
+   "score": -20.565,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 737647,
+   "seconds": 16.727,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -22.105,
+   "score": -14.941,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 760040,
+   "seconds": 17.234,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -21.07,
+   "score": -21.621,
+   "layer": 3,
+   "sample": "slap-3a"
+  },
+  {
+   "source": "slap",
+   "onset": 779707,
+   "seconds": 17.68,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -29.758,
+   "score": -19.431,
+   "layer": 1,
+   "sample": "slap-1c"
+  },
+  {
+   "source": "slap",
+   "onset": 796483,
+   "seconds": 18.061,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -18.1 dB"
+   ],
+   "loudnessDb": -16.094
+  },
+  {
+   "source": "slap",
+   "onset": 807329,
+   "seconds": 18.307,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -10.263,
+   "score": -12.435,
+   "layer": 4,
+   "sample": "slap-4b"
+  },
+  {
+   "source": "slap",
+   "onset": 829515,
+   "seconds": 18.81,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 5.6 dB)",
+    "masked by the previous ring (-7.2 dB)"
+   ],
+   "loudnessDb": -26.832
+  },
+  {
+   "source": "slap",
+   "onset": 846709,
+   "seconds": 19.2,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.171,
+   "score": -26.023,
+   "layer": 2,
+   "sample": "slap-2b"
+  },
+  {
+   "source": "slap",
+   "onset": 860192,
+   "seconds": 19.505,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.917,
+   "score": -25.877,
+   "layer": 2,
+   "sample": "slap-2a"
+  },
+  {
+   "source": "slap",
+   "onset": 875292,
+   "seconds": 19.848,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -25.002,
+   "score": -30.446,
+   "layer": 2,
+   "sample": "slap-2c"
+  },
+  {
+   "source": "slap",
+   "onset": 897016,
+   "seconds": 20.34,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.827,
+   "score": -31.079,
+   "layer": 3,
+   "sample": "slap-3c"
+  },
+  {
+   "source": "slap",
+   "onset": 918649,
+   "seconds": 20.831,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -14.6 dB"
+   ],
+   "loudnessDb": -31.338
+  },
+  {
+   "source": "slap",
+   "onset": 932384,
+   "seconds": 21.142,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -20.22,
+   "score": -16.403,
+   "layer": 3
+  },
+  {
+   "source": "slap",
+   "onset": 947196,
+   "seconds": 21.478,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -13.027,
+   "score": -18.336,
+   "layer": 4,
+   "sample": "slap-4a"
+  },
+  {
+   "source": "slap",
+   "onset": 966056,
+   "seconds": 21.906,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -17.7 dB"
+   ],
+   "loudnessDb": -15.086
+  },
+  {
+   "source": "slap",
+   "onset": 985180,
+   "seconds": 22.34,
+   "articulation": "slap",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -22.509,
+   "score": -12.179,
+   "layer": 2
+  },
+  {
+   "source": "slap",
+   "onset": 1005593,
+   "seconds": 22.803,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -23.158,
+   "score": -33.294,
+   "layer": 2,
+   "sample": "slap-2d"
+  },
+  {
+   "source": "slap",
+   "onset": 1025169,
+   "seconds": 23.246,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -22.962,
+   "score": -33.303,
+   "layer": 2,
+   "sample": "slap-2e"
+  },
+  {
+   "source": "slap",
+   "onset": 1039478,
+   "seconds": 23.571,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -19.9 dB"
+   ],
+   "loudnessDb": -16.48
+  },
+  {
+   "source": "slap",
+   "onset": 1056103,
+   "seconds": 23.948,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 240 ms into the sample (adds 2.5 dB to the ring)"
+   ],
+   "loudnessDb": -17.123
+  },
+  {
+   "source": "slap",
+   "onset": 1085119,
+   "seconds": 24.606,
+   "articulation": "slap",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -18.748,
+   "score": -31.814,
+   "layer": 3,
+   "sample": "slap-3d"
+  },
+  {
+   "source": "slap",
+   "onset": 1146594,
+   "seconds": 26,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "no ring (met the floor after 35 ms)"
+   ],
+   "loudnessDb": -47.115
+  },
+  {
+   "source": "slap",
+   "onset": 1148685,
+   "seconds": 26.047,
+   "articulation": "slap",
+   "status": "excluded",
+   "reasons": [
+    "does not excite the head (low-band gain 1.0 dB)",
+    "masked by the previous ring (-9.2 dB)",
+    "no ring (met the floor after 50 ms)"
+   ],
+   "loudnessDb": -54.99
+  },
+  {
+   "source": "body",
+   "onset": 41303,
+   "seconds": 0.937,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -43.963
+  },
+  {
+   "source": "body",
+   "onset": 54418,
+   "seconds": 1.234,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -47.0 dBFS)",
+    "not the drum (strongest low peak 105.1 Hz)",
+    "masked by the previous ring (-6.8 dB)",
+    "no ring (met the floor after 35 ms)"
+   ],
+   "loudnessDb": -60.801
+  },
+  {
+   "source": "body",
+   "onset": 129610,
+   "seconds": 2.939,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -35.441,
+   "score": -26.418,
+   "layer": 2,
+   "sample": "body-2a"
+  },
+  {
+   "source": "body",
+   "onset": 141916,
+   "seconds": 3.218,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.141,
+   "score": -23.163,
+   "layer": 1,
+   "sample": "body-1e"
+  },
+  {
+   "source": "body",
+   "onset": 154577,
+   "seconds": 3.505,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -33.17,
+   "score": -22.091,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 167387,
+   "seconds": 3.796,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -29.827,
+   "score": -28.938,
+   "layer": 3,
+   "sample": "body-3c"
+  },
+  {
+   "source": "body",
+   "onset": 178520,
+   "seconds": 4.048,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -35.248,
+   "score": -28.556,
+   "layer": 2,
+   "sample": "body-2b"
+  },
+  {
+   "source": "body",
+   "onset": 190404,
+   "seconds": 4.318,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.635,
+   "score": -28.34,
+   "layer": 3,
+   "sample": "body-3d"
+  },
+  {
+   "source": "body",
+   "onset": 202757,
+   "seconds": 4.598,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -34.37,
+   "score": -24.576,
+   "layer": 2,
+   "sample": "body-2d"
+  },
+  {
+   "source": "body",
+   "onset": 215840,
+   "seconds": 4.894,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.324,
+   "score": -31.224,
+   "layer": 3,
+   "sample": "body-3e"
+  },
+  {
+   "source": "body",
+   "onset": 221412,
+   "seconds": 5.021,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -34.936,
+   "score": -22.338,
+   "layer": 2,
+   "sample": "body-2c"
+  },
+  {
+   "source": "body",
+   "onset": 226506,
+   "seconds": 5.136,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -46.765,
+   "score": -20.506,
+   "layer": 1,
+   "sample": "body-1a"
+  },
+  {
+   "source": "body",
+   "onset": 231860,
+   "seconds": 5.258,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.42,
+   "score": -26.149,
+   "layer": 1,
+   "sample": "body-1d"
+  },
+  {
+   "source": "body",
+   "onset": 240311,
+   "seconds": 5.449,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -30.416,
+   "score": -27.409,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 252322,
+   "seconds": 5.722,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -31.062,
+   "score": -30.359,
+   "layer": 3,
+   "sample": "body-3b"
+  },
+  {
+   "source": "body",
+   "onset": 265152,
+   "seconds": 6.013,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.373,
+   "score": -29.138,
+   "layer": 1,
+   "sample": "body-1c"
+  },
+  {
+   "source": "body",
+   "onset": 277872,
+   "seconds": 6.301,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -33.345,
+   "score": -29.447,
+   "layer": 2,
+   "sample": "body-2e"
+  },
+  {
+   "source": "body",
+   "onset": 289938,
+   "seconds": 6.575,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -31.475,
+   "score": -28.969,
+   "layer": 3,
+   "sample": "body-3a"
+  },
+  {
+   "source": "body",
+   "onset": 302389,
+   "seconds": 6.857,
+   "articulation": "body",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.554,
+   "score": -25.725,
+   "layer": 1,
+   "sample": "body-1b"
+  },
+  {
+   "source": "body",
+   "onset": 315081,
+   "seconds": 7.145,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -29.923,
+   "score": -15.929,
+   "layer": 2,
+   "sample": "body-open-2a"
+  },
+  {
+   "source": "body",
+   "onset": 326667,
+   "seconds": 7.407,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -29.952,
+   "score": -13.065,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 338426,
+   "seconds": 7.674,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -29.203,
+   "score": -14.908,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 351407,
+   "seconds": 7.968,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-16.6 dB)"
+   ],
+   "loudnessDb": -30.112
+  },
+  {
+   "source": "body",
+   "onset": 361513,
+   "seconds": 8.198,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.7 dB)"
+   ],
+   "loudnessDb": -46.484
+  },
+  {
+   "source": "body",
+   "onset": 374034,
+   "seconds": 8.481,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.218,
+   "score": -20.137,
+   "layer": 2,
+   "sample": "body-open-2d"
+  },
+  {
+   "source": "body",
+   "onset": 386805,
+   "seconds": 8.771,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -28.202,
+   "score": -12.807,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 412873,
+   "seconds": 9.362,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -32.177,
+   "score": -9.685,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 439510,
+   "seconds": 9.966,
+   "articulation": "body",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 258 ms into the sample (adds 5.9 dB to the ring)"
+   ],
+   "loudnessDb": -30.483
+  },
+  {
+   "source": "body",
+   "onset": 455886,
+   "seconds": 10.338,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.4 dB)",
+    "ring cut by the next stroke at -15.0 dB"
+   ],
+   "loudnessDb": -46.655
+  },
+  {
+   "source": "body",
+   "onset": 472964,
+   "seconds": 10.725,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -30.522,
+   "score": -16.283,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 483264,
+   "seconds": 10.958,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 159.5 Hz)",
+    "masked by the previous ring (-11.4 dB)",
+    "ring cut by the next stroke at 0.0 dB"
+   ],
+   "loudnessDb": -38.073
+  },
+  {
+   "source": "body",
+   "onset": 484672,
+   "seconds": 10.99,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.0 dB)"
+   ],
+   "loudnessDb": -31.592
+  },
+  {
+   "source": "body",
+   "onset": 511793,
+   "seconds": 11.605,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -30.773,
+   "score": -16.625,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 538316,
+   "seconds": 12.207,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 355 ms into the sample (adds 5.5 dB to the ring)"
+   ],
+   "loudnessDb": -27.288
+  },
+  {
+   "source": "body",
+   "onset": 569212,
+   "seconds": 12.907,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.9 dB)",
+    "ring cut by the next stroke at -16.1 dB"
+   ],
+   "loudnessDb": -36.959
+  },
+  {
+   "source": "body",
+   "onset": 573565,
+   "seconds": 13.006,
+   "articulation": "body",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-10.2 dB)"
+   ],
+   "loudnessDb": -37.758
+  },
+  {
+   "source": "body",
+   "onset": 586288,
+   "seconds": 13.295,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -26.379,
+   "score": -16.163,
+   "layer": 2,
+   "sample": "body-open-2e"
+  },
+  {
+   "source": "body",
+   "onset": 611216,
+   "seconds": 13.86,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -27.326,
+   "score": -19.5,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 623634,
+   "seconds": 14.141,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -31.424,
+   "score": -13.436,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 635882,
+   "seconds": 14.419,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -26.855,
+   "score": -16.761,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 646496,
+   "seconds": 14.66,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -34.837,
+   "score": -10.41,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 652931,
+   "seconds": 14.806,
+   "articulation": "body",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -30.492,
+   "score": -18.621,
+   "layer": 3
+  },
+  {
+   "source": "body",
+   "onset": 665576,
+   "seconds": 15.092,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -29.368,
+   "score": -21.312,
+   "layer": 2,
+   "sample": "body-open-2b"
+  },
+  {
+   "source": "body",
+   "onset": 684326,
+   "seconds": 15.518,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 468 ms into the sample (adds 2.6 dB to the ring)"
+   ],
+   "loudnessDb": -26.472
+  },
+  {
+   "source": "body",
+   "onset": 708328,
+   "seconds": 16.062,
+   "articulation": "body",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-16.8 dB)"
+   ],
+   "loudnessDb": -28.162
+  },
+  {
+   "source": "body",
+   "onset": 732594,
+   "seconds": 16.612,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.0 dB)",
+    "ring cut by the next stroke at -9.9 dB"
+   ],
+   "loudnessDb": -46.711
+  },
+  {
+   "source": "body",
+   "onset": 744481,
+   "seconds": 16.882,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-6.5 dB)",
+    "ring cut by the next stroke at -16.0 dB"
+   ],
+   "loudnessDb": -47.183
+  },
+  {
+   "source": "body",
+   "onset": 772685,
+   "seconds": 17.521,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-3.9 dB)"
+   ],
+   "loudnessDb": -54.786
+  },
+  {
+   "source": "body",
+   "onset": 835202,
+   "seconds": 18.939,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -34.205,
+   "score": -22.28,
+   "layer": 1,
+   "sample": "body-open-1d"
+  },
+  {
+   "source": "body",
+   "onset": 846586,
+   "seconds": 19.197,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -33.548,
+   "score": -11.864,
+   "layer": 1
+  },
+  {
+   "source": "body",
+   "onset": 858812,
+   "seconds": 19.474,
+   "articulation": "body-open",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -28.194,
+   "score": -13.715,
+   "layer": 2
+  },
+  {
+   "source": "body",
+   "onset": 870338,
+   "seconds": 19.736,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -31.513
+  },
+  {
+   "source": "body",
+   "onset": 881690,
+   "seconds": 19.993,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.8 dB)",
+    "ring cut by the next stroke at -17.6 dB"
+   ],
+   "loudnessDb": -35.897
+  },
+  {
+   "source": "body",
+   "onset": 893663,
+   "seconds": 20.264,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.7 dB)",
+    "ring cut by the next stroke at -17.3 dB"
+   ],
+   "loudnessDb": -39.187
+  },
+  {
+   "source": "body",
+   "onset": 904960,
+   "seconds": 20.521,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -33.768,
+   "score": -16.179,
+   "layer": 1,
+   "sample": "body-open-1e"
+  },
+  {
+   "source": "body",
+   "onset": 931869,
+   "seconds": 21.131,
+   "articulation": "body-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.616,
+   "score": -30.965,
+   "layer": 2,
+   "sample": "body-ring-2a"
+  },
+  {
+   "source": "body",
+   "onset": 943942,
+   "seconds": 21.405,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-12.6 dB)"
+   ],
+   "loudnessDb": -41.62
+  },
+  {
+   "source": "body",
+   "onset": 955544,
+   "seconds": 21.668,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.175,
+   "score": -14.258,
+   "layer": 1,
+   "sample": "body-open-1b"
+  },
+  {
+   "source": "body",
+   "onset": 967137,
+   "seconds": 21.931,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.805,
+   "score": -12.061,
+   "layer": 1,
+   "sample": "body-open-1c"
+  },
+  {
+   "source": "body",
+   "onset": 978342,
+   "seconds": 22.185,
+   "articulation": "body-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.451,
+   "score": -15.278,
+   "layer": 1,
+   "sample": "body-ring-1a"
+  },
+  {
+   "source": "body",
+   "onset": 989425,
+   "seconds": 22.436,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-17.6 dB)"
+   ],
+   "loudnessDb": -41.94
+  },
+  {
+   "source": "body",
+   "onset": 1001997,
+   "seconds": 22.721,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.465,
+   "score": -12.238,
+   "layer": 1,
+   "sample": "body-open-1a"
+  },
+  {
+   "source": "body",
+   "onset": 1018224,
+   "seconds": 23.089,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 103.0 Hz)",
+    "masked by the previous ring (-11.5 dB)",
+    "ring cut by the next stroke at -16.6 dB"
+   ],
+   "loudnessDb": -52.496
+  },
+  {
+   "source": "body",
+   "onset": 1026697,
+   "seconds": 23.281,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -31.12
+  },
+  {
+   "source": "body",
+   "onset": 1045794,
+   "seconds": 23.714,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -45.87
+  },
+  {
+   "source": "body",
+   "onset": 1053003,
+   "seconds": 23.878,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.2 dB)",
+    "ring cut by the next stroke at -19.2 dB"
+   ],
+   "loudnessDb": -46.209
+  },
+  {
+   "source": "body",
+   "onset": 1062429,
+   "seconds": 24.091,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -32.308
+  },
+  {
+   "source": "body",
+   "onset": 1068154,
+   "seconds": 24.221,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.9 dB)",
+    "ring cut by the next stroke at -17.7 dB"
+   ],
+   "loudnessDb": -32.833
+  },
+  {
+   "source": "body",
+   "onset": 1080945,
+   "seconds": 24.511,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.5 dB)"
+   ],
+   "loudnessDb": -35.896
+  },
+  {
+   "source": "body",
+   "onset": 1097774,
+   "seconds": 24.893,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -19.0 dB"
+   ],
+   "loudnessDb": -19.068
+  },
+  {
+   "source": "body",
+   "onset": 1110890,
+   "seconds": 25.19,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-15.4 dB)",
+    "ring cut by the next stroke at -13.9 dB"
+   ],
+   "loudnessDb": -18.195
+  },
+  {
+   "source": "body",
+   "onset": 1121991,
+   "seconds": 25.442,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.9 dB)"
+   ],
+   "loudnessDb": -15.44
+  },
+  {
+   "source": "body",
+   "onset": 1149034,
+   "seconds": 26.055,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-15.2 dB)"
+   ],
+   "loudnessDb": -24.586
+  },
+  {
+   "source": "body",
+   "onset": 1166074,
+   "seconds": 26.442,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-2.0 dB)",
+    "ring cut by the next stroke at -12.8 dB"
+   ],
+   "loudnessDb": -43.491
+  },
+  {
+   "source": "body",
+   "onset": 1177896,
+   "seconds": 26.71,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-16.9 dB)",
+    "ring cut by the next stroke at -15.5 dB"
+   ],
+   "loudnessDb": -36.103
+  },
+  {
+   "source": "body",
+   "onset": 1184566,
+   "seconds": 26.861,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-15.6 dB)"
+   ],
+   "loudnessDb": -28.46
+  },
+  {
+   "source": "body",
+   "onset": 1196333,
+   "seconds": 27.128,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -24.93
+  },
+  {
+   "source": "body",
+   "onset": 1207971,
+   "seconds": 27.392,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-12.2 dB)",
+    "ring cut by the next stroke at -17.0 dB"
+   ],
+   "loudnessDb": -26.515
+  },
+  {
+   "source": "body",
+   "onset": 1219675,
+   "seconds": 27.657,
+   "articulation": null,
+   "status": "unassigned",
+   "reasons": [
+    "between the measured families of this recording"
+   ],
+   "loudnessDb": -30.292
+  },
+  {
+   "source": "body",
+   "onset": 1233173,
+   "seconds": 27.963,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-16.0 dB)",
+    "ring cut by the next stroke at -16.8 dB"
+   ],
+   "loudnessDb": -36.041
+  },
+  {
+   "source": "body",
+   "onset": 1246058,
+   "seconds": 28.255,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.0 dB)",
+    "ring cut by the next stroke at -16.5 dB"
+   ],
+   "loudnessDb": -42.634
+  },
+  {
+   "source": "body",
+   "onset": 1257366,
+   "seconds": 28.512,
+   "articulation": "body-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -29.715,
+   "score": -16.094,
+   "layer": 1,
+   "sample": "body-ring-1b"
+  },
+  {
+   "source": "body",
+   "onset": 1269421,
+   "seconds": 28.785,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -11.7 dB"
+   ],
+   "loudnessDb": -22.952
+  },
+  {
+   "source": "body",
+   "onset": 1279168,
+   "seconds": 29.006,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-2.2 dB)",
+    "ring cut by the next stroke at -16.1 dB"
+   ],
+   "loudnessDb": -33.057
+  },
+  {
+   "source": "body",
+   "onset": 1291836,
+   "seconds": 29.293,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-5.3 dB)",
+    "ring cut by the next stroke at -12.8 dB"
+   ],
+   "loudnessDb": -40.221
+  },
+  {
+   "source": "body",
+   "onset": 1303150,
+   "seconds": 29.55,
+   "articulation": "body-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -26.476,
+   "score": -18.752,
+   "layer": 2,
+   "sample": "body-ring-2b"
+  },
+  {
+   "source": "body",
+   "onset": 1329877,
+   "seconds": 30.156,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "ring cut by the next stroke at -16.1 dB"
+   ],
+   "loudnessDb": -17.314
+  },
+  {
+   "source": "body",
+   "onset": 1342215,
+   "seconds": 30.436,
+   "articulation": "body-ring",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-4.2 dB)",
+    "ring cut by the next stroke at -18.3 dB"
+   ],
+   "loudnessDb": -27.774
+  },
+  {
+   "source": "body",
+   "onset": 1360681,
+   "seconds": 30.854,
+   "articulation": "body-ring",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -25.988,
+   "score": -16.295,
+   "layer": 2,
+   "sample": "body-ring-2c"
+  },
+  {
+   "source": "body",
+   "onset": 1391522,
+   "seconds": 31.554,
+   "articulation": "body-open",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.593,
+   "score": -29.971,
+   "layer": 2,
+   "sample": "body-open-2c"
+  },
+  {
+   "source": "body",
+   "onset": 1459417,
+   "seconds": 33.093,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-12.6 dB)",
+    "no ring (met the floor after 120 ms)"
+   ],
+   "loudnessDb": -55.697
+  },
+  {
+   "source": "body",
+   "onset": 1470050,
+   "seconds": 33.334,
+   "articulation": "body-open",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-12.8 dB)",
+    "no ring (met the floor after 70 ms)"
+   ],
+   "loudnessDb": -52.808
+  },
+  {
+   "source": "rolls",
+   "onset": 17125,
+   "seconds": 0.388,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 95.5 Hz)",
+    "masked by the previous ring (-11.1 dB)"
+   ],
+   "loudnessDb": -47.961
+  },
+  {
+   "source": "rolls",
+   "onset": 47325,
+   "seconds": 1.073,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -45.722,
+   "score": -15.892,
+   "layer": 1
+  },
+  {
+   "source": "rolls",
+   "onset": 70504,
+   "seconds": 1.599,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -44.153,
+   "score": -27.77,
+   "layer": 1
+  },
+  {
+   "source": "rolls",
+   "onset": 83762,
+   "seconds": 1.899,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "next stroke after 49 ms"
+   ],
+   "loudnessDb": -52.491
+  },
+  {
+   "source": "rolls",
+   "onset": 85911,
+   "seconds": 1.948,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "next stroke after 52 ms"
+   ],
+   "loudnessDb": -35.616
+  },
+  {
+   "source": "rolls",
+   "onset": 88214,
+   "seconds": 2,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 107.2 Hz)",
+    "masked by the previous ring (-8.6 dB)"
+   ],
+   "loudnessDb": -41.37
+  },
+  {
+   "source": "rolls",
+   "onset": 96507,
+   "seconds": 2.188,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-7.1 dB)"
+   ],
+   "loudnessDb": -40.711
+  },
+  {
+   "source": "rolls",
+   "onset": 100300,
+   "seconds": 2.274,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "second stroke 117 ms into the sample (adds 2.5 dB to the ring)"
+   ],
+   "loudnessDb": -31.085
+  },
+  {
+   "source": "rolls",
+   "onset": 111128,
+   "seconds": 2.52,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -34.718,
+   "score": -3.173,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 117308,
+   "seconds": 2.66,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 95.6 Hz)",
+    "masked by the previous ring (-4.2 dB)"
+   ],
+   "loudnessDb": -48.505
+  },
+  {
+   "source": "rolls",
+   "onset": 121293,
+   "seconds": 2.75,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 98.9 Hz)",
+    "masked by the previous ring (-6.9 dB)"
+   ],
+   "loudnessDb": -59.879
+  },
+  {
+   "source": "rolls",
+   "onset": 207010,
+   "seconds": 4.694,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 96.4 Hz)",
+    "masked by the previous ring (-4.3 dB)"
+   ],
+   "loudnessDb": -55.868
+  },
+  {
+   "source": "rolls",
+   "onset": 214142,
+   "seconds": 4.856,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 103.7 Hz)"
+   ],
+   "loudnessDb": -43.163
+  },
+  {
+   "source": "rolls",
+   "onset": 228953,
+   "seconds": 5.192,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.8 dB)",
+    "next stroke after 59 ms"
+   ],
+   "loudnessDb": -58.064
+  },
+  {
+   "source": "rolls",
+   "onset": 231549,
+   "seconds": 5.251,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "faint (peak -40.3 dBFS)",
+    "masked by the previous ring (-6.3 dB)"
+   ],
+   "loudnessDb": -62.246
+  },
+  {
+   "source": "rolls",
+   "onset": 261445,
+   "seconds": 5.928,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -32.957,
+   "score": -32.356,
+   "layer": 2,
+   "sample": "roll-2c"
+  },
+  {
+   "source": "rolls",
+   "onset": 275131,
+   "seconds": 6.239,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -42.826,
+   "score": -28.086,
+   "layer": 1,
+   "sample": "roll-1a"
+  },
+  {
+   "source": "rolls",
+   "onset": 287897,
+   "seconds": 6.528,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.022,
+   "score": -31.329,
+   "layer": 1,
+   "sample": "roll-1e"
+  },
+  {
+   "source": "rolls",
+   "onset": 301492,
+   "seconds": 6.837,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -38.718,
+   "score": -30.198,
+   "layer": 1,
+   "sample": "roll-1d"
+  },
+  {
+   "source": "rolls",
+   "onset": 315759,
+   "seconds": 7.16,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -50.92,
+   "score": -13.935,
+   "layer": 1
+  },
+  {
+   "source": "rolls",
+   "onset": 326412,
+   "seconds": 7.402,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.133,
+   "score": -32.618,
+   "layer": 1,
+   "sample": "roll-1c"
+  },
+  {
+   "source": "rolls",
+   "onset": 339022,
+   "seconds": 7.688,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -39.855,
+   "score": -29.752,
+   "layer": 1,
+   "sample": "roll-1b"
+  },
+  {
+   "source": "rolls",
+   "onset": 350176,
+   "seconds": 7.94,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -38.958,
+   "score": -22.226,
+   "layer": 1
+  },
+  {
+   "source": "rolls",
+   "onset": 359924,
+   "seconds": 8.162,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -38.228,
+   "score": -17.635,
+   "layer": 1
+  },
+  {
+   "source": "rolls",
+   "onset": 369834,
+   "seconds": 8.386,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -31.698,
+   "score": -20.404,
+   "layer": 2,
+   "sample": "roll-2d"
+  },
+  {
+   "source": "rolls",
+   "onset": 378554,
+   "seconds": 8.584,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -32.365,
+   "score": -15.569,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 388142,
+   "seconds": 8.801,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -34.393,
+   "score": -18.125,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 396017,
+   "seconds": 8.98,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.583,
+   "score": -26.002,
+   "layer": 3,
+   "sample": "roll-3b"
+  },
+  {
+   "source": "rolls",
+   "onset": 404645,
+   "seconds": 9.176,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -27.016,
+   "score": -21.087,
+   "layer": 3,
+   "sample": "roll-3e"
+  },
+  {
+   "source": "rolls",
+   "onset": 412358,
+   "seconds": 9.351,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -27.15,
+   "score": -19.287,
+   "layer": 3,
+   "sample": "roll-3d"
+  },
+  {
+   "source": "rolls",
+   "onset": 421050,
+   "seconds": 9.548,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -32.432,
+   "score": -16.762,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 427892,
+   "seconds": 9.703,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -31.433,
+   "score": -22.558,
+   "layer": 2,
+   "sample": "roll-2e"
+  },
+  {
+   "source": "rolls",
+   "onset": 434858,
+   "seconds": 9.861,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -34.013,
+   "score": -23.404,
+   "layer": 2,
+   "sample": "roll-2a"
+  },
+  {
+   "source": "rolls",
+   "onset": 443028,
+   "seconds": 10.046,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -26.4,
+   "score": -17.389,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 450151,
+   "seconds": 10.208,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.2 dB)"
+   ],
+   "loudnessDb": -36.363
+  },
+  {
+   "source": "rolls",
+   "onset": 457639,
+   "seconds": 10.377,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -28.586,
+   "score": -23.773,
+   "layer": 3,
+   "sample": "roll-3a"
+  },
+  {
+   "source": "rolls",
+   "onset": 465110,
+   "seconds": 10.547,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -34.562,
+   "score": -8.515,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 470986,
+   "seconds": 10.68,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -32.115,
+   "score": -14.985,
+   "layer": 2
+  },
+  {
+   "source": "rolls",
+   "onset": 478726,
+   "seconds": 10.855,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -33.367,
+   "score": -19.523,
+   "layer": 2,
+   "sample": "roll-2b"
+  },
+  {
+   "source": "rolls",
+   "onset": 485074,
+   "seconds": 10.999,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -27.931,
+   "score": -16.976,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 491511,
+   "seconds": 11.145,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -29.659,
+   "score": -8.726,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 497985,
+   "seconds": 11.292,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -26.243,
+   "score": -12.851,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 503857,
+   "seconds": 11.425,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.1 dB)"
+   ],
+   "loudnessDb": -36.702
+  },
+  {
+   "source": "rolls",
+   "onset": 510342,
+   "seconds": 11.572,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -27.906,
+   "score": -18.279,
+   "layer": 3,
+   "sample": "roll-3c"
+  },
+  {
+   "source": "rolls",
+   "onset": 516049,
+   "seconds": 11.702,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -28.442,
+   "score": -16.433,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 522553,
+   "seconds": 11.849,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -24.144,
+   "score": 2.069,
+   "layer": 4,
+   "sample": "roll-4a"
+  },
+  {
+   "source": "rolls",
+   "onset": 526289,
+   "seconds": 11.934,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-5.9 dB)"
+   ],
+   "loudnessDb": -29.745
+  },
+  {
+   "source": "rolls",
+   "onset": 533333,
+   "seconds": 12.094,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -28.129,
+   "score": -12.548,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 539034,
+   "seconds": 12.223,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -26.4,
+   "score": -12.914,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 545086,
+   "seconds": 12.36,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -25.185,
+   "score": -8.151,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 549845,
+   "seconds": 12.468,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -28.429,
+   "score": -12.261,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 556116,
+   "seconds": 12.61,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -26.622,
+   "score": -9.635,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 560145,
+   "seconds": 12.702,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -27.623,
+   "score": -6.707,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 566315,
+   "seconds": 12.842,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -25.207,
+   "score": -2.527,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 570287,
+   "seconds": 12.932,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-10.2 dB)"
+   ],
+   "loudnessDb": -27.244
+  },
+  {
+   "source": "rolls",
+   "onset": 576041,
+   "seconds": 13.062,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -28.698,
+   "score": -4.694,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 581377,
+   "seconds": 13.183,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [
+    "1 secondary event(s) in the tail"
+   ],
+   "loudnessDb": -24.574,
+   "score": -12.875,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 590741,
+   "seconds": 13.395,
+   "articulation": "roll",
+   "status": "reserve",
+   "reasons": [],
+   "loudnessDb": -25.612,
+   "score": -9.696,
+   "layer": 3
+  },
+  {
+   "source": "rolls",
+   "onset": 595832,
+   "seconds": 13.511,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -23.039,
+   "score": -2.371,
+   "layer": 4,
+   "sample": "roll-4b"
+  },
+  {
+   "source": "rolls",
+   "onset": 600031,
+   "seconds": 13.606,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.159,
+   "score": 0.905,
+   "layer": 4,
+   "sample": "roll-4d"
+  },
+  {
+   "source": "rolls",
+   "onset": 606220,
+   "seconds": 13.746,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.7 dB)",
+    "decay cut by the next stroke at -6.1 dB"
+   ],
+   "loudnessDb": -18.835
+  },
+  {
+   "source": "rolls",
+   "onset": 609985,
+   "seconds": 13.832,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-1.2 dB)"
+   ],
+   "loudnessDb": -24.691
+  },
+  {
+   "source": "rolls",
+   "onset": 615981,
+   "seconds": 13.968,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -20.458,
+   "score": -0.343,
+   "layer": 4,
+   "sample": "roll-4c"
+  },
+  {
+   "source": "rolls",
+   "onset": 619876,
+   "seconds": 14.056,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-4.7 dB)"
+   ],
+   "loudnessDb": -23.945
+  },
+  {
+   "source": "rolls",
+   "onset": 625529,
+   "seconds": 14.184,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "decay cut by the next stroke at -8.9 dB"
+   ],
+   "loudnessDb": -22.24
+  },
+  {
+   "source": "rolls",
+   "onset": 629949,
+   "seconds": 14.285,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-6.5 dB)"
+   ],
+   "loudnessDb": -23.108
+  },
+  {
+   "source": "rolls",
+   "onset": 634653,
+   "seconds": 14.391,
+   "articulation": "roll",
+   "status": "selected",
+   "reasons": [],
+   "loudnessDb": -19.937,
+   "score": 4.914,
+   "layer": 4,
+   "sample": "roll-4e"
+  },
+  {
+   "source": "rolls",
+   "onset": 639726,
+   "seconds": 14.506,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-4.6 dB)"
+   ],
+   "loudnessDb": -21.118
+  },
+  {
+   "source": "rolls",
+   "onset": 643757,
+   "seconds": 14.598,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.8 dB)",
+    "decay cut by the next stroke at -11.4 dB"
+   ],
+   "loudnessDb": -19.725
+  },
+  {
+   "source": "rolls",
+   "onset": 648273,
+   "seconds": 14.7,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-6.7 dB)"
+   ],
+   "loudnessDb": -22.204
+  },
+  {
+   "source": "rolls",
+   "onset": 653414,
+   "seconds": 14.817,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "decay cut by the next stroke at -4.8 dB"
+   ],
+   "loudnessDb": -18.739
+  },
+  {
+   "source": "rolls",
+   "onset": 656958,
+   "seconds": 14.897,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-1.1 dB)"
+   ],
+   "loudnessDb": -23.486
+  },
+  {
+   "source": "rolls",
+   "onset": 662656,
+   "seconds": 15.026,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "decay cut by the next stroke at -2.6 dB"
+   ],
+   "loudnessDb": -18.572
+  },
+  {
+   "source": "rolls",
+   "onset": 666781,
+   "seconds": 15.12,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-0.8 dB)"
+   ],
+   "loudnessDb": -20.905
+  },
+  {
+   "source": "rolls",
+   "onset": 671380,
+   "seconds": 15.224,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.9 dB)"
+   ],
+   "loudnessDb": -18.536
+  },
+  {
+   "source": "rolls",
+   "onset": 676317,
+   "seconds": 15.336,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-5.8 dB)",
+    "decay cut by the next stroke at -11.5 dB"
+   ],
+   "loudnessDb": -19.034
+  },
+  {
+   "source": "rolls",
+   "onset": 680582,
+   "seconds": 15.433,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-6.2 dB)",
+    "decay cut by the next stroke at -10.8 dB"
+   ],
+   "loudnessDb": -19.447
+  },
+  {
+   "source": "rolls",
+   "onset": 685522,
+   "seconds": 15.545,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-9.7 dB)"
+   ],
+   "loudnessDb": -16.238
+  },
+  {
+   "source": "rolls",
+   "onset": 689666,
+   "seconds": 15.639,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-4.9 dB)",
+    "decay cut by the next stroke at -10.0 dB"
+   ],
+   "loudnessDb": -17.936
+  },
+  {
+   "source": "rolls",
+   "onset": 694266,
+   "seconds": 15.743,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.4 dB)",
+    "decay cut by the next stroke at -11.1 dB"
+   ],
+   "loudnessDb": -16.718
+  },
+  {
+   "source": "rolls",
+   "onset": 707378,
+   "seconds": 16.04,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-6.9 dB)"
+   ],
+   "loudnessDb": -16.024
+  },
+  {
+   "source": "rolls",
+   "onset": 719711,
+   "seconds": 16.32,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-5.6 dB)",
+    "decay cut by the next stroke at -9.9 dB"
+   ],
+   "loudnessDb": -16.349
+  },
+  {
+   "source": "rolls",
+   "onset": 731032,
+   "seconds": 16.577,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.3 dB)"
+   ],
+   "loudnessDb": -14.86
+  },
+  {
+   "source": "rolls",
+   "onset": 734709,
+   "seconds": 16.66,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-11.8 dB)"
+   ],
+   "loudnessDb": -13.727
+  },
+  {
+   "source": "rolls",
+   "onset": 772501,
+   "seconds": 17.517,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.1 dB)"
+   ],
+   "loudnessDb": -14.449
+  },
+  {
+   "source": "rolls",
+   "onset": 780439,
+   "seconds": 17.697,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.0 dB)"
+   ],
+   "loudnessDb": -12.562
+  },
+  {
+   "source": "rolls",
+   "onset": 788508,
+   "seconds": 17.88,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-7.9 dB)"
+   ],
+   "loudnessDb": -14.677
+  },
+  {
+   "source": "rolls",
+   "onset": 805063,
+   "seconds": 18.255,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-5.6 dB)"
+   ],
+   "loudnessDb": -18.136
+  },
+  {
+   "source": "rolls",
+   "onset": 825966,
+   "seconds": 18.729,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "masked by the previous ring (-8.0 dB)"
+   ],
+   "loudnessDb": -39.573
+  },
+  {
+   "source": "rolls",
+   "onset": 851562,
+   "seconds": 19.31,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 153.0 Hz)",
+    "masked by the previous ring (-11.7 dB)"
+   ],
+   "loudnessDb": -44.972
+  },
+  {
+   "source": "rolls",
+   "onset": 859098,
+   "seconds": 19.481,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 95.9 Hz)",
+    "masked by the previous ring (-6.5 dB)"
+   ],
+   "loudnessDb": -47.884
+  },
+  {
+   "source": "rolls",
+   "onset": 905939,
+   "seconds": 20.543,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "next stroke after 59 ms"
+   ],
+   "loudnessDb": -48.97
+  },
+  {
+   "source": "rolls",
+   "onset": 908528,
+   "seconds": 20.602,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 159.5 Hz)",
+    "masked by the previous ring (-6.3 dB)",
+    "decay cut by the next stroke at -5.8 dB",
+    "next stroke after 33 ms"
+   ],
+   "loudnessDb": -49.05
+  },
+  {
+   "source": "rolls",
+   "onset": 909992,
+   "seconds": 20.635,
+   "articulation": "roll",
+   "status": "excluded",
+   "reasons": [
+    "not the drum (strongest low peak 94.9 Hz)",
+    "masked by the previous ring (-6.0 dB)"
+   ],
+   "loudnessDb": -44.418
+  }
+ ]
+}

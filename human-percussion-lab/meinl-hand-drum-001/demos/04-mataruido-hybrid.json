@@ -1,0 +1,129 @@
+{
+ "schema": "daemonv12.meinl-hand-drum-001.ensemble/1",
+ "title": "MEINL HAND DRUM 001 - MATARUIDO hybrid groove",
+ "description": "122 BPM, A minor, 16 bars. The hand drum carries the groove: tuned to A2 (-2 semitones) through compression and saturation, with a second part tuned to C3 (+1) whose slaps and rolls go through a dotted-eighth delay. V12 SIGNATURE electronics enter under it: SUB HAMMER kick, GHOST TICK hats, NEON CLAP and the ABYSS sub on the off-beats. Bars 13-14 break down to the drum and a held sub while the recorded roll swell lands on bar 15; the last bar ends with a palm kill.",
+ "bpm": 122,
+ "key": "A minor",
+ "seed": 99,
+ "master": { "gainDb": 0.5, "effects": [ { "type": "highpass", "frequencyHz": 25 }, { "type": "compressor", "thresholdDb": -14, "ratio": 2.2, "attackMs": 5, "releaseMs": 120, "makeupGainDb": 1 } ] },
+ "assets": [ { "from": "packs/v12-signature-v1/assets/v12-signature", "to": "assets/v12-signature" } ],
+ "drums": [
+  {
+   "id": "hand-main",
+   "description": "Hand drum tuned to A2, the groove.",
+   "tune": -2, "pan": -0.05, "level": -6, "damping": "tight",
+   "humanize": { "timingMs": 4, "velocity": 0.035 },
+   "effects": [ { "type": "highpass", "frequencyHz": 70 }, { "type": "compressor", "thresholdDb": -22, "ratio": 3, "attackMs": 4, "releaseMs": 90, "makeupGainDb": 5 }, { "type": "saturation", "driveDb": 6, "mix": 0.25 } ],
+   "notes": [
+    [0, 0, "center", 0.8], [1.5, 0, "mute", 0.4], [2, 0, "slap", 0.75], [3, 0, "edge", 0.6], [3.5, 0, "edge-ring", 0.65],
+    [12, 0, "center", 0.85], [12.5, 0, "mute", 0.45], [13, 0, "slap", 0.85], [13.5, 0, "mute-press", 0.6], [14, 0, "center", 0.7], [14.5, 0, "slap", 0.8],
+    [28, 0, "center", 0.9], [28.75, 0, "mute", 0.4], [29, 0, "slap", 0.9], [29.5, 0, "slap", 0.7], [29.75, 0, "slap", 0.75], [30, 0, "edge-ring", 0.8],
+    [44, 0, "center", 0.9], [44.5, 0, "slap", 0.8], [45, 0, "slap", 0.85], [45.5, 0, "mute-press", 0.7],
+    [48, 0, "center", 0.9, { "ring": true }], [50, 0, "slap", 0.8], [51.5, 0, "body", 0.6], [52, 0, "center", 0.75], [53.5, 0, "body-open", 0.6],
+    [54, 0, "slap", 0.7], [54.75, 0, "mute", 0.5], [55, 0, "mute-press", 0.6], [55.5, 0, "mute-press", 0.7],
+    [60, 0, "center", 1.0], [60.5, 0, "slap", 0.9], [61, 0, "slap", 0.95], [61.5, 0, "edge-ring", 1.0], [62, 0, "damp", 0, { "release": 0.04 }]
+   ],
+   "parts": [
+    { "at": 4, "repeat": 2, "every": 4, "notes": [
+      [0, 0, "center", 0.85], [0.5, 0, "mute", 0.45], [0.75, 0, "mute", 0.35], [1, 0, "slap", 0.8], [1.5, 0, "mute", 0.4], [1.75, 0, "edge", 0.6],
+      [2, 0, "mute", 0.5], [2.5, 0, "mute-press", 0.6], [2.75, 0, "mute", 0.35], [3, 0, "slap", 0.85], [3.25, 0, "mute", 0.3], [3.5, 0, "edge", 0.65], [3.75, 0, "edge-ring", 0.7]
+    ] },
+    { "at": 16, "repeat": 3, "every": 4, "notes": [
+      [0, 0, "center", 0.85], [0.5, 0, "mute", 0.45], [0.75, 0, "mute", 0.35], [1, 0, "slap", 0.8], [1.5, 0, "mute", 0.4], [1.75, 0, "edge", 0.6],
+      [2, 0, "mute", 0.5], [2.5, 0, "mute-press", 0.6], [2.75, 0, "mute", 0.35], [3, 0, "slap", 0.85], [3.25, 0, "mute", 0.3], [3.5, 0, "edge", 0.65], [3.75, 0, "edge-ring", 0.7]
+    ] },
+    { "at": 32, "repeat": 3, "every": 4, "notes": [
+      [0, 0, "center", 0.88], [0.5, 0, "mute", 0.45], [0.75, 0, "mute", 0.38], [1, 0, "slap", 0.85], [1.5, 0, "mute", 0.42], [1.75, 0, "edge", 0.62],
+      [2, 0, "mute", 0.52], [2.5, 0, "mute-press", 0.65], [2.75, 0, "mute", 0.38], [3, 0, "slap", 0.9], [3.25, 0, "mute", 0.32], [3.5, 0, "edge", 0.68], [3.75, 0, "edge-ring", 0.75]
+    ] },
+    { "at": 56, "notes": [
+      [0, 0, "center", 0.9], [0.5, 0, "mute", 0.45], [0.75, 0, "mute", 0.38], [1, 0, "slap", 0.85], [1.5, 0, "mute", 0.42], [1.75, 0, "edge", 0.62],
+      [2, 0, "mute", 0.52], [2.5, 0, "mute-press", 0.65], [2.75, 0, "mute", 0.38], [3, 0, "slap", 0.9], [3.25, 0, "mute", 0.32], [3.5, 0, "edge", 0.68], [3.75, 0, "edge-ring", 0.75]
+    ] }
+   ]
+  },
+  {
+   "id": "hand-fx",
+   "description": "Hand drum tuned to C3: slaps and rolls through saturation and a dotted-eighth delay.",
+   "tune": 1, "pan": 0.35, "level": -9,
+   "humanize": { "timingMs": 5, "velocity": 0.04 },
+   "effects": [ { "type": "highpass", "frequencyHz": 150 }, { "type": "saturation", "driveDb": 10, "mix": 0.4 }, { "type": "delay", "timeMs": 368.852, "wet": 0.35 } ],
+   "notes": [
+    [9.75, 0, "slap", 0.7], [11.25, 0, "slap", 0.75],
+    [14, 2, "roll", 0.3, { "to": 0.85, "rate": 0.25, "rateTo": 0.0625 }], [16, 0, "slap", 0.9],
+    [17.75, 0, "slap", 0.75], [19.25, 0, "slap", 0.7], [21.75, 0, "slap", 0.8, { "flam": 20 }], [23.5, 0, "edge-ring", 0.7], [25.75, 0, "slap", 0.8], [27.25, 0, "slap", 0.75],
+    [30, 2, "roll", 0.4, { "to": 0.95, "rate": 0.125, "rateTo": 0.0625 }], [32, 0, "slap", 1.0, { "flam": 15 }],
+    [33.75, 0, "slap", 0.85], [34.5, 0, "edge-ring", 0.7], [35.25, 0, "slap", 0.8], [37.75, 0, "slap", 0.85, { "flam": 18 }], [39.5, 0, "mute-press", 0.7], [41.75, 0, "slap", 0.9], [43.25, 0, "slap", 0.8],
+    [44, 4, "roll", 0.2, { "to": 1.0, "rate": 0.125, "rateTo": 0.0625 }], [48, 0, "edge-ring", 1.0],
+    [56, 0, "swell", 1.0],
+    [57.75, 0, "slap", 0.85], [59.25, 0, "slap", 0.9], [61, 0, "slap", 1.0, { "flam": 15 }], [62, 0, "damp", 0, { "release": 0.04 }]
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "id": "kick", "description": "SUB HAMMER (V12 SIGNATURE), four on the floor from bar 5.",
+   "instrument": { "type": "drumkit", "kit": "assets/v12-signature/kit.json" },
+   "mix": { "gainDb": -7 },
+   "clips": [ {"bar": 5, "pattern": "four"}, {"bar": 6, "pattern": "four"}, {"bar": 7, "pattern": "four"}, {"bar": 8, "pattern": "three"},
+              {"bar": 9, "pattern": "four"}, {"bar": 10, "pattern": "four"}, {"bar": 11, "pattern": "four"}, {"bar": 12, "pattern": "three"},
+              {"bar": 13, "pattern": "one"}, {"bar": 15, "pattern": "four"}, {"bar": 16, "pattern": "one"} ],
+   "patterns": [
+    { "id": "four", "bars": 1, "notes": [
+      {"start": "1:1", "pitch": "sub-hammer", "velocity": 0.92, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}},
+      {"start": "1:2", "pitch": "sub-hammer", "velocity": 0.88, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}},
+      {"start": "1:3", "pitch": "sub-hammer", "velocity": 0.92, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}},
+      {"start": "1:4", "pitch": "sub-hammer", "velocity": 0.88, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}} ] },
+    { "id": "three", "bars": 1, "notes": [
+      {"start": "1:1", "pitch": "sub-hammer", "velocity": 0.92, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}},
+      {"start": "1:2", "pitch": "sub-hammer", "velocity": 0.88, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}},
+      {"start": "1:3", "pitch": "sub-hammer", "velocity": 0.92, "chokeGroup": "kick", "envelope": {"attackSeconds": 0.001, "releaseSeconds": 0.03}} ] },
+    { "id": "one", "bars": 1, "notes": [ {"start": "1:1", "pitch": "sub-hammer", "velocity": 0.95, "chokeGroup": "kick"} ] }
+   ]
+  },
+  {
+   "id": "hats", "description": "GHOST TICK sixteenths, off-beats accented.",
+   "instrument": { "type": "drumkit", "kit": "assets/v12-signature/kit.json" },
+   "mix": { "gainDb": -8, "pan": 0.2 },
+   "clips": [ {"bar": 5, "pattern": "hats"}, {"bar": 6, "pattern": "hats"}, {"bar": 7, "pattern": "hats"}, {"bar": 8, "pattern": "hats"},
+              {"bar": 9, "pattern": "hats"}, {"bar": 10, "pattern": "hats"}, {"bar": 11, "pattern": "hats"}, {"bar": 12, "pattern": "hats"},
+              {"bar": 15, "pattern": "hats"}, {"bar": 16, "pattern": "hats"} ],
+   "patterns": [
+    { "id": "hats", "bars": 1, "notes": [
+      {"start": "1:1", "pitch": "ghost-tick", "velocity": 0.35}, {"start": "1:1+1/16", "pitch": "ghost-tick", "velocity": 0.22},
+      {"start": "1:1+1/8", "pitch": "ghost-tick", "velocity": 0.6}, {"start": "1:1+3/16", "pitch": "ghost-tick", "velocity": 0.25},
+      {"start": "1:2", "pitch": "ghost-tick", "velocity": 0.35}, {"start": "1:2+1/16", "pitch": "ghost-tick", "velocity": 0.22},
+      {"start": "1:2+1/8", "pitch": "ghost-tick", "velocity": 0.62}, {"start": "1:2+3/16", "pitch": "ghost-tick", "velocity": 0.28},
+      {"start": "1:3", "pitch": "ghost-tick", "velocity": 0.35}, {"start": "1:3+1/16", "pitch": "ghost-tick", "velocity": 0.22},
+      {"start": "1:3+1/8", "pitch": "ghost-tick", "velocity": 0.6}, {"start": "1:3+3/16", "pitch": "ghost-tick", "velocity": 0.25},
+      {"start": "1:4", "pitch": "ghost-tick", "velocity": 0.35}, {"start": "1:4+1/16", "pitch": "ghost-tick", "velocity": 0.24},
+      {"start": "1:4+1/8", "pitch": "ghost-tick", "velocity": 0.66}, {"start": "1:4+3/16", "pitch": "ghost-tick", "velocity": 0.3} ] }
+   ]
+  },
+  {
+   "id": "clap", "description": "NEON CLAP on two and four from bar 9.",
+   "instrument": { "type": "drumkit", "kit": "assets/v12-signature/kit.json" },
+   "mix": { "gainDb": -7, "pan": -0.1 },
+   "clips": [ {"bar": 9, "pattern": "clap"}, {"bar": 10, "pattern": "clap"}, {"bar": 11, "pattern": "clap"}, {"bar": 12, "pattern": "clap"}, {"bar": 15, "pattern": "clap"}, {"bar": 16, "pattern": "clap"} ],
+   "patterns": [ { "id": "clap", "bars": 1, "notes": [ {"start": "1:2", "pitch": "neon-clap", "velocity": 0.8}, {"start": "1:4", "pitch": "neon-clap", "velocity": 0.85} ] } ]
+  },
+  {
+   "id": "sub", "description": "ABYSS sub on the off-beats (A1, with C2 and G1), held through the break.",
+   "instrument": { "type": "sampler", "sample": "assets/v12-signature/07-abyss.wav" },
+   "mix": { "gainDb": -8 },
+   "clips": [ {"bar": 5, "pattern": "line"}, {"bar": 7, "pattern": "line"}, {"bar": 9, "pattern": "line"}, {"bar": 11, "pattern": "line"}, {"bar": 13, "pattern": "hold"}, {"bar": 15, "pattern": "line"} ],
+   "patterns": [
+    { "id": "line", "bars": 2, "notes": [
+      {"start": "1:1+1/8", "velocity": 0.85, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "1:2+1/8", "velocity": 0.8, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "1:3+1/8", "velocity": 0.85, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "1:4+1/8", "velocity": 0.8, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "2:1+1/8", "velocity": 0.85, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "2:2+1/8", "velocity": 0.8, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "2:3+1/8", "velocity": 0.85, "playbackRate": 1.189207, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}},
+      {"start": "2:4+1/8", "velocity": 0.8, "playbackRate": 0.890899, "gate": "1/16", "envelope": {"attackSeconds": 0.004, "releaseSeconds": 0.05}} ] },
+    { "id": "hold", "bars": 2, "notes": [ {"start": "1:1", "velocity": 0.8, "gate": "15/8", "envelope": {"attackSeconds": 0.02, "releaseSeconds": 0.4}} ] }
+   ]
+  }
+ ]
+}

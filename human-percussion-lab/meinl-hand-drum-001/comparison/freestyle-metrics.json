@@ -1,0 +1,1500 @@
+{
+ "schema": "daemonv12.meinl-hand-drum-001.comparison/1",
+ "source": "freestyle",
+ "method": "Both signals mono (the render is centre-panned at unity, so its channel average is the instrument), the instrument with the 6 dB it was played under the recorded level added back. Event measurements start at the transcribed onset and end at 150 ms or the next transcribed onset, as in the analysis. Attack time: first sample where the >2 kHz energy (1 ms) reaches half its maximum within -5..+25 ms of the onset. Envelopes are 10 ms RMS, floored at the chain noise floor.",
+ "transcription": {
+  "events": 136,
+  "decisions": {
+   "stroke": 71,
+   "ghost": 44,
+   "muted": 2,
+   "omitted": 19
+  },
+  "articulations": {
+   "slap": 3,
+   "edge": 25,
+   "center": 87,
+   "mute": 2
+  },
+  "strokesPlayed": 117,
+  "samplesUsed": 22,
+  "clampedLouder": 0,
+  "clampedSofter": 0,
+  "warnings": [],
+  "originalOnsets": 136
+ },
+ "leadInDb": {
+  "original": -66.088,
+  "instrument": -200
+ },
+ "programme": {
+  "original": {
+   "seconds": 38.433,
+   "integratedLufs": -19.92,
+   "loudnessRangeLu": 5.6,
+   "peakDbfs": -3.357,
+   "truePeakDbfs": -3.33
+  },
+  "instrument": {
+   "seconds": 36.026,
+   "integratedLufs": -22.76,
+   "loudnessRangeLu": 5.3,
+   "peakDbfs": -1.497,
+   "truePeakDbfs": -1.5,
+   "asPlayedLevelDb": -6,
+   "integratedLufsAsRecorded": -16.76,
+   "peakDbfsAsRecorded": 4.503
+  },
+  "unweightedRmsDbfs": {
+   "original": -19.204,
+   "instrument": -19.437
+  }
+ },
+ "filterSearch": {
+  "highpassHz": 80,
+  "lowpassHz": 0,
+  "rmsDb": 6.993,
+  "unfilteredRmsDb": 7.097,
+  "searched": {
+   "highpassHz": [
+    0,
+    40,
+    50,
+    63,
+    80,
+    100,
+    125
+   ],
+   "lowpassHz": [
+    1000,
+    1250,
+    1600,
+    2000,
+    2500,
+    3150,
+    4000,
+    5000,
+    6300,
+    8000,
+    0
+   ]
+  }
+ },
+ "sourceOctaveSpectraDb": {
+  "bandsHz": [
+   63,
+   125,
+   250,
+   500,
+   1000,
+   2000,
+   4000,
+   8000,
+   16000
+  ],
+  "center": [
+   -22.388,
+   -1.509,
+   -12.794,
+   -6.936,
+   -17.083,
+   -22.421,
+   -23.677,
+   -25.265,
+   -37.654
+  ],
+  "edge": [
+   -36.374,
+   -2.883,
+   -17.597,
+   -3.679,
+   -15.122,
+   -23.232,
+   -28.411,
+   -27.531,
+   -37.658
+  ],
+  "muted": [
+   -16.783,
+   -4.253,
+   -6.679,
+   -4.948,
+   -15.218,
+   -16.815,
+   -19.322,
+   -22.423,
+   -35.846
+  ],
+  "slap": [
+   -28.161,
+   -7.435,
+   -10.594,
+   -1.634,
+   -15.11,
+   -20.671,
+   -24.922,
+   -28.162,
+   -40.143
+  ],
+  "body": [
+   -32.807,
+   -13.634,
+   -20.188,
+   -1.255,
+   -9.538,
+   -19.718,
+   -14.544,
+   -14.203,
+   -25.874
+  ],
+  "rolls": [
+   -19.332,
+   -2.859,
+   -9.873,
+   -5.736,
+   -11.206,
+   -17.527,
+   -22.882,
+   -26.973,
+   -41.63
+  ],
+  "grooves": [
+   -18.669,
+   -3.699,
+   -7.816,
+   -5.615,
+   -10.761,
+   -16.36,
+   -20.859,
+   -23.603,
+   -35.033
+  ],
+  "freestyle": [
+   -33.103,
+   -0.481,
+   -14.163,
+   -12.674,
+   -20.632,
+   -27.466,
+   -31.255,
+   -31.749,
+   -44.871
+  ]
+ },
+ "instrument": {
+  "attackTimingMs": {
+   "n": 117,
+   "mean": 0.807,
+   "median": 1.043,
+   "medianAbs": 1.179,
+   "p90Abs": 5.819,
+   "maxAbs": 18.798
+  },
+  "onsetDetector": {
+   "detected": 128,
+   "extra": 11
+  },
+  "loudnessErrorDb": {
+   "all": {
+    "n": 117,
+    "mean": 0.373,
+    "median": 0.134,
+    "medianAbs": 0.293,
+    "p90Abs": 1.289,
+    "maxAbs": 3.364
+   },
+   "cleanStrokes": {
+    "n": 71,
+    "mean": 0.191,
+    "median": 0.058,
+    "medianAbs": 0.179,
+    "p90Abs": 0.74,
+    "maxAbs": 1.683
+   },
+   "strokesInsideRing": {
+    "n": 44,
+    "mean": 0.69,
+    "median": 0.366,
+    "medianAbs": 0.592,
+    "p90Abs": 2.53,
+    "maxAbs": 3.364
+   },
+   "mutedStrokes": {
+    "n": 2,
+    "mean": -0.128,
+    "median": -0.128,
+    "medianAbs": 0.128,
+    "p90Abs": 0.193,
+    "maxAbs": 0.21
+   },
+   "correlation": 0.99
+  },
+  "attackSpectrum": {
+   "transientCentroidOctaves": {
+    "n": 117,
+    "mean": 0.521,
+    "median": 0.596,
+    "medianAbs": 0.648,
+    "p90Abs": 1.323,
+    "maxAbs": 2.166
+   },
+   "highRatioDb": {
+    "n": 117,
+    "mean": 4.825,
+    "median": 5.741,
+    "medianAbs": 6.676,
+    "p90Abs": 11.584,
+    "maxAbs": 16.87
+   },
+   "fundamentalHz": {
+    "n": 71,
+    "mean": 0.197,
+    "median": 0.352,
+    "medianAbs": 0.357,
+    "p90Abs": 0.53,
+    "maxAbs": 7.8
+   }
+  },
+  "envelope": {
+   "frames": 3517,
+   "differenceDb": {
+    "n": 3517,
+    "mean": -1.325,
+    "median": -1.38,
+    "medianAbs": 2.535,
+    "p90Abs": 7.392,
+    "maxAbs": 28.117
+   },
+   "within3dB": 0.577,
+   "correlation": 0.89
+  },
+  "octaveSpectrumDb": [
+   {
+    "hz": 63,
+    "original": -33.103,
+    "version": -21.925,
+    "difference": 11.178
+   },
+   {
+    "hz": 125,
+    "original": -0.481,
+    "version": -2.309,
+    "difference": -1.829
+   },
+   {
+    "hz": 250,
+    "original": -14.163,
+    "version": -11.256,
+    "difference": 2.908
+   },
+   {
+    "hz": 500,
+    "original": -12.674,
+    "version": -5.525,
+    "difference": 7.149
+   },
+   {
+    "hz": 1000,
+    "original": -20.632,
+    "version": -15.179,
+    "difference": 5.453
+   },
+   {
+    "hz": 2000,
+    "original": -27.466,
+    "version": -20.152,
+    "difference": 7.314
+   },
+   {
+    "hz": 4000,
+    "original": -31.255,
+    "version": -21.64,
+    "difference": 9.615
+   },
+   {
+    "hz": 8000,
+    "original": -31.749,
+    "version": -24.076,
+    "difference": 7.673
+   },
+   {
+    "hz": 16000,
+    "original": -44.871,
+    "version": -39.309,
+    "difference": 5.562
+   }
+  ],
+  "events": [
+   {
+    "seconds": 0.785,
+    "decision": "stroke",
+    "articulation": "slap",
+    "velocity": 0.271,
+    "originalDb": -39.435,
+    "versionDb": -39.439,
+    "originalCentroidHz": 864.226,
+    "versionCentroidHz": 918.054
+   },
+   {
+    "seconds": 0.987,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.897,
+    "originalDb": -19.234,
+    "versionDb": -18.709,
+    "originalCentroidHz": 419.183,
+    "versionCentroidHz": 362.95
+   },
+   {
+    "seconds": 1.107,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.727,
+    "originalDb": -23.627,
+    "versionDb": -21.598,
+    "originalCentroidHz": 213.286,
+    "versionCentroidHz": 265.011
+   },
+   {
+    "seconds": 1.29,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.909,
+    "originalDb": -18.791,
+    "versionDb": -18.459,
+    "originalCentroidHz": 341.553,
+    "versionCentroidHz": 488.315
+   },
+   {
+    "seconds": 1.426,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.864,
+    "originalDb": -18.179,
+    "versionDb": -18.385,
+    "originalCentroidHz": 261.578,
+    "versionCentroidHz": 438.665
+   },
+   {
+    "seconds": 1.762,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.609,
+    "originalDb": -28.347,
+    "versionDb": -26.659,
+    "originalCentroidHz": 258.278,
+    "versionCentroidHz": 218.717
+   },
+   {
+    "seconds": 2.113,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.33,
+    "originalDb": -39.513,
+    "versionDb": -39.079,
+    "originalCentroidHz": 358.406,
+    "versionCentroidHz": 255.269
+   },
+   {
+    "seconds": 2.453,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.78,
+    "originalDb": -23.922,
+    "versionDb": -23.92,
+    "originalCentroidHz": 485.491,
+    "versionCentroidHz": 380.544
+   },
+   {
+    "seconds": 2.756,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.645,
+    "originalDb": -26.913,
+    "versionDb": -27.275,
+    "originalCentroidHz": 429.28,
+    "versionCentroidHz": 277.155
+   },
+   {
+    "seconds": 3.102,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.761,
+    "originalDb": -24.708,
+    "versionDb": -24.801,
+    "originalCentroidHz": 363.14,
+    "versionCentroidHz": 400.904
+   },
+   {
+    "seconds": 3.432,
+    "decision": "ghost",
+    "articulation": "slap",
+    "velocity": 0.42,
+    "originalDb": -33.46,
+    "versionDb": -33.343,
+    "originalCentroidHz": 664.455,
+    "versionCentroidHz": 978.882
+   },
+   {
+    "seconds": 3.606,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.955,
+    "originalDb": -16.919,
+    "versionDb": -16.918,
+    "originalCentroidHz": 264.039,
+    "versionCentroidHz": 577.502
+   },
+   {
+    "seconds": 3.76,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.881,
+    "originalDb": -17.474,
+    "versionDb": -15.913,
+    "originalCentroidHz": 147.484,
+    "versionCentroidHz": 306.582
+   },
+   {
+    "seconds": 3.925,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.847,
+    "originalDb": -21.251,
+    "versionDb": -21.203,
+    "originalCentroidHz": 440.289,
+    "versionCentroidHz": 469.076
+   },
+   {
+    "seconds": 4.101,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.87,
+    "originalDb": -17.931,
+    "versionDb": -17.988,
+    "originalCentroidHz": 144.339,
+    "versionCentroidHz": 478.384
+   },
+   {
+    "seconds": 4.434,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.93,
+    "originalDb": -15.538,
+    "versionDb": -15.771,
+    "originalCentroidHz": 256.51,
+    "versionCentroidHz": 475.826
+   },
+   {
+    "seconds": 4.759,
+    "decision": "muted",
+    "articulation": "mute",
+    "velocity": 0.705,
+    "originalDb": -31.249,
+    "versionDb": -31.294,
+    "originalCentroidHz": 426.227,
+    "versionCentroidHz": 385.437
+   },
+   {
+    "seconds": 5.057,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.906,
+    "originalDb": -16.498,
+    "versionDb": -16.493,
+    "originalCentroidHz": 221.77,
+    "versionCentroidHz": 480.007
+   },
+   {
+    "seconds": 5.428,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.977,
+    "originalDb": -13.649,
+    "versionDb": -13.329,
+    "originalCentroidHz": 139.24,
+    "versionCentroidHz": 256.715
+   },
+   {
+    "seconds": 5.719,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.989,
+    "originalDb": -13.163,
+    "versionDb": -12.097,
+    "originalCentroidHz": 290.224,
+    "versionCentroidHz": 324.856
+   },
+   {
+    "seconds": 6.078,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.788,
+    "originalDb": -21.219,
+    "versionDb": -20.536,
+    "originalCentroidHz": 353.18,
+    "versionCentroidHz": 335.088
+   },
+   {
+    "seconds": 6.461,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.969,
+    "originalDb": -13.943,
+    "versionDb": -14.003,
+    "originalCentroidHz": 157.056,
+    "versionCentroidHz": 461.401
+   },
+   {
+    "seconds": 7.576,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.916,
+    "originalDb": -16.086,
+    "versionDb": -16.073,
+    "originalCentroidHz": 317.559,
+    "versionCentroidHz": 408.75
+   },
+   {
+    "seconds": 7.884,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.869,
+    "originalDb": -20.379,
+    "versionDb": -20.31,
+    "originalCentroidHz": 351.715,
+    "versionCentroidHz": 354.276
+   },
+   {
+    "seconds": 8.058,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.829,
+    "originalDb": -21.962,
+    "versionDb": -21.868,
+    "originalCentroidHz": 235.428,
+    "versionCentroidHz": 401.887
+   },
+   {
+    "seconds": 8.553,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.99,
+    "originalDb": -13.141,
+    "versionDb": -13.138,
+    "originalCentroidHz": 218.922,
+    "versionCentroidHz": 443.792
+   },
+   {
+    "seconds": 9.206,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.962,
+    "originalDb": -14.227,
+    "versionDb": -14.34,
+    "originalCentroidHz": 192.336,
+    "versionCentroidHz": 289.812
+   },
+   {
+    "seconds": 9.503,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.99,
+    "originalDb": -13.126,
+    "versionDb": -13.037,
+    "originalCentroidHz": 313.544,
+    "versionCentroidHz": 495.48
+   },
+   {
+    "seconds": 9.846,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.974,
+    "originalDb": -13.771,
+    "versionDb": -13.461,
+    "originalCentroidHz": 154.659,
+    "versionCentroidHz": 250.922
+   },
+   {
+    "seconds": 10.189,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.923,
+    "originalDb": -15.795,
+    "versionDb": -14.636,
+    "originalCentroidHz": 160.981,
+    "versionCentroidHz": 346.68
+   },
+   {
+    "seconds": 10.492,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.873,
+    "originalDb": -17.79,
+    "versionDb": -17.593,
+    "originalCentroidHz": 159.097,
+    "versionCentroidHz": 554.544
+   },
+   {
+    "seconds": 10.633,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.775,
+    "originalDb": -21.733,
+    "versionDb": -21.07,
+    "originalCentroidHz": 354.168,
+    "versionCentroidHz": 344.906
+   },
+   {
+    "seconds": 11.1,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.886,
+    "originalDb": -17.275,
+    "versionDb": -17.192,
+    "originalCentroidHz": 248.726,
+    "versionCentroidHz": 481.867
+   },
+   {
+    "seconds": 12.456,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.819,
+    "originalDb": -19.98,
+    "versionDb": -19.981,
+    "originalCentroidHz": 199.485,
+    "versionCentroidHz": 445.336
+   },
+   {
+    "seconds": 12.658,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.816,
+    "originalDb": -20.096,
+    "versionDb": -18.413,
+    "originalCentroidHz": 183.073,
+    "versionCentroidHz": 459.177
+   },
+   {
+    "seconds": 12.751,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.808,
+    "originalDb": -20.383,
+    "versionDb": -19.43,
+    "originalCentroidHz": 147.589,
+    "versionCentroidHz": 570.296
+   },
+   {
+    "seconds": 12.82,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.773,
+    "originalDb": -21.811,
+    "versionDb": -20.646,
+    "originalCentroidHz": 241.505,
+    "versionCentroidHz": 398.109
+   },
+   {
+    "seconds": 13.255,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.914,
+    "originalDb": -16.163,
+    "versionDb": -16.175,
+    "originalCentroidHz": 456.024,
+    "versionCentroidHz": 482.389
+   },
+   {
+    "seconds": 13.623,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.833,
+    "originalDb": -19.416,
+    "versionDb": -19.521,
+    "originalCentroidHz": 223.365,
+    "versionCentroidHz": 470.634
+   },
+   {
+    "seconds": 14.244,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.784,
+    "originalDb": -23.776,
+    "versionDb": -23.718,
+    "originalCentroidHz": 332.392,
+    "versionCentroidHz": 376.273
+   },
+   {
+    "seconds": 14.549,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.984,
+    "originalDb": -13.364,
+    "versionDb": -13.418,
+    "originalCentroidHz": 300.66,
+    "versionCentroidHz": 288.844
+   },
+   {
+    "seconds": 15.396,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.792,
+    "originalDb": -21.051,
+    "versionDb": -21.065,
+    "originalCentroidHz": 219.794,
+    "versionCentroidHz": 487.289
+   },
+   {
+    "seconds": 15.636,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.758,
+    "originalDb": -22.408,
+    "versionDb": -22.115,
+    "originalCentroidHz": 364.254,
+    "versionCentroidHz": 400.263
+   },
+   {
+    "seconds": 15.994,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.929,
+    "originalDb": -17.981,
+    "versionDb": -18.152,
+    "originalCentroidHz": 475.659,
+    "versionCentroidHz": 377.544
+   },
+   {
+    "seconds": 16.346,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.91,
+    "originalDb": -18.718,
+    "versionDb": -19.088,
+    "originalCentroidHz": 344.444,
+    "versionCentroidHz": 419.632
+   },
+   {
+    "seconds": 16.687,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.869,
+    "originalDb": -17.947,
+    "versionDb": -17.516,
+    "originalCentroidHz": 183.899,
+    "versionCentroidHz": 389.581
+   },
+   {
+    "seconds": 16.83,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.956,
+    "originalDb": -14.498,
+    "versionDb": -14.928,
+    "originalCentroidHz": 151.102,
+    "versionCentroidHz": 322.973
+   },
+   {
+    "seconds": 16.985,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.903,
+    "originalDb": -19.016,
+    "versionDb": -16.277,
+    "originalCentroidHz": 175.136,
+    "versionCentroidHz": 235.349
+   },
+   {
+    "seconds": 17.325,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.899,
+    "originalDb": -16.773,
+    "versionDb": -16.305,
+    "originalCentroidHz": 299.297,
+    "versionCentroidHz": 413.779
+   },
+   {
+    "seconds": 18.047,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.741,
+    "originalDb": -23.073,
+    "versionDb": -22.803,
+    "originalCentroidHz": 248.683,
+    "versionCentroidHz": 251.605
+   },
+   {
+    "seconds": 18.441,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.812,
+    "originalDb": -20.227,
+    "versionDb": -20.351,
+    "originalCentroidHz": 153.155,
+    "versionCentroidHz": 501.027
+   },
+   {
+    "seconds": 18.775,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.705,
+    "originalDb": -24.52,
+    "versionDb": -23.803,
+    "originalCentroidHz": 253.229,
+    "versionCentroidHz": 241.85
+   },
+   {
+    "seconds": 19.166,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.791,
+    "originalDb": -21.076,
+    "versionDb": -20.936,
+    "originalCentroidHz": 282.394,
+    "versionCentroidHz": 457.073
+   },
+   {
+    "seconds": 19.572,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.758,
+    "originalDb": -22.421,
+    "versionDb": -22.586,
+    "originalCentroidHz": 265.208,
+    "versionCentroidHz": 491.071
+   },
+   {
+    "seconds": 19.729,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.606,
+    "originalDb": -28.462,
+    "versionDb": -29.468,
+    "originalCentroidHz": 175.171,
+    "versionCentroidHz": 233.68
+   },
+   {
+    "seconds": 19.913,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.811,
+    "originalDb": -20.284,
+    "versionDb": -20.452,
+    "originalCentroidHz": 198.836,
+    "versionCentroidHz": 546.317
+   },
+   {
+    "seconds": 20.293,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.962,
+    "originalDb": -14.251,
+    "versionDb": -14.186,
+    "originalCentroidHz": 232.191,
+    "versionCentroidHz": 444.545
+   },
+   {
+    "seconds": 21.062,
+    "decision": "ghost",
+    "articulation": "slap",
+    "velocity": 0.226,
+    "originalDb": -41.221,
+    "versionDb": -38.455,
+    "originalCentroidHz": 662.411,
+    "versionCentroidHz": 546.82
+   },
+   {
+    "seconds": 21.197,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.947,
+    "originalDb": -17.256,
+    "versionDb": -16.876,
+    "originalCentroidHz": 279.48,
+    "versionCentroidHz": 381.274
+   },
+   {
+    "seconds": 21.306,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.899,
+    "originalDb": -19.189,
+    "versionDb": -20.04,
+    "originalCentroidHz": 283.626,
+    "versionCentroidHz": 453.342
+   },
+   {
+    "seconds": 21.436,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.787,
+    "originalDb": -21.243,
+    "versionDb": -18.786,
+    "originalCentroidHz": 230.209,
+    "versionCentroidHz": 287.968
+   },
+   {
+    "seconds": 21.568,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.639,
+    "originalDb": -27.172,
+    "versionDb": -26.955,
+    "originalCentroidHz": 218.545,
+    "versionCentroidHz": 378.561
+   },
+   {
+    "seconds": 21.74,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.929,
+    "originalDb": -17.952,
+    "versionDb": -17.365,
+    "originalCentroidHz": 328.408,
+    "versionCentroidHz": 358.395
+   },
+   {
+    "seconds": 21.86,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.741,
+    "originalDb": -23.094,
+    "versionDb": -19.73,
+    "originalCentroidHz": 247.155,
+    "versionCentroidHz": 200.858
+   },
+   {
+    "seconds": 22.119,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.618,
+    "originalDb": -28.018,
+    "versionDb": -25.627,
+    "originalCentroidHz": 409.574,
+    "versionCentroidHz": 313.825
+   },
+   {
+    "seconds": 22.227,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.839,
+    "originalDb": -19.144,
+    "versionDb": -19.05,
+    "originalCentroidHz": 239.476,
+    "versionCentroidHz": 465.166
+   },
+   {
+    "seconds": 22.38,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 1,
+    "originalDb": -14.725,
+    "versionDb": -14.239,
+    "originalCentroidHz": 233.319,
+    "versionCentroidHz": 278.848
+   },
+   {
+    "seconds": 22.516,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.89,
+    "originalDb": -19.52,
+    "versionDb": -16.959,
+    "originalCentroidHz": 425.476,
+    "versionCentroidHz": 278.935
+   },
+   {
+    "seconds": 22.641,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.79,
+    "originalDb": -21.14,
+    "versionDb": -20.711,
+    "originalCentroidHz": 303.59,
+    "versionCentroidHz": 539.271
+   },
+   {
+    "seconds": 22.766,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.713,
+    "originalDb": -24.211,
+    "versionDb": -24.811,
+    "originalCentroidHz": 337.544,
+    "versionCentroidHz": 343.986
+   },
+   {
+    "seconds": 22.912,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.881,
+    "originalDb": -17.472,
+    "versionDb": -16.606,
+    "originalCentroidHz": 162.586,
+    "versionCentroidHz": 375.325
+   },
+   {
+    "seconds": 23.037,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.842,
+    "originalDb": -19.027,
+    "versionDb": -17.971,
+    "originalCentroidHz": 270.655,
+    "versionCentroidHz": 426.281
+   },
+   {
+    "seconds": 23.155,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.918,
+    "originalDb": -16.021,
+    "versionDb": -15.656,
+    "originalCentroidHz": 247.089,
+    "versionCentroidHz": 399.864
+   },
+   {
+    "seconds": 23.307,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.882,
+    "originalDb": -17.43,
+    "versionDb": -16.157,
+    "originalCentroidHz": 257.089,
+    "versionCentroidHz": 388.601
+   },
+   {
+    "seconds": 23.433,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.965,
+    "originalDb": -14.129,
+    "versionDb": -14.364,
+    "originalCentroidHz": 172.222,
+    "versionCentroidHz": 327.366
+   },
+   {
+    "seconds": 23.553,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.936,
+    "originalDb": -15.286,
+    "versionDb": -14.11,
+    "originalCentroidHz": 185.722,
+    "versionCentroidHz": 340.952
+   },
+   {
+    "seconds": 23.695,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.96,
+    "originalDb": -14.34,
+    "versionDb": -14.362,
+    "originalCentroidHz": 179.851,
+    "versionCentroidHz": 305.897
+   },
+   {
+    "seconds": 23.814,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.911,
+    "originalDb": -16.28,
+    "versionDb": -15.912,
+    "originalCentroidHz": 164.665,
+    "versionCentroidHz": 444.398
+   },
+   {
+    "seconds": 23.992,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.859,
+    "originalDb": -18.362,
+    "versionDb": -18.167,
+    "originalCentroidHz": 218.174,
+    "versionCentroidHz": 415.916
+   },
+   {
+    "seconds": 24.153,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.761,
+    "originalDb": -24.691,
+    "versionDb": -24.557,
+    "originalCentroidHz": 563.755,
+    "versionCentroidHz": 437.223
+   },
+   {
+    "seconds": 24.308,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.943,
+    "originalDb": -14.985,
+    "versionDb": -14.954,
+    "originalCentroidHz": 239.129,
+    "versionCentroidHz": 275.394
+   },
+   {
+    "seconds": 24.738,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.663,
+    "originalDb": -26.206,
+    "versionDb": -23.269,
+    "originalCentroidHz": 410.85,
+    "versionCentroidHz": 151.167
+   },
+   {
+    "seconds": 24.889,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 1,
+    "originalDb": -14.992,
+    "versionDb": -15.29,
+    "originalCentroidHz": 323.957,
+    "versionCentroidHz": 375.631
+   },
+   {
+    "seconds": 25.177,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.638,
+    "originalDb": -27.22,
+    "versionDb": -28.533,
+    "originalCentroidHz": 166.866,
+    "versionCentroidHz": 666.951
+   },
+   {
+    "seconds": 25.366,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.939,
+    "originalDb": -17.558,
+    "versionDb": -17.538,
+    "originalCentroidHz": 428.255,
+    "versionCentroidHz": 377.551
+   },
+   {
+    "seconds": 25.666,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.943,
+    "originalDb": -17.41,
+    "versionDb": -16.67,
+    "originalCentroidHz": 237.747,
+    "versionCentroidHz": 268.135
+   },
+   {
+    "seconds": 25.817,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.918,
+    "originalDb": -15.999,
+    "versionDb": -15.886,
+    "originalCentroidHz": 316.452,
+    "versionCentroidHz": 474.005
+   },
+   {
+    "seconds": 26.095,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.698,
+    "originalDb": -24.794,
+    "versionDb": -25.095,
+    "originalCentroidHz": 222.941,
+    "versionCentroidHz": 407.128
+   },
+   {
+    "seconds": 26.403,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.97,
+    "originalDb": -13.927,
+    "versionDb": -13.9,
+    "originalCentroidHz": 178.066,
+    "versionCentroidHz": 444.671
+   },
+   {
+    "seconds": 26.731,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.947,
+    "originalDb": -14.826,
+    "versionDb": -14.457,
+    "originalCentroidHz": 169.203,
+    "versionCentroidHz": 417.415
+   },
+   {
+    "seconds": 27.186,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.835,
+    "originalDb": -19.321,
+    "versionDb": -18.541,
+    "originalCentroidHz": 164.509,
+    "versionCentroidHz": 376.819
+   },
+   {
+    "seconds": 27.313,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.949,
+    "originalDb": -14.756,
+    "versionDb": -14.562,
+    "originalCentroidHz": 220.292,
+    "versionCentroidHz": 406.975
+   },
+   {
+    "seconds": 27.649,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.631,
+    "originalDb": -27.483,
+    "versionDb": -26.898,
+    "originalCentroidHz": 132.596,
+    "versionCentroidHz": 358.836
+   },
+   {
+    "seconds": 28.282,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.892,
+    "originalDb": -17.037,
+    "versionDb": -17.031,
+    "originalCentroidHz": 285.043,
+    "versionCentroidHz": 446.575
+   },
+   {
+    "seconds": 28.583,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.813,
+    "originalDb": -20.195,
+    "versionDb": -19.467,
+    "originalCentroidHz": 316.648,
+    "versionCentroidHz": 411.899
+   },
+   {
+    "seconds": 28.898,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.854,
+    "originalDb": -18.559,
+    "versionDb": -18.709,
+    "originalCentroidHz": 288.714,
+    "versionCentroidHz": 508.924
+   },
+   {
+    "seconds": 29.225,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.709,
+    "originalDb": -24.37,
+    "versionDb": -25.267,
+    "originalCentroidHz": 455.429,
+    "versionCentroidHz": 308.809
+   },
+   {
+    "seconds": 29.729,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.73,
+    "originalDb": -23.508,
+    "versionDb": -22.864,
+    "originalCentroidHz": 408.254,
+    "versionCentroidHz": 260.33
+   },
+   {
+    "seconds": 29.849,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.672,
+    "originalDb": -25.844,
+    "versionDb": -25.074,
+    "originalCentroidHz": 407.349,
+    "versionCentroidHz": 334.923
+   },
+   {
+    "seconds": 30.178,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.869,
+    "originalDb": -17.966,
+    "versionDb": -18.016,
+    "originalCentroidHz": 267.514,
+    "versionCentroidHz": 499.63
+   },
+   {
+    "seconds": 30.708,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.812,
+    "originalDb": -22.648,
+    "versionDb": -22.673,
+    "originalCentroidHz": 377.614,
+    "versionCentroidHz": 378.477
+   },
+   {
+    "seconds": 30.879,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.781,
+    "originalDb": -21.487,
+    "versionDb": -21.102,
+    "originalCentroidHz": 333.169,
+    "versionCentroidHz": 435.251
+   },
+   {
+    "seconds": 31.168,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.814,
+    "originalDb": -20.152,
+    "versionDb": -19.607,
+    "originalCentroidHz": 279.309,
+    "versionCentroidHz": 422.14
+   },
+   {
+    "seconds": 31.475,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.78,
+    "originalDb": -21.515,
+    "versionDb": -21.737,
+    "originalCentroidHz": 457.607,
+    "versionCentroidHz": 527.302
+   },
+   {
+    "seconds": 31.775,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.828,
+    "originalDb": -19.605,
+    "versionDb": -19.673,
+    "originalCentroidHz": 349.665,
+    "versionCentroidHz": 476.301
+   },
+   {
+    "seconds": 32.284,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.814,
+    "originalDb": -20.142,
+    "versionDb": -19.573,
+    "originalCentroidHz": 300.703,
+    "versionCentroidHz": 458.14
+   },
+   {
+    "seconds": 32.398,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.922,
+    "originalDb": -15.826,
+    "versionDb": -15.506,
+    "originalCentroidHz": 193.819,
+    "versionCentroidHz": 386.04
+   },
+   {
+    "seconds": 32.675,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.827,
+    "originalDb": -19.662,
+    "versionDb": -19.805,
+    "originalCentroidHz": 222.595,
+    "versionCentroidHz": 516.551
+   },
+   {
+    "seconds": 33.019,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.796,
+    "originalDb": -20.869,
+    "versionDb": -20.945,
+    "originalCentroidHz": 224.682,
+    "versionCentroidHz": 455.093
+   },
+   {
+    "seconds": 33.369,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.918,
+    "originalDb": -15.99,
+    "versionDb": -16.169,
+    "originalCentroidHz": 276.811,
+    "versionCentroidHz": 297.887
+   },
+   {
+    "seconds": 33.688,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.75,
+    "originalDb": -22.74,
+    "versionDb": -22.473,
+    "originalCentroidHz": 280.073,
+    "versionCentroidHz": 401.52
+   },
+   {
+    "seconds": 34.015,
+    "decision": "stroke",
+    "articulation": "center",
+    "velocity": 0.878,
+    "originalDb": -17.618,
+    "versionDb": -17.471,
+    "originalCentroidHz": 243.224,
+    "versionCentroidHz": 457.901
+   },
+   {
+    "seconds": 34.321,
+    "decision": "ghost",
+    "articulation": "center",
+    "velocity": 0.848,
+    "originalDb": -18.792,
+    "versionDb": -18.147,
+    "originalCentroidHz": 250.365,
+    "versionCentroidHz": 394.136
+   },
+   {
+    "seconds": 34.75,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.874,
+    "originalDb": -20.159,
+    "versionDb": -19.902,
+    "originalCentroidHz": 191.536,
+    "versionCentroidHz": 476.897
+   },
+   {
+    "seconds": 34.893,
+    "decision": "ghost",
+    "articulation": "edge",
+    "velocity": 0.904,
+    "originalDb": -18.973,
+    "versionDb": -19.03,
+    "originalCentroidHz": 365.982,
+    "versionCentroidHz": 411.897
+   },
+   {
+    "seconds": 35.19,
+    "decision": "stroke",
+    "articulation": "edge",
+    "velocity": 0.956,
+    "originalDb": -16.91,
+    "versionDb": -16.487,
+    "originalCentroidHz": 432.126,
+    "versionCentroidHz": 450.972
+   },
+   {
+    "seconds": 35.791,
+    "decision": "muted",
+    "articulation": "mute",
+    "velocity": 0.457,
+    "originalDb": -41.176,
+    "versionDb": -41.385,
+    "originalCentroidHz": 2981.543,
+    "versionCentroidHz": 664.3
+   }
+  ]
+ }
+}
