@@ -24,6 +24,7 @@ import { ENSEMBLE_SCHEMA, ensembleProject, type Ensemble } from '../human-percus
 import { decide, decideAll, trainCentroids, transcribe, TRANSCRIBE, velocityFor, type Centroids, type PerformanceEvent } from '../human-percussion-lab/meinl-hand-drum-001/lib/transcribe.ts';
 import { INSTRUMENT_DIR, loadSourceManifest } from '../human-percussion-lab/meinl-hand-drum-001/lib/sources.ts';
 import { prepare } from '../human-percussion-lab/meinl-hand-drum-001/perform.ts';
+import { checkRelease, packageEntries, readZip, storeZip, verifyPackage, type Release } from '../human-percussion-lab/meinl-hand-drum-001/package.ts';
 import { runCommand } from '../src/pipeline.ts';
 import { createAudioProcessor } from '../src/render/index.ts';
 
@@ -272,6 +273,29 @@ const wavsPresent = existsSync(join(bankDir, 'samples'));
 test('the local bank WAVs match bank.json byte for byte', { skip: !wavsPresent && 'bank WAVs are cut locally from the private recordings (build-bank.ts)' }, () => {
   const check = verifyBankFiles(bankDir, BANK);
   assert.deepEqual([check.present, check.missing, check.mismatched], [BANK.samples.length, [], []]);
+});
+
+// ---------------------------------------------------------------------------------------------------------------
+// version 1.0.0: the frozen record and the importable package
+
+test('v1.0.0 is frozen: release.json pins every file of the instrument', () => {
+  const release = json<Release>('release.json');
+  assert.deepEqual([release.version, release.status, release.package], ['1.0.0', 'frozen', 'meinl-hand-drum-001-v1.0.0.zip']);
+  assert.deepEqual(release.bank, { fingerprint: BANK.fingerprint, samples: 114, articulations: 11, seconds: 65.5, sampleRate: 44100 });
+  assert.deepEqual(checkRelease(release), []);
+});
+
+test('the v1.0.0 package: deterministic, complete, and refused when anything is changed or added', { skip: !wavsPresent && 'bank WAVs are cut locally from the private recordings (build-bank.ts)' }, () => {
+  const release = json<Release>('release.json'), entries = packageEntries(release);
+  const zip = storeZip(entries);
+  assert.ok(zip.equals(storeZip(packageEntries(release))));
+  assert.deepEqual(readZip(zip).map(e => e.name), entries.map(e => e.name));
+  const ok = verifyPackage(zip);
+  assert.deepEqual([ok.problems, ok.entries], [[], Object.keys(release.files).length + 1 + BANK.samples.length]);
+  const flipped = entries.map(e => (e.name.endsWith('/center-1a.wav') ? { name: e.name, data: Buffer.from(e.data.map((v, i) => (i === 100 ? v ^ 1 : v))) } : e));
+  assert.deepEqual(verifyPackage(storeZip(flipped)).problems, ['human-percussion-lab/meinl-hand-drum-001/bank/samples/center-1a.wav: hash differs']);
+  const stray = verifyPackage(storeZip([...entries, { name: 'human-percussion-lab/meinl-hand-drum-001/stray.txt', data: Buffer.from('x') }]));
+  assert.deepEqual(stray.problems, ['human-percussion-lab/meinl-hand-drum-001/stray.txt: not part of the release']);
 });
 
 // ---------------------------------------------------------------------------------------------------------------

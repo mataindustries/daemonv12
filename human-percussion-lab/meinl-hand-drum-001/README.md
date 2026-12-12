@@ -12,19 +12,23 @@ dynamics, round robin, a hand that damps the ring, rolls, flams, the recorded ro
   unchanged engine and can be edited and mixed like any other track.
 - **This is a lab instrument.** It is not in the Composer Kit, the Signature Rack or any shared catalog, and it
   changes none of them.
-- **The audio is private.** The recordings sit in the owner's private Drive. The bank WAVs and auditions are rebuilt
+- **The audio is private.** The recordings are in the owner's private storage. The bank WAVs and auditions are rebuilt
   locally and never committed, because this repository is public. See [PROVENANCE.md](PROVENANCE.md).
+- **Version 1.0.0, frozen.** The owner approved this version on 2026-12-12. `release.json` pins every file, and a
+  private, importable package carries the bank WAVs. See
+  [Version 1.0.0 and the importable package](#version-100-and-the-importable-package).
 
 Related documents: [PROVENANCE.md](PROVENANCE.md) covers custody, hashes and every transformation.
 [COMPARISON.md](COMPARISON.md) measures the instrument against the owner's freestyle performance.
 
 ## Quick start
 
-You need Node 22.18 or later, plus a folder holding byte-identical copies of the eight recordings listed in
-[source-manifest.json](source-manifest.json). Every tool checks each file's size and SHA-256 and refuses to run if
-they differ.
+You need Node 22.18 or later and the bank WAVs. If you have the v1.0.0 package, import it
+([below](#version-100-and-the-importable-package)) and skip the cutting step.
 
-Cut the bank once (it writes `bank/samples/*.wav`, which git ignores):
+Otherwise you need a folder holding byte-identical copies of the eight recordings listed in
+[source-manifest.json](source-manifest.json). Every tool checks each file's size and SHA-256 and refuses to run if
+they differ. Cut the bank once (it writes `bank/samples/*.wav`, which git ignores):
 
 ```bash
 node human-percussion-lab/meinl-hand-drum-001/build-bank.ts SOURCES_DIR
@@ -45,6 +49,40 @@ With `--render` it also runs `bin/daemonv12.js render` into `OUT_DIR/render`. Re
 names a beat and says what to change.
 
 Scores compile without the WAVs, because `bank/bank.json` is committed. Only rendering needs the WAVs.
+
+## Version 1.0.0 and the importable package
+
+The owner approved version 1.0.0 and it was frozen on 2026-12-12.
+- **Every file is pinned.** [release.json](release.json) records the SHA-256 of every file of the instrument: code,
+  data, docs, demos and its test. `bank/bank.json` records every WAV. `npm test` fails if a frozen file changes.
+- **Changes need a new version.** Run `package.ts release VERSION DATE` and note the version here.
+- **The package is private.** `meinl-hand-drum-001-v1.0.0.zip` holds the frozen files and the 114 bank WAVs at their
+  repository paths. It lives in the owner's private preservation package, not in this repository, because the audio
+  is private.
+
+To import it into a DaemonV12 checkout (0.7 or later) without rebuilding the bank, unzip it at the checkout's root:
+
+```bash
+unzip -o meinl-hand-drum-001-v1.0.0.zip -d DAEMONV12_CHECKOUT
+```
+
+Then, from the checkout, check every frozen file and every WAV:
+
+```bash
+node human-percussion-lab/meinl-hand-drum-001/package.ts check
+```
+
+After that, `perform.ts` plays scores as above, and the WAV-dependent tests run instead of skipping.
+
+`package.ts` has two more commands:
+- `package.ts verify PACKAGE.zip` checks a downloaded package before you unzip it.
+- `package.ts zip OUT_DIR` writes the package from a checkout that has the WAVs. The zip stores its files uncompressed
+  in a fixed order with fixed timestamps, so the same release always gives the same bytes.
+
+**Without the compiler.** The `bank/` folder (`kit.json` plus `samples/`) is a ready DaemonV12 drumkit asset folder.
+Copy it to a project's `assets/meinl-hand-drum-001/` and write drumkit notes whose `pitch` is a sample name, such as
+`"center-2c"`. You then choose samples and levels yourself: the velocity law, round robin and the hand's damping come
+only from `compile`/`perform.ts`.
 
 ## Writing for the drum
 
@@ -286,7 +324,7 @@ the private MP3 auditions; render them yourself with `perform.ts`.
 
 | File | What it is |
 |---|---|
-| `source-manifest.json` | the eight recordings: Drive path, role, size, SHA-256, format |
+| `source-manifest.json` | the eight recordings: file name, role, size, SHA-256, format |
 | `analyze.ts` → `analysis/strokes.json` | every onset of every recording, measured (transient, loudness, spectrum, modes, decay, noise, masking) |
 | `plan.ts` → `bank-plan.json` | classification and every keep/exclude decision with its reason, layers, round robin, frame-exact cuts |
 | `build-bank.ts` → `bank/bank.json`, `bank/kit.json` | the articulation map and kit (committed); `bank/samples/*.wav` stays local |
@@ -294,11 +332,12 @@ the private MP3 auditions; render them yourself with `perform.ts`.
 | `compare.ts`, `lib/transcribe.ts` → `comparison/` | the freestyle transcription and its measurements |
 | `demos/` | the four demonstration ensembles |
 | `lib/` | WAV I/O, DSP, onset detection, features, classification, layers, bank cutting |
+| `release.json`, `package.ts` | the v1.0.0 record (every file's SHA-256) and the packager: check, verify, zip, release |
 | `../../tests/meinl-hand-drum.test.ts` | deterministic tests (`npm test`) |
 
 ## Tests
 
-`npm test` runs [tests/meinl-hand-drum.test.ts](../../tests/meinl-hand-drum.test.ts), 27 tests covering these areas:
+`npm test` runs [tests/meinl-hand-drum.test.ts](../../tests/meinl-hand-drum.test.ts), 29 tests covering these areas:
 - **Signal processing** on synthetic strokes: onset detection and stroke measurement.
 - **Plan and bank:** classification rules, natural-break layers, the seeded generators, extraction (DC, fades, unity
   gain, no normalising), WAV round trip and bank determinism. The committed plan is regenerated byte for byte from
@@ -307,6 +346,11 @@ the private MP3 auditions; render them yourself with `perform.ts`.
 - **The instrument:** velocity law, round robin, damping presets, `ring`, `damp`, rolls, flams, swell, tuning, timing
   fractions, humanizing, ensembles and the four demos.
 - **The transcription rules** and the committed comparison.
+- **The v1.0.0 freeze:** every file against `release.json`.
 
-Two tests need the local bank WAVs and skip without them: the WAV hash check, and an end-to-end render through
-DaemonV12 that checks byte-identical repeats, sample-accurate placement and the exact level.
+Three tests need the local bank WAVs and skip without them:
+- the WAV hash check;
+- the package test, which checks that the zip is deterministic and complete and that a changed or added file is
+  refused;
+- an end-to-end render through DaemonV12, which checks byte-identical repeats, sample-accurate placement and the exact
+  level.

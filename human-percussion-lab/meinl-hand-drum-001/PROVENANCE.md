@@ -4,13 +4,12 @@ Where every sound of the instrument comes from, what was done to it, and how to 
 
 ## Custody
 
-The sources are eight recordings by the owner, in the owner's private Google Drive (owner-only access):
-- seven articulation takes in `01_RAW_AUDIO/05_MEINL_DRUM/`;
-- the freestyle performance in `01_RAW_AUDIO/03_FIELD_RECORDINGS/`.
+The sources are eight recordings by the owner, kept in the owner's private storage (owner-only access): seven
+articulation takes and one freestyle performance. Where they are stored is recorded only in the owner's private
+preservation package, not here.
 
 They are read-only inputs. They are never modified, never committed to this public repository and never uploaded
-anywhere. For this build they were downloaded through the owner's Drive connector into a session scratch directory
-outside the repository.
+anywhere public. For this build they were copied into a session scratch directory outside the repository.
 
 [source-manifest.json](source-manifest.json) records each file's size and SHA-256. Every tool (`analyze.ts`,
 `build-bank.ts`, `compare.ts`) reads a local copy and refuses to run unless both match.
@@ -148,7 +147,11 @@ All of these are listed per stroke in `report.json`.
   kit order, is `ebdda3fdb8dc31dffb71c9defdfdcb5a91fd6c0f4370a465ff97912c88d82e6d`.
 - `node human-percussion-lab/meinl-hand-drum-001/build-bank.ts SOURCES_DIR --check` re-cuts the bank from the
   recordings and compares the result byte for byte.
+- `release.json` freezes version 1.0.0: it records the SHA-256 of every file of the instrument.
+  `node human-percussion-lab/meinl-hand-drum-001/package.ts check` verifies a checkout and its WAVs.
+  `package.ts verify` checks the importable package.
 - `npm test` (`tests/meinl-hand-drum.test.ts`) runs these checks:
+  - it requires every frozen file to match `release.json`;
   - it regenerates `bank-plan.json` from `analysis/strokes.json` and requires an identical file;
   - it checks `bank.json` against the plan and `kit.json`, and recomputes the fingerprint;
   - where the WAVs are present, it verifies every hash and renders through DaemonV12 twice, requiring identical bytes.
@@ -159,5 +162,8 @@ All of these are listed per stroke in `report.json`.
 - **The repository holds no audio from these recordings.** It holds code, measurements, the plan, the articulation
   map and the hashes.
 - **The auditions were delivered privately to the owner.** These are the four demos and the freestyle A/B.
+- **The v1.0.0 preservation package is private.** At the owner's request it was copied to the owner's private
+  storage, with owner-only access. It holds the 114 bank WAVs, the importable package, the demo and A/B masters and
+  scores, the documentation, and checksums with rebuild instructions. Its location is recorded only inside it.
 - **The owner's word is needed for anything else.** Any other copy, upload or commit of the audio waits for the
   owner's decision.

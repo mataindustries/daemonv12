@@ -1,6 +1,6 @@
 /**
- * Source custody for MEINL HAND DRUM 001. The owner's original recordings live in the owner's private Google Drive and
- * are never modified, committed or uploaded. Every tool reads a local copy and refuses to run unless its size and
+ * Source custody for MEINL HAND DRUM 001. The owner's original recordings live in the owner's private storage and are
+ * never modified, committed or uploaded. Every tool reads a local copy and refuses to run unless its size and
  * SHA-256 match this manifest.
  */
 import { createHash } from 'node:crypto';
@@ -14,8 +14,6 @@ export const SOURCE_MANIFEST_PATH = join(INSTRUMENT_DIR, 'source-manifest.json')
 export type SourceRole = 'articulation' | 'phrase' | 'performance';
 export interface SourceEntry {
   id: string;
-  /** path inside the owner's Drive (folder/file titles) */
-  drivePath: string;
   file: string;
   role: SourceRole;
   /** what the owner says the file contains */

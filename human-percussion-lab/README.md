@@ -5,7 +5,7 @@ dynamics, the differences between strokes, the hand on the skin.
 
 | Instrument | What it is |
 |---|---|
-| [MEINL HAND DRUM 001](meinl-hand-drum-001/README.md) | the owner's MEINL hand drum: 114 recorded strokes, 11 articulations, velocity layers from the recorded dynamics, round robin, hand damping, rolls, flams, the recorded roll swell, tuning |
+| [MEINL HAND DRUM 001](meinl-hand-drum-001/README.md) (v1.0.0, frozen) | the owner's MEINL hand drum: 114 recorded strokes, 11 articulations, velocity layers from the recorded dynamics, round robin, hand damping, rolls, flams, the recorded roll swell, tuning |
 
 ## Principles
 
