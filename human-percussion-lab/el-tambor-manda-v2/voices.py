@@ -10,12 +10,14 @@ BEAT = 60 / 104
 FRAMES = int((68 * 4 * BEAT + 2.0) * SR)
 # One man, several bodies: take, octave, formant scale, cents, ms late, pan, dB
 LAYERS = {
-    'men': [('A', 0, 1.00, -4, 0, 0, 0), ('B', 0, .97, 7, 9, -.5, -2), ('A', 0, 1.05, -9, 14, .5, -2), ('B', -12, 1.0, 3, 4, -.25, -2), ('A', -12, .97, -6, 11, .25, -3)],
+    # the first statements are one clear voice, so the words are learned before the crowd arrives
+    'lead': [('A', 0, 1.00, 0, 0, 0, 0), ('B', 0, .97, 6, 5, -.6, -12), ('B', -12, 1.0, 3, 3, .4, -10)],
+    'men': [('A', 0, 1.00, 0, 0, 0, 0), ('B', 0, .97, 7, 7, -.6, -5), ('A', 0, 1.05, -9, 10, .6, -5), ('B', -12, 1.0, 3, 4, -.3, -4), ('A', -12, .97, -6, 8, .3, -6)],
     'high': [('B', 0, 1.03, 5, 6, -.65, 0), ('A', 0, 1.08, -7, 12, .65, -1)],
     'shout': [('A', 0, 1.00, 0, 0, -.35, 0), ('B', 0, 1.04, 8, 7, .35, 0), ('A', -12, .96, -10, 5, 0, -1)],
     'solo': [('A', 0, 1.00, 0, 0, 0, 0)],
 }
-BRIGHT = {'men': 3.0, 'high': 3.0, 'shout': 5.0, 'solo': 0.5}
+BRIGHT = {'lead': 3.0, 'men': 3.0, 'high': 3.0, 'shout': 5.0, 'solo': 0.5}
 
 
 def place(buf, y, t, pan=0.0, db=0.0):

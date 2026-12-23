@@ -135,6 +135,9 @@ quinto += [[at(46, 2.75), 0, SL, .9], [at(46, 3), 0, SL, .95], [at(46, 3.25), 0,
 calls.append(dict(bar=47, beats=[0], call='the drum stops playing and waits', band='runs loose, climbs out of key, "nada me pa..."'))
 # --- 49 EL GOLPE
 order(49, (0,), 'EL GOLPE: one stroke', 'everything dies mid-word; three beats of silence', damp=2.0)
+# el golpe is every hand on the drum at once: the same recorded strokes stacked at several tunings, a few ms apart
+golpe = [[at(49) + ms / 1000 / BEAT, 0, a, 1.0, {'tune': tn, 'ring': True}] for ms, a, tn in ((0, SL, 0), (3, SL, -4), (7, SL, 4), (11, SL, -8), (2, R, 0), (5, R, -5), (0, CT, -12), (4, CT, -5), (6, E, 2))]
+golpe.append([at(49, 2), 0, 'damp', 0, {'release': .06}])
 gates += [[at(49, 0), at(50, 3.2), 3, True]]
 off.append((at(49), at(53)))
 clave += [[at(50, 1), 0, 'body', .8], [at(50, 2), 0, 'body', .8], [at(51, 0), 0, 'body', .8], [at(51, 1.5), 0, 'body', .8], [at(51, 3), 0, 'body', .8], [at(52, 1), 0, 'body', .85], [at(52, 2), 0, 'body', .85]]
@@ -204,6 +207,7 @@ drums = dict(
            dict(id='conga', pan=0, level=-9, humanize=dict(timingMs=5, velocity=.035), notes=merge(conga, g_conga)),
            dict(id='quinto', tune=3, pan=0, level=-9, humanize=dict(timingMs=6, velocity=.04), notes=merge(quinto, g_quinto)),
            dict(id='bombo', tune=-12, pan=0, level=-9, notes=sorted(bombo, key=lambda n: n[0])),
+           dict(id='golpe', pan=0, level=-14, damping='open', notes=golpe),
            dict(id='clave', tune=5, pan=0, level=-2, damping='tight', humanize=dict(timingMs=3, velocity=.04), notes=merge(clave, g_clave))])
 
 # ------------------------------------------------------------------------------------------------ the band
@@ -350,8 +354,8 @@ def coro(b, ps, layers, el=True, syl=SYL, on=MO, du=MD, g=0):
 def shout(b, ch=(('D4', 'B3'), ('B3', 'F#3'), ('F#4', 'D4')), layers='shout', g=0):
     for a, c in ch: voice.append(dict(kind='coro', beat=at(b), notes=[[1, 1.55, 'man', a], [2, 2.5, 'da', c]], layers=layers, gain=g))
 H1, H2, H3 = ['B3', 'A3', 'G#3', 'F#3'], ['D4', 'C#4', 'B3', 'A3'], ['F#4', 'E4', 'D4', 'C#4']
-shout(2); coro(3, H1, 'men'); shout(4)
-coro(13, H1, 'men'); coro(15, H2, 'men'); coro(17, H1, 'men'); coro(17, H2, 'high', g=-4)
+shout(2); coro(3, H1, 'lead', g=2); shout(4)
+coro(13, H1, 'lead', g=2); coro(15, H2, 'lead', g=2); coro(17, H1, 'men'); coro(17, H2, 'high', g=-4)
 CLIMB = dict(syl=['tam', 'bor', 'man', 'da', 'man', 'da'], on=[0, .5, 1, 1.5, 2.5, 3], du=[.47, .47, .47, .9, .47, .9])
 coro(19, ['F#3', 'G#3', 'A3', 'B3', 'C#4', 'D4'], 'men', **CLIMB)
 shout(20, (('E4', 'B3'), ('B3', 'F#3'), ('G#3', 'D4')))
