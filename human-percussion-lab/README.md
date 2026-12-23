@@ -7,10 +7,6 @@ dynamics, the differences between strokes, the hand on the skin.
 |---|---|
 | [MEINL HAND DRUM 001](meinl-hand-drum-001/README.md) (v1.0.0, frozen) | the owner's MEINL hand drum: 114 recorded strokes, 11 articulations, velocity layers from the recorded dynamics, round robin, hand damping, rolls, flams, the recorded roll swell, tuning |
 
-| Production | What it is |
-|---|---|
-| [PULSO CLANDESTINO V3](pulso-clandestino-v3/README.md) | the owner's song, led by the hand drum, with every other sound cut from the owner's kitchen recordings; bars 53-60 locked to a film |
-
 ## Principles
 
 - **Originals are untouched.** The recordings stay in the owner's private storage. Tools read byte-identical local
