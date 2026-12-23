@@ -190,6 +190,51 @@ def motif(pitches, beat, el=True, syl=('tam', 'bor', 'man', 'da'), last=0.95):
     return ([(-0.5 * beat, -0.04 * beat, 'el', pitches[0] - (0 if pitches[0] == pitches[1] else 2), -3)] if el else []) + n
 
 
+# "Nada me para": where each syllable's vowel starts in the two loud takes, and the grid it is moved to (beats)
+NADA = {1: (N, [7.155, 7.328, 7.612, 7.800, 8.120, 8.340]), 2: (P, [10.242, 10.432, 10.722, 10.945, 11.285, 11.480])}
+NADA_GRID = [0, .25, .75, 1.0, 1.5, 1.95]
+
+
+def speak(take, beat, semis=0.0, formant=1.0, cents=0.0):
+    """His own spoken line, as spoken; only its timing is nudged to the grid and its pitch moved. Returns (audio, lead)."""
+    tk, src = NADA[take]
+    f0, sp, ap = analysis(*tk)
+    dst = np.array(NADA_GRID) * beat
+    lead = src[0] - tk[1]
+    nf = int((dst[-1] + lead + .12) * 1000 / FP)
+    t = np.arange(nf) * FP / 1000 - lead
+    pos = np.interp(t, np.concatenate([[-lead], dst, [dst[-1] + .12]]), np.concatenate([[tk[1]], src, [src[-1] + .12]]))
+    k = np.clip((pos - tk[1]) * 1000 / FP, 0, len(f0) - 1.001); j = k.astype(int); w = (k - j)[:, None]
+    lsp = (1 - w) * sp[j] + w * sp[j + 1]; aps = (1 - w) * ap[j] + w * ap[j + 1]
+    f = np.where((f0[j] > 0) & (f0[j + 1] > 0), (1 - w[:, 0]) * f0[j] + w[:, 0] * f0[j + 1], np.where(w[:, 0] < .5, f0[j], f0[j + 1]))
+    if formant != 1.0:
+        hz = np.arange(lsp.shape[1])
+        lsp = np.stack([np.interp(hz / formant, hz, r) for r in lsp]); aps = np.stack([np.interp(hz / formant, hz, r) for r in aps])
+    y = pw.synthesize(f * 2 ** ((semis + cents / 100) / 12), np.exp(lsp), np.clip(aps, 1e-6, 1 - 1e-6), SR, FP)
+    r = int(.04 * SR); y[-r:] *= np.linspace(1, 0, r)
+    return y, lead
+
+
+MM = ('HUM-SCALES.wav', 9.0, 10.5)       # his closed-mouth hum
+OO = ('VOCAL-BASS.wav', 8.0, 9.5)        # his vocal bass
+
+
+def hold(m, seconds, frm=MM, to=None, turn=.07, vibrato=8.0, cents=0.0, seed=0, attack=.02, release=.07):
+    """Hold one of his sung tones at a pitch; `to` opens the mouth from the hum into the vowel ("mmoo")."""
+    rng = np.random.default_rng(seed)
+    nf = int((seconds + release) * 1000 / FP) + 2; t = np.arange(nf) * FP / 1000
+    _, sa, aa = analysis(*frm); walk = (np.abs(((np.arange(nf) + rng.integers(0, 60)) % (2 * len(sa) - 82)) - (len(sa) - 41)) + 20).clip(0, len(sa) - 1)
+    lsp, aps = sa[walk].copy(), aa[walk].copy()
+    if to:
+        _, sb, ab = analysis(*to); wb = walk.clip(0, len(sb) - 1); o = np.clip(t / turn, 0, 1)[:, None]
+        lsp = (1 - o) * lsp + o * sb[wb]; aps = (1 - o) * aps + o * ab[wb]
+    c = cents + vibrato * np.clip((t - .3) / .3, 0, 1) * np.sin(2 * np.pi * 5.3 * t + rng.uniform(0, 6)) - 60 * np.exp(-t / .03)
+    y = pw.synthesize(440 * 2 ** ((m - 69) / 12 + c / 1200), np.exp(lsp), np.clip(aps, 1e-6, 1 - 1e-6), SR, FP)
+    n = len(y); e = np.minimum(1, np.arange(n) / (attack * SR)); i = int(seconds * SR); r = int(release * SR)
+    e[i:] = 0; e[i:i + r] = np.linspace(1, 0, r)[:max(0, n - i)][:len(e[i:i + r])]
+    return y * e
+
+
 if __name__ == '__main__':
     import sys
     beat = 60 / 104
