@@ -46,7 +46,7 @@ def shelf(x, f, g, high=True, s=.8):
     A = 10 ** (g / 40); w = 2 * np.pi * f / SR; c = np.cos(w); al = np.sin(w) / 2 * np.sqrt((A + 1 / A) * (1 / s - 1) + 2); r = 2 * np.sqrt(A) * al; k = 1 if high else -1
     return _biquad([A * ((A + 1) + k * (A - 1) * c + r), -2 * k * A * ((A - 1) + k * (A + 1) * c), A * ((A + 1) + k * (A - 1) * c - r)],
                    [(A + 1) - k * (A - 1) * c + r, 2 * k * ((A - 1) - k * (A + 1) * c), (A + 1) - k * (A - 1) * c - r], x)
-@njit(cache=True)
+@njit(cache=True, nogil=True)
 def svf(x, fc, q, mode):
     """Zero-delay state-variable filter with a per-sample cutoff. mode 0 low, 1 band (unity peak), 2 high."""
     y = np.zeros_like(x); a = 0.; b = 0.; k = 1 / q
@@ -61,7 +61,7 @@ def drive(x, g, mix=1., bias=0.):
 
 
 # ---------------------------------------------------------------- dynamics
-@njit(cache=True)
+@njit(cache=True, nogil=True)
 def _follow(d, a, r):
     y = np.zeros_like(d); s = 0.
     for i in range(len(d)):
@@ -131,7 +131,7 @@ def gate(n, beats): g = np.zeros(n); [g.__setitem__(slice(int(sec(a) * SR), int(
 def softclip_gain(x, ceil, knee=.72):
     """Clipping written as a gain, so it can be applied to every stem and the stems still add up to the master."""
     a = np.abs(x) / ceil; k = knee; y = np.where(a < k, a, k + (1 - k) * np.tanh((a - k) / (1 - k))); return np.where(a < k, 1., y / np.maximum(a, 1e-9))
-@njit(cache=True)
+@njit(cache=True, nogil=True)
 def _lookahead(need, la, rel):
     n = len(need); m = np.ones(n); g = np.ones(n)
     for i in range(n):                      # sliding minimum over the look-ahead

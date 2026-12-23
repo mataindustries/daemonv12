@@ -28,7 +28,7 @@ K1, K2, K3 = 'C.mn.mE.S.mnmTn.', 'C.mncmE.S.mTmnsE', 'C.mnsmE.S.mnmTnE'
 A, B, Cc, TURN = 'C.mnS.mE.mMnS.ET', 'C.mnS.mEm.MnSnET', 'C.msS.mEmsMnS.ET', 'C.mnS.meSsT.SmST'
 R1, R2, R3 = 'C.msS.memeMmSmET', 'C.msS.mTmeMsSnET', 'CnmsS.mE.eMmSmTT'
 D1, P1, P2 = 'C.mSsmE.mTMnSmsT', 'C.mS.mS.CnmS.mS.', 'C.mS.mS.CnTS.EST'
-MAIN = {1: 'C...............', 2: 'C..s.s.T..E..e.T', 3: 'C.mnsm.S..mnS.m.', 4: 'C..S.S.T..SsS.Ss', 5: K1, 6: K2, 7: K1, 8: 'C.mncmE.SsT.S.sS', 9: K3, 10: K2, 11: K3, 12: WORD,
+MAIN = {1: 'C...........n.me', 2: 'C..s.s.T..E..e.T', 3: 'C.mnsm.S..mnS.m.', 4: 'C..S.S.T..SsS.Ss', 5: K1, 6: K2, 7: K1, 8: 'C.mncmE.SsT.S.sS', 9: K3, 10: K2, 11: K3, 12: WORD,
         13: A, 14: B, 15: A, 16: TURN, 17: A, 18: Cc, 19: B, 20: 'C..S.S.T..SsS...', 21: 'C.mn.mE...mT..m.', 22: 'C..s.s.T..E.SsST', 23: 'C.mn.mE...mT..m.', 24: 'C..S.S.T........',
         25: R1, 26: R2, 27: R1, 28: TURN, 29: R1, 30: R2, 31: R3, 32: TURN, 33: R2, 34: R1, 35: R2, 36: TURN, 37: R1, 38: R2, 39: R1, 40: 'C.S.S.M.C.S.T...',
         61: R1, 62: R3, 63: R2, 64: WORD, 65: D1, 66: R2, 67: D1, 68: TURN, 69: D1, 70: R3, 71: 'CsSs....ECsS....', 72: 'C.S.............',
