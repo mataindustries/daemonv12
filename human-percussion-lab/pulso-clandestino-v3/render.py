@@ -198,5 +198,6 @@ def master(st):
 if __name__ == '__main__':
     t = time.time(); k = Kit(sys.argv[1], sys.argv[2]); out = sys.argv[3]; os.makedirs(out, exist_ok=True); L = lanes(sys.argv[1], sys.argv[2], out + '/work'); print('lanes', round(time.time() - t), 's'); st, L = mix(k, L); print('mixed', round(time.time() - t), 's'); print(Rec.log); M, stems, info = master(st); print('mastered', round(time.time() - t), 's', info)
     sf.write(f'{out}/master.wav', M, SR, 'PCM_24')
-    with ThreadPoolExecutor(4) as ex: list(ex.map(lambda a: sf.write(f'{out}/stem_{a[0]}.wav', a[1], SR, 'PCM_24'), stems.items()))
+    print('stem peaks, dBFS:', {n: round(float(todb(np.abs(x).max())), 1) for n, x in stems.items()})                    # alone, a stem may stand above the sum: float files, or it clips
+    with ThreadPoolExecutor(4) as ex: list(ex.map(lambda a: sf.write(f'{out}/stem_{a[0]}.wav', a[1], SR, 'FLOAT'), stems.items()))
     print('stems - master, dB:', round(float(todb(np.abs(sum(stems.values()) - M).max())), 1), ' true peak', round(float(todb(truepeak(M).max())), 2))
