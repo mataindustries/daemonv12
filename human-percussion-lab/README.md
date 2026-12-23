@@ -7,6 +7,8 @@ dynamics, the differences between strokes, the hand on the skin.
 |---|---|
 | [MEINL HAND DRUM 001](meinl-hand-drum-001/README.md) (v1.0.0, frozen) | the owner's MEINL hand drum: 114 recorded strokes, 11 articulations, velocity layers from the recorded dynamics, round robin, hand damping, rolls, flams, the recorded roll swell, tuning |
 
+Records made with it: [EL TAMBOR MANDA V2](el-tambor-manda-v2/README.md).
+
 ## Principles
 
 - **Originals are untouched.** The recordings stay in the owner's private storage. Tools read byte-identical local

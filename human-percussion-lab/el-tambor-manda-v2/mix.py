@@ -107,7 +107,7 @@ def tone(name, xs):
     if n == 'bass':
         x = comp(eq(xs[0], ('hp', 36)), -24, 3.5, .012, .14, 4)
         return eq(drive(x, 15, .55), ('peak', 240, -2, 1.0), ('peak', 1000, 5.0, .7), ('lp', 7000))
-    if n == 'hummed-bass': return comp(eq(xs[0], ('hp', 85), ('peak', 700, 4, .8), ('high', 2500, 5)), -34, 3, .01, .12, 8)
+    if n == 'hummed-bass': return comp(eq(xs[0], ('hp', 85), ('peak', 700, 4, .8), ('lp', 3200, 4)), -34, 3, .01, .12, 8)
     if n == 'tres-machine':
         t, b = eq(xs[0], ('hp', 320), ('high', 1800, 4.5), ('lp', 11000)), eq(xs[1], ('hp', 170), ('peak', 1500, 4, .8))
         b = np.stack([b[:, 0] * 1.15, b[:, 1] * .45], 1)          # the low course sits left of the high one: one wide instrument
